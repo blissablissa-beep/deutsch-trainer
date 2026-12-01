@@ -1557,5 +1557,191 @@
       "ja": "saftig を使って独訳する。①魚は外がカリッとしていて、中はジューシーだった。②そのケーキは翌日もしっとりしていた。③そのホテルはかなり高い料金を取る。④彼はかなりの額の罰金を払わなければならなかった。",
       "de": "Formuliere vier Sätze mit saftig: ① gebratener Fisch mit knuspriger Außenseite, ② ein Kuchen am nächsten Tag, ③ hohe Preise in einem Hotel, ④ ein erhebliches Bußgeld."
     }
+  },
+  {
+    "id": "vorhersagen",
+    "sid": "2026-00392",
+    "word": "vorhersagen",
+    "tags": [
+      "verb",
+      "separable_verb",
+      "regular_verb",
+      "prediction",
+      "weather"
+    ],
+    "level": "B2",
+    "freq": "often",
+    "grammar": {
+      "pos": "verb",
+      "verb_type": "schwach, regelmäßig",
+      "auxiliary": "haben",
+      "separable": true,
+      "transitive": true,
+      "reflexive": false,
+      "case": "Akkusativobjekt oder Inhaltssatz",
+      "patterns": [
+        "etwas (Akk.) vorhersagen",
+        "vorhersagen, dass …",
+        "vorhersagen, wie / wann / ob …",
+        "etwas für morgen vorhersagen",
+        "etwas lässt sich schwer vorhersagen"
+      ],
+      "register": "standardsprachlich",
+      "related_noun": "die Vorhersage (Plural: die Vorhersagen)",
+      "word_family": [
+        "sagen",
+        "vorhersagen",
+        "die Vorhersage",
+        "die Wettervorhersage",
+        "vorhersagbar"
+      ],
+      "conjugation": {
+        "present": {
+          "ich": "sage vorher",
+          "du": "sagst vorher",
+          "er_sie_es": "sagt vorher",
+          "wir": "sagen vorher",
+          "ihr": "sagt vorher",
+          "sie_Sie": "sagen vorher"
+        },
+        "preterite": {
+          "ich": "sagte vorher",
+          "du": "sagtest vorher",
+          "er_sie_es": "sagte vorher",
+          "wir": "sagten vorher",
+          "ihr": "sagtet vorher",
+          "sie_Sie": "sagten vorher"
+        },
+        "perfect": {
+          "ich": "habe vorhergesagt",
+          "du": "hast vorhergesagt",
+          "er_sie_es": "hat vorhergesagt",
+          "wir": "haben vorhergesagt",
+          "ihr": "habt vorhergesagt",
+          "sie_Sie": "haben vorhergesagt"
+        },
+        "participle1": "vorhersagend",
+        "participle2": "vorhergesagt",
+        "imperative": {
+          "du": "sag(e) vorher",
+          "ihr": "sagt vorher",
+          "Sie": "sagen Sie vorher"
+        },
+        "infinitive_with_zu": "vorherzusagen",
+        "subjunctive1": {
+          "ich": "sage vorher",
+          "du": "sagest vorher",
+          "er_sie_es": "sage vorher",
+          "wir": "sagen vorher",
+          "ihr": "saget vorher",
+          "sie_Sie": "sagen vorher"
+        },
+        "subjunctive2": {
+          "ich": "sagte vorher",
+          "du": "sagtest vorher",
+          "er_sie_es": "sagte vorher",
+          "wir": "sagten vorher",
+          "ihr": "sagtet vorher",
+          "sie_Sie": "sagten vorher"
+        },
+        "passive": {
+          "personal_passive": true,
+          "examples": [
+            "Für morgen ist Schneefall vorhergesagt.",
+            "Der Anstieg wurde korrekt vorhergesagt."
+          ]
+        }
+      },
+      "usage_note": "Trennbar: 'Das Modell sagt einen Anstieg vorher', aber '…, weil das Modell einen Anstieg vorhersagt'. Partizip II vorhergesagt, zu-Infinitiv vorherzusagen. Das Substantiv die Vorhersage wird großgeschrieben."
+    },
+    "pronunciation": {
+      "ipa": "/foːɐ̯ˈheːɐ̯zaːɡn̩/"
+    },
+    "meaning": {
+      "ja": "（今後の出来事や結果を）予測する、予報する、予言する。天気や数値の見通しにも、展開や結果を前もって言い当てることにも使う。",
+      "de": "Im Voraus angeben, was voraussichtlich geschehen oder wie etwas ausgehen wird. Das Verb passt etwa zu Wetter, Messwerten und dem Ausgang eines Ereignisses."
+    },
+    "nuance": {
+      "ja": "データやモデルに基づく予測にも、経験や直感に基づく予想にも使える。prognostizieren は統計・経済などでよく使う、より専門的で改まった語。voraussagen は意味が非常に近く、多くの場面で入れ替えられる。ankündigen は予定や決定を前もって知らせること。例えば開催を発表するなら eine Veranstaltung ankündigen、来場者数を予測するなら die Besucherzahl vorhersagen。prophezeien は予言めいた響きや、強い確信を込めて先のことを言う響きがある。vorhersagbar と vorhersehbar はどちらも「予測可能な」。前者は予測を立てられることに、後者は前兆や流れから見通せることに焦点を置きやすい。",
+      "de": "Vorhersagen kann auf Daten und Modellen, aber auch auf Erfahrung oder Intuition beruhen. Prognostizieren klingt fachsprachlicher und ist etwa in der Statistik oder Wirtschaft geläufig. Voraussagen ist weitgehend bedeutungsgleich. Ankündigen heißt, einen Plan oder ein bevorstehendes Ereignis bekannt zu machen. Man kann eine Veranstaltung ankündigen und die Besucherzahl vorhersagen. Prophezeien kann prophetisch oder nachdrücklich klingen. Vorhersagbar und vorhersehbar überschneiden sich. Vorhersagbar betont eher die Möglichkeit einer Vorhersage, vorhersehbar die Erkennbarkeit einer Entwicklung im Voraus."
+    },
+    "minimal": {
+      "ja": "vorhersagen・voraussagen＝予測する／prognostizieren＝専門的な文脈で予測する／ankündigen＝予定などを予告・告知する／prophezeien＝予言する／abschätzen＝規模や影響などをおおよそ見積もる。",
+      "de": "vorhersagen und voraussagen = im Voraus angeben, was geschehen wird. Prognostizieren = eine Prognose treffen, oft im fachlichen Kontext. Ankündigen = etwas Bevorstehendes bekannt geben. Prophezeien = etwas mit prophetischem oder nachdrücklichem Ton voraussagen. Abschätzen = eine Größe oder Wirkung annähernd beurteilen."
+    },
+    "etymology": {
+      "ja": "vorher（前もって）＋ sagen（言う）の分離動詞。「前もって言う」が語の組み立て。名詞は die Vorhersage。",
+      "de": "Zusammengesetzt aus vorher und sagen. Das trennbare Verb hat das Substantiv Vorhersage als Entsprechung."
+    },
+    "collocations": [
+      {
+        "de": "das Wetter vorhersagen",
+        "ja": "天気を予報する"
+      },
+      {
+        "de": "für morgen Schnee vorhersagen",
+        "ja": "明日の雪を予報する"
+      },
+      {
+        "de": "einen Anstieg der Nachfrage vorhersagen",
+        "ja": "需要の増加を予測する"
+      },
+      {
+        "de": "die weitere Entwicklung vorhersagen",
+        "ja": "今後の推移を予測する"
+      },
+      {
+        "de": "den Ausgang einer Wahl vorhersagen",
+        "ja": "選挙の結果を予測する"
+      },
+      {
+        "de": "den Zeitpunkt genau vorhersagen",
+        "ja": "時刻を正確に予測する"
+      },
+      {
+        "de": "etwas zuverlässig vorhersagen",
+        "ja": "何かを確実に予測する"
+      },
+      {
+        "de": "schwer vorherzusagen sein",
+        "ja": "予測するのが難しい"
+      },
+      {
+        "de": "sich kaum vorhersagen lassen",
+        "ja": "ほとんど予測できない"
+      },
+      {
+        "de": "eine Vorhersage treffen",
+        "ja": "予測を立てる"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "to predict",
+        "to forecast",
+        "to foretell"
+      ],
+      "it": [
+        "prevedere",
+        "pronosticare",
+        "predire"
+      ],
+      "fr": [
+        "prédire",
+        "prévoir"
+      ],
+      "es": [
+        "predecir",
+        "pronosticar"
+      ]
+    },
+    "example": {
+      "ja": "1. 気象当局は明日の降雪を予報している。\n2. そのモデルは需要の増加を予測した。\n3. 研究者たちは日食の時刻を正確に予測した。\n4. 市場がどう反応するかを確実に予測できる人はいない。\n5. 交渉がどれほど長引くかは予測しにくい。\n6. 推移はモデルの予測とは異なっていた。\n7. プログラムは昨日発表された。何人来るかはまだ予測できない。\n8. その小説の結末はあまりにも予想どおりで、第1章を読んだ時点で見当がついていた。",
+      "de": "1. Der Wetterdienst sagt für morgen Schneefall vorher.\n2. Das Modell sagte einen Anstieg der Nachfrage voraus.\n3. Die Forschenden haben den Zeitpunkt der Sonnenfinsternis genau vorhergesagt.\n4. Niemand kann zuverlässig vorhersagen, wie der Markt reagieren wird.\n5. Wie lange die Verhandlungen dauern werden, lässt sich schwer vorhersagen.\n6. Die Entwicklung verlief anders, als das Modell vorhergesagt hatte.\n7. Das Programm wurde gestern angekündigt. Wie viele Menschen kommen werden, lässt sich noch nicht vorhersagen.\n8. Das Ende des Romans war so vorhersehbar, dass ich es schon nach dem ersten Kapitel erraten hatte."
+    },
+    "task": {
+      "ja": "独訳する。①気象当局は明日の雪を予報している。②モデルは需要の増加を予測した。③市場がどう反応するかは予測しにくい。④主催者はイベント開催を発表したが、来場者数は予測できない。④は ankündigen と vorhersagen を使う。",
+      "de": "Formuliere vier Sätze: ① Schnee für morgen laut Wetterdienst, ② erwarteter Nachfrageanstieg laut einem Modell, ③ schwer vorhersagbare Marktreaktion, ④ eine angekündigte Veranstaltung mit schwer vorhersagbarer Besucherzahl. Verwende in ④ ankündigen und vorhersagen."
+    }
   }
 ]
