@@ -2809,5 +2809,176 @@
       "ja": "推量の dürfte(n) で独訳する。①それはたぶん問題ないだろう。②書類はおそらく明日届くだろう。③彼はもうメッセージを読んだのだろう。④書類はおそらく昨日届いたのだろう。③は haben、④は sein を使った完了不定詞にする。",
       "de": "Formuliere vier Vermutungen mit dürfte oder dürften über ① eine Angelegenheit, die wohl kein Problem ist, ② die Ankunft der Unterlagen morgen, ③ eine vermutlich schon gelesene Nachricht und ④ die vermutlich gestern eingegangenen Unterlagen. Verwende in ③ einen Perfektinfinitiv mit haben und in ④ einen mit sein."
     }
+  },
+  {
+    "id": "duerfen",
+    "sid": "2026-00400",
+    "word": "dürfen",
+    "tags": [
+      "verb",
+      "modal_verb",
+      "irregular_verb",
+      "permission",
+      "prohibition",
+      "politeness"
+    ],
+    "level": "A1",
+    "freq": "often",
+    "grammar": {
+      "pos": "verb",
+      "verb_type": "Modalverb, unregelmäßig",
+      "auxiliary": "haben",
+      "separable": false,
+      "reflexive": false,
+      "case": "Als Modalverb mit Infinitiv ohne zu. Der Kasus einer Ergänzung richtet sich nach dem Vollverb.",
+      "patterns": [
+        "jemand darf etwas tun",
+        "Darf ich …?",
+        "Dürfte ich …?",
+        "man darf hier nicht …",
+        "nur bestimmte Personen dürfen …",
+        "…, weil man hier parken darf",
+        "hat … tun dürfen"
+      ],
+      "register": "standardsprachlich",
+      "word_family": [
+        "dürfen",
+        "durfte",
+        "dürfte",
+        "das Dürfen"
+      ],
+      "conjugation": {
+        "present": {
+          "ich": "darf",
+          "du": "darfst",
+          "er_sie_es": "darf",
+          "wir": "dürfen",
+          "ihr": "dürft",
+          "sie_Sie": "dürfen"
+        },
+        "preterite": {
+          "ich": "durfte",
+          "du": "durftest",
+          "er_sie_es": "durfte",
+          "wir": "durften",
+          "ihr": "durftet",
+          "sie_Sie": "durften"
+        },
+        "perfect": {
+          "ich": "habe … dürfen",
+          "du": "hast … dürfen",
+          "er_sie_es": "hat … dürfen",
+          "wir": "haben … dürfen",
+          "ihr": "habt … dürfen",
+          "sie_Sie": "haben … dürfen"
+        },
+        "participle2": "gedurft (ohne abhängigen Infinitiv)",
+        "infinitive_with_zu": "zu dürfen (z. B. früher gehen zu dürfen)",
+        "subjunctive1": {
+          "ich": "dürfe",
+          "du": "dürfest",
+          "er_sie_es": "dürfe",
+          "wir": "dürfen",
+          "ihr": "dürfet",
+          "sie_Sie": "dürfen"
+        },
+        "subjunctive2": {
+          "ich": "dürfte",
+          "du": "dürftest",
+          "er_sie_es": "dürfte",
+          "wir": "dürften",
+          "ihr": "dürftet",
+          "sie_Sie": "dürften"
+        }
+      },
+      "usage_note": "Im Hauptsatz: 'Ich darf gehen.' Im Nebensatz: '…, weil ich gehen darf.' Im Perfekt mit abhängigem Infinitiv steht der Ersatzinfinitiv dürfen: 'Ich habe gehen dürfen.' Steht dürfen ohne abhängigen Infinitiv, ist gedurft möglich: 'Ich habe das nicht gedurft.' In der Perfekttabelle steht … für den abhängigen Infinitiv."
+    },
+    "pronunciation": {
+      "ipa": "/ˈdʏʁfən/"
+    },
+    "meaning": {
+      "ja": "①【許可・権限】〜してよい、〜することを許されている。②【nicht dürfen】〜してはいけない。③【Darf ich …? / Dürfte ich …?】〜してもいいですか／〜してもよろしいですか。④【接続法II式・推量】おそらく〜だろう。推量は別カード dürfte(n)（2026-00399）を参照。",
+      "de": "① Die Erlaubnis oder Berechtigung haben, etwas zu tun. ② Mit nicht ein Verbot ausdrücken. ③ In Fragen wie 'Darf ich …?' oder 'Dürfte ich …?' höflich um Erlaubnis bitten oder eine Bitte einleiten. ④ Im Konjunktiv II auch eine Vermutung ausdrücken. Dazu siehe die Karte dürfte(n) (2026-00399)."
+    },
+    "nuance": {
+      "ja": "dürfen は規則・権限・相手の許可に焦点がある。können は能力や状況として可能なことを表すが、会話では Kann ich hier sitzen? のように許可を求める質問にも使う。Darf ich hier sitzen? は許可を尋ねていることがより明確。Dürfte ich …? は接続法II式を使った控えめな尋ね方。否定では nicht dürfen が禁止、nicht müssen が義務の免除。Du darfst das nicht vergessen! のように、禁止の形で強い注意を伝えることもある。Darf ich mit? のように、動きが文脈で分かる場合は主動詞を省ける。durfte は許可を表す過去形。ウムラウト付きの dürfte は、文脈に応じて丁寧な依頼・仮定の許可・推量を表す。",
+      "de": "Dürfen bezieht sich auf eine Erlaubnis, eine Regel oder eine Berechtigung. Können bezeichnet oft eine Fähigkeit oder eine Möglichkeit, kann im Gespräch aber auch eine Bitte um Erlaubnis ausdrücken. 'Darf ich hier sitzen?' fragt ausdrücklich nach der Erlaubnis. 'Dürfte ich …?' formuliert die Frage zurückhaltender. Nicht dürfen drückt ein Verbot aus. Nicht müssen bedeutet, dass keine Pflicht besteht. 'Du darfst das nicht vergessen!' ist eine nachdrückliche Mahnung. In 'Darf ich mit?' ergibt sich die Bewegung aus dem Kontext. Durfte ist eine Präteritumsform. Dürfte mit Umlaut kann je nach Kontext eine höfliche Bitte, eine hypothetische Erlaubnis oder eine Vermutung ausdrücken."
+    },
+    "minimal": {
+      "ja": "dürfen＝許可されている／können＝能力や状況として可能である／müssen＝義務・必要がある／nicht dürfen＝禁止されている／nicht müssen＝義務がない／erlaubt sein＝規則などで許されている／berechtigt sein＝権限・資格がある。",
+      "de": "Dürfen = die Erlaubnis haben. Können = fähig sein oder die Möglichkeit haben. Müssen = verpflichtet sein oder etwas notwendigerweise tun. Nicht dürfen = einem Verbot unterliegen. Nicht müssen = keiner Pflicht unterliegen. Erlaubt sein = nach einer Regel oder Entscheidung zugelassen sein. Berechtigt sein = das Recht zu etwas haben."
+    },
+    "collocations": [
+      {
+        "de": "Darf ich mich hier hinsetzen?",
+        "ja": "ここに座ってもいいですか"
+      },
+      {
+        "de": "Darf ich Sie kurz stören?",
+        "ja": "少しお時間をいただいてもよろしいですか"
+      },
+      {
+        "de": "Darf ich Ihnen helfen?",
+        "ja": "お手伝いしましょうか"
+      },
+      {
+        "de": "Dürfte ich um eine kurze Rückmeldung bitten?",
+        "ja": "簡単にお返事をいただけますか"
+      },
+      {
+        "de": "Darf ich auch mit?",
+        "ja": "私も一緒に行っていい？"
+      },
+      {
+        "de": "Hier darf man nicht parken.",
+        "ja": "ここは駐車禁止です"
+      },
+      {
+        "de": "nur mit Genehmigung betreten dürfen",
+        "ja": "許可がある場合に限り立ち入れる"
+      },
+      {
+        "de": "länger aufbleiben dürfen",
+        "ja": "いつもより遅くまで起きていてよい"
+      },
+      {
+        "de": "etwas nicht vergessen dürfen",
+        "ja": "〜を忘れてはいけない"
+      },
+      {
+        "de": "etwas tun dürfen, aber nicht tun müssen",
+        "ja": "〜してもよいが、する必要はない"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "may",
+        "to be allowed to",
+        "must not (prohibition)"
+      ],
+      "it": [
+        "potere (permesso)",
+        "avere il permesso di",
+        "essere vietato (divieto)"
+      ],
+      "fr": [
+        "pouvoir (permission)",
+        "avoir le droit de",
+        "ne pas avoir le droit de"
+      ],
+      "es": [
+        "poder (permiso)",
+        "tener permiso para",
+        "estar prohibido"
+      ]
+    },
+    "example": {
+      "ja": "1. ここに座ってもいいですか。\n2. 少しお尋ねしてもよろしいですか。\n3. 草案は明日お送りしてもよろしいですか。\n4. この部屋に入ってよいのは職員だけです。\n5. ここに駐車してはいけません。\n6. 書類は今日提出する必要はありませんが、今日のうちに提出しても構いません。\n7. 子どもの頃、週末はいつもより遅くまで起きていてよかった。\n8. 私たちは付き添いがいる場合に限り、資料室に入れた。\n9. 私も一緒に行っていい？\n10. 添付ファイルを忘れちゃだめだよ。\n11. 書類はおそらく明日届くだろう。",
+      "de": "1. Darf ich mich hier hinsetzen?\n2. Dürfte ich Sie kurz etwas fragen?\n3. Darf ich Ihnen den Entwurf morgen schicken?\n4. Nur das Personal darf diesen Raum betreten.\n5. Hier darf man nicht parken.\n6. Sie müssen das Formular heute nicht abgeben, dürfen es aber schon abgeben.\n7. Als Kind durfte ich am Wochenende länger aufbleiben.\n8. Wir haben das Archiv nur in Begleitung betreten dürfen.\n9. Darf ich auch mit?\n10. Du darfst den Anhang nicht vergessen.\n11. Die Unterlagen dürften morgen eintreffen."
+    },
+    "task": {
+      "ja": "独訳する。①ここに座ってもいいですか。②少しお尋ねしてもよろしいですか。③ここに駐車してはいけません。④書類は今日提出する必要はありませんが、今日提出しても構いません。⑤私たちは付き添いがいる場合に限り資料室に入れた。②は dürfte、⑤は完了形を使う。",
+      "de": "Formuliere fünf Sätze: ① Frage nach einem Sitzplatz, ② höfliche Bitte um Erlaubnis für eine Frage, ③ Parkverbot, ④ keine Pflicht zur Abgabe heute, aber die Erlaubnis dazu, ⑤ Zugang zum Archiv nur in Begleitung. Verwende in ② dürfte und in ⑤ das Perfekt."
+    }
   }
 ]
