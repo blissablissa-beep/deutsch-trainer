@@ -2314,5 +2314,143 @@
       "ja": "独訳する。①期限に余裕がなさすぎるのではないかと懸念しています。②このまま草案を送っても差し支えないと思います。③追加の確認で私たちの懸念は解消された。④費用面には懸念があるが、提案そのものに異議はない。①では dass、②では zu 不定詞、④では Bedenken と Einwand を使う。",
       "de": "Formuliere vier Sätze über ① eine möglicherweise zu knappe Frist, ② einen Entwurf, den man ohne Vorbehalte verschicken kann, ③ eine zusätzliche Prüfung, die Vorbehalte beseitigt, ④ Vorbehalte wegen der Kosten ohne grundsätzlichen Einwand gegen den Vorschlag. Verwende in ① einen dass-Satz, in ② einen zu-Infinitiv und in ④ Bedenken und Einwand."
     }
+  },
+  {
+    "id": "sessel",
+    "sid": "2026-00397",
+    "word": "Sessel",
+    "tags": [
+      "noun",
+      "furniture",
+      "home",
+      "austrian_german",
+      "figurative"
+    ],
+    "level": "A2",
+    "freq": "often",
+    "grammar": {
+      "pos": "noun",
+      "gender": "m",
+      "article": "der",
+      "genitive": "des Sessels",
+      "plural": "die Sessel",
+      "declension": {
+        "singular": {
+          "nominative": "der Sessel",
+          "accusative": "den Sessel",
+          "dative": "dem Sessel",
+          "genitive": "des Sessels"
+        },
+        "plural": {
+          "nominative": "die Sessel",
+          "accusative": "die Sessel",
+          "dative": "den Sesseln",
+          "genitive": "der Sessel"
+        }
+      },
+      "patterns": [
+        "sich in einen Sessel (Akk.) setzen",
+        "in einem Sessel (Dat.) sitzen",
+        "sich in den Sessel fallen lassen",
+        "an seinem Sessel (Dat.) kleben"
+      ],
+      "register": "Standardsprachlich. In Österreich auch für einen gewöhnlichen Stuhl. Die Wendung 'an seinem Sessel kleben' ist umgangssprachlich und abwertend.",
+      "usage_note": "Der Plural lautet die Sessel, der Dativ Plural den Sesseln. Bei einem Polstersessel ist 'sich in den Sessel setzen' die Bewegung und 'im Sessel sitzen' die Position. Bei einem gewöhnlichen Stuhl sind 'sich auf den Stuhl setzen' und 'auf dem Stuhl sitzen' gängig.",
+      "word_family": [
+        "der Sessel",
+        "der Ledersessel",
+        "der Ohrensessel",
+        "der Fernsehsessel",
+        "der Polstersessel",
+        "der Sessellift"
+      ]
+    },
+    "pronunciation": {
+      "ipa": "/ˈzɛsl̩/"
+    },
+    "meaning": {
+      "ja": "① 背もたれのある一人掛けの椅子。典型的には、クッションや肘掛けのあるくつろぎ用の椅子。②【オーストリア】普通の椅子、腰掛け。③【比喩・口語】役職、地位。特に地位にしがみつくという表現で使う。",
+      "de": "① Bequemes Sitzmöbel für eine Person mit Rückenlehne, meist gepolstert und häufig mit Armlehnen. ② In Österreich auch ein gewöhnlicher Stuhl. ③ Bildlich und umgangssprachlich ein Amt oder eine Position, etwa in 'an seinem Sessel kleben'."
+    },
+    "nuance": {
+      "ja": "ドイツでは、居間のゆったりした一人掛けなら Sessel、食卓に並べる普通の椅子なら Stuhl が標準的な言い分け。Sessel は肘掛けやクッションのあるものが典型で、Lehnstuhl は背もたれのある椅子を指す。Polstersessel と言えばクッションのある椅子であることが明確。オーストリアでは食卓などの普通の椅子にも Sessel を使える。居間の椅子では sich in den Sessel setzen（椅子に腰を下ろす）と im Sessel sitzen（椅子に座っている）の格の違いに注意。an seinem Sessel kleben は役職にしがみつく人を批判する言い方。",
+      "de": "In Deutschland meint Sessel typischerweise ein bequemes Sitzmöbel im Wohnzimmer. Für einen gewöhnlichen Stuhl am Esstisch ist Stuhl geläufig. Bei Sessel sind Armlehnen und Polsterung typisch. Lehnstuhl hebt die Rückenlehne hervor, Polstersessel die Polsterung. In Österreich kann Sessel auch einen gewöhnlichen Stuhl am Esstisch bezeichnen. Bei einem Polstersessel unterscheidet man die Bewegung 'sich in den Sessel setzen' mit Akkusativ von der Position 'im Sessel sitzen' mit Dativ. 'An seinem Sessel kleben' kritisiert eine Person dafür, dass sie an ihrem Amt festhält."
+    },
+    "minimal": {
+      "ja": "Sessel＝くつろぎ用の一人掛け（オーストリアでは普通の椅子にも）／Stuhl＝一般的な椅子／Polstersessel＝クッションのある一人掛け椅子／Hocker＝背もたれのない腰掛け／Sofa＝通常は複数人で座るソファ。",
+      "de": "Sessel = typischerweise ein bequemes Sitzmöbel für eine Person, in Österreich auch ein gewöhnlicher Stuhl. Stuhl = allgemeines Sitzmöbel mit Rückenlehne für eine Person. Polstersessel = gepolsterter Sessel. Hocker = Sitzmöbel ohne Rückenlehne. Sofa = gepolstertes Sitzmöbel, meist für mehrere Personen."
+    },
+    "etymology": {
+      "ja": "古高ドイツ語 seʒʒal、中高ドイツ語 seʒʒel にさかのぼり、sitzen（座る）と同じ語族に属する。",
+      "de": "Das Wort geht auf althochdeutsch seʒʒal und mittelhochdeutsch seʒʒel zurück und gehört zur Wortfamilie von sitzen."
+    },
+    "collocations": [
+      {
+        "de": "ein bequemer Sessel",
+        "ja": "座り心地のよい一人掛け椅子"
+      },
+      {
+        "de": "ein tiefer Sessel",
+        "ja": "深く腰掛けられる一人掛け椅子"
+      },
+      {
+        "de": "ein gepolsterter Sessel",
+        "ja": "クッションのある一人掛け椅子"
+      },
+      {
+        "de": "ein drehbarer Sessel",
+        "ja": "回転式の一人掛け椅子"
+      },
+      {
+        "de": "sich in den Sessel setzen",
+        "ja": "一人掛け椅子に腰を下ろす"
+      },
+      {
+        "de": "sich in den Sessel fallen lassen",
+        "ja": "椅子にどさっと腰を下ろす"
+      },
+      {
+        "de": "im Sessel sitzen",
+        "ja": "一人掛け椅子に座っている"
+      },
+      {
+        "de": "aus dem Sessel aufstehen",
+        "ja": "椅子から立ち上がる"
+      },
+      {
+        "de": "ein Sessel am Fenster",
+        "ja": "窓辺の一人掛け椅子"
+      },
+      {
+        "de": "an seinem Sessel kleben",
+        "ja": "地位にしがみつく"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "armchair",
+        "chair (Austrian usage)"
+      ],
+      "it": [
+        "poltrona",
+        "sedia (uso austriaco)"
+      ],
+      "fr": [
+        "fauteuil",
+        "chaise (usage autrichien)"
+      ],
+      "es": [
+        "sillón",
+        "silla (uso austríaco)"
+      ]
+    },
+    "example": {
+      "ja": "1. 食事の後、彼女は一人掛けの椅子に腰を下ろし、読書を続けた。\n2. ソファの横に古い革張りの一人掛け椅子がある。\n3. 彼は疲れて、椅子にどさっと腰を下ろした。\n4. 彼女は窓辺の一人掛け椅子に座って外を眺めていた。\n5. 食卓用の椅子があと二脚必要だ。（オーストリアの用法）\n6. お隣の椅子は空いていますか。（オーストリアでは普通の椅子にも）\n7. 野党は、大臣がその地位にしがみついていると批判した。",
+      "de": "1. Nach dem Essen setzte sie sich in den Sessel und las weiter.\n2. Neben dem Sofa steht ein alter Ledersessel.\n3. Er ließ sich müde in den Sessel fallen.\n4. Sie saß im Sessel am Fenster und sah hinaus.\n5. Für den Esstisch brauchen wir noch zwei Sessel.\n6. Ist der Sessel neben Ihnen noch frei?\n7. Die Opposition warf dem Minister vor, an seinem Sessel zu kleben."
+    },
+    "task": {
+      "ja": "独訳する。①彼女は窓辺の一人掛け椅子に腰を下ろした。②彼女は窓辺の一人掛け椅子に座っていた。③食卓用の椅子があと二脚必要だ。④野党は大臣が地位にしがみついていると批判した。①②で in の後の格を変え、③はオーストリアの用法で表現する。",
+      "de": "Formuliere vier Sätze über ① das Hinsetzen in einen Sessel am Fenster, ② das Sitzen im Sessel am Fenster, ③ zwei fehlende Sitzmöbel am Esstisch mit Sessel im österreichischen Sinn, ④ Kritik an einem Minister, der an seinem Amt festhält. Achte in ① und ② auf den Kasus nach in."
+    }
   }
 ]
