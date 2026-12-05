@@ -2677,5 +2677,137 @@
       "ja": "aufnehmen を使って独訳する。①この会話を録音してもいいですか。②警察は目撃者の氏名などを記録した。③議題に新しい項目を加えた。④来週、ドイツの事務所に連絡を取ります。⑤双方は交渉を再開した。⑥彼女は一流の選手たちと渡り合える。⑥では es と mit ＋与格を使う。",
       "de": "Formuliere sechs Sätze mit aufnehmen: ① Bitte um Erlaubnis für eine Tonaufnahme, ② Erfassung der Personalien eines Zeugen, ③ Ergänzung der Tagesordnung, ④ Kontakt zu einer deutschen Kanzlei in der nächsten Woche, ⑤ Fortsetzung von Verhandlungen, ⑥ eine Sportlerin, die sich mit den Besten messen kann. Verwende in ⑥ es und mit + Dativ."
     }
+  },
+  {
+    "id": "duerfte-vermutung",
+    "sid": "2026-00399",
+    "word": "dürfte(n)",
+    "tags": [
+      "verb",
+      "modal_verb",
+      "subjunctive",
+      "probability",
+      "inference"
+    ],
+    "level": "B2",
+    "freq": "often",
+    "grammar": {
+      "pos": "verb",
+      "verb_type": "Modalverb, Konjunktiv II von dürfen",
+      "separable": false,
+      "reflexive": false,
+      "patterns": [
+        "dürfte / dürften + Infinitiv ohne zu",
+        "dürfte / dürften + Partizip II + haben / sein",
+        "dürfte / dürften + Partizip II + worden sein",
+        "… weil das stimmen dürfte"
+      ],
+      "register": "Standardsprachlich, auch in sachlichen Einschätzungen und Berichten.",
+      "word_family": [
+        "dürfen",
+        "durfte",
+        "dürfte",
+        "dürften"
+      ],
+      "conjugation": {
+        "subjunctive2": {
+          "ich": "dürfte",
+          "du": "dürftest",
+          "er_sie_es": "dürfte",
+          "wir": "dürften",
+          "ihr": "dürftet",
+          "sie_Sie": "dürften"
+        }
+      },
+      "usage_note": "Bei einer Vermutung steht der Infinitiv ohne zu. Der einfache Infinitiv kann sich auf die Gegenwart oder Zukunft beziehen. Ein Perfektinfinitiv bezeichnet ein vorausliegendes Geschehen. Die Klammer im Stichwort dürfte(n) steht für die beiden Formen dürfte und dürften. Präteritum: durfte ohne Umlaut. Konjunktiv II: dürfte mit Umlaut. Dieselbe Konjunktivform kann je nach Kontext auch eine hypothetische Erlaubnis ausdrücken."
+    },
+    "pronunciation": {
+      "ipa": "/ˈdʏʁftə/ · /ˈdʏʁftən/"
+    },
+    "meaning": {
+      "ja": "【dürfen の接続法第II式・推量】おそらく〜だろう、〜とみられる、〜しそうだ。現在の状態や今後の見込み、すでに起きたことについての推量に使う。",
+      "de": "Als Konjunktiv II von dürfen drückt die Form eine Vermutung oder begründete Erwartung aus. Sie kann sich auf Gegenwärtiges, Zukünftiges oder bereits Geschehenes beziehen."
+    },
+    "nuance": {
+      "ja": "話し手の見立てを断定せずに述べる。Das dürfte stimmen. は「おそらく合っている」と見込んでおり、Das könnte stimmen. は「合っている可能性がある」と可能性を残す。Das muss stimmen. を推量に使うと、根拠から「合っているに違いない」と強く判断する。強さは文脈や言い方にも左右される。dürfte(n) 自体は推量が過去を指すことを示さない。Er dürfte zu Hause sein. は今の状態、Er dürfte morgen kommen. は先のこと、Er dürfte angekommen sein. はすでに到着したという見立て。Das dürfte nicht stimmen. は普通「おそらく合っていない」という否定の推量。許可の意味では darf nicht は「〜してはいけない」。Wenn ich früher gehen dürfte, … の dürfte は仮定の許可を表す。",
+      "de": "Mit dürfte lässt sich eine Einschätzung vorsichtig formulieren. 'Das dürfte stimmen' stellt die Annahme als plausibel dar. 'Das könnte stimmen' nennt meist nur eine Möglichkeit. 'Das muss stimmen' kann als Schlussfolgerung eine stärkere Überzeugung ausdrücken. Der Grad der Sicherheit hängt auch vom Kontext ab. Die Form dürfte legt die Zeit des vermuteten Geschehens nicht fest. 'Er dürfte zu Hause sein' betrifft einen gegenwärtigen Zustand, 'Er dürfte morgen kommen' ein künftiges Ereignis und 'Er dürfte angekommen sein' ein vorausliegendes. 'Das dürfte nicht stimmen' bedeutet gewöhnlich, dass es wahrscheinlich nicht stimmt. 'Er darf nicht gehen' drückt dagegen ein Verbot aus. In 'Wenn ich früher gehen dürfte, …' geht es um eine hypothetische Erlaubnis."
+    },
+    "minimal": {
+      "ja": "Das könnte stimmen.＝合っている可能性がある。／Das dürfte stimmen.＝おそらく合っている。／Das muss stimmen.＝合っているに違いない。／Er darf gehen.＝帰ってよい。／Er durfte gehen.＝帰ってよいと認められていた。／Er dürfte schon gegangen sein.＝おそらくもう帰ったのだろう。",
+      "de": "Könnte stimmen = möglicherweise richtig. Dürfte stimmen = wahrscheinlich richtig. Muss stimmen = als naheliegende Schlussfolgerung für richtig gehalten. Er darf gehen = er hat die Erlaubnis zu gehen. Er durfte gehen = er hatte die Erlaubnis zu gehen. Er dürfte schon gegangen sein = vermutlich ist er schon gegangen."
+    },
+    "etymology": {
+      "ja": "dürfte(n) は法助動詞 dürfen の接続法第II式。直説法過去の durfte(n) と形が近いが、接続法では u が ü になる。",
+      "de": "Dürfte und dürften sind Formen des Konjunktivs II von dürfen. Sie unterscheiden sich von den entsprechenden Präteritumsformen durfte und durften durch den Umlaut."
+    },
+    "collocations": [
+      {
+        "de": "Das dürfte stimmen.",
+        "ja": "それはおそらく合っている。"
+      },
+      {
+        "de": "Das dürfte kein Problem sein.",
+        "ja": "それはたぶん問題ない。"
+      },
+      {
+        "de": "Das dürfte schwierig werden.",
+        "ja": "それは難しくなりそうだ。"
+      },
+      {
+        "de": "Das dürfte eine Weile dauern.",
+        "ja": "それはしばらくかかりそうだ。"
+      },
+      {
+        "de": "Die Kosten dürften steigen.",
+        "ja": "費用はおそらく上がるだろう。"
+      },
+      {
+        "de": "Die Unterlagen dürften morgen eintreffen.",
+        "ja": "書類はおそらく明日届くだろう。"
+      },
+      {
+        "de": "Das dürfte den Unterschied erklären.",
+        "ja": "それで違いを説明できそうだ。"
+      },
+      {
+        "de": "Er dürfte schon angekommen sein.",
+        "ja": "彼はもう到着したのだろう。"
+      },
+      {
+        "de": "Sie dürfte die Nachricht gelesen haben.",
+        "ja": "彼女はそのメッセージを読んだのだろう。"
+      },
+      {
+        "de": "Das dürfte nicht stimmen.",
+        "ja": "それはおそらく合っていない。"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "is likely to",
+        "probably",
+        "is likely to have (past event)"
+      ],
+      "it": [
+        "probabilmente",
+        "dovrebbe + infinito (supposizione)"
+      ],
+      "fr": [
+        "probablement",
+        "devrait + infinitif (supposition)"
+      ],
+      "es": [
+        "probablemente",
+        "es probable que"
+      ]
+    },
+    "example": {
+      "ja": "1. それはおそらく合っている。\n2. 書類はおそらく明日届くだろう。\n3. 処理にはあと2週間ほどかかりそうだ。\n4. それはたぶん問題ないだろう。\n5. 彼女がなぜキャンセルしたかは、おそらく簡単に説明できるだろう。\n6. 書類はおそらく昨日届いたのだろう。\n7. 彼はおそらくもうメッセージを読んだのだろう。\n8. 期限はすでに延長されたとみられる。\n9. 彼は昨日、早めに帰ることを許されていた。今はおそらく自宅にいるだろう。\n10. 早く帰ってもよいなら、まだその列車に間に合うかもしれない。",
+      "de": "1. Das dürfte stimmen.\n2. Die Unterlagen dürften morgen eintreffen.\n3. Die Bearbeitung dürfte noch zwei Wochen dauern.\n4. Das dürfte kein Problem sein.\n5. Warum sie abgesagt hat, dürfte sich leicht erklären lassen.\n6. Die Unterlagen dürften gestern eingegangen sein.\n7. Er dürfte die Nachricht schon gelesen haben.\n8. Die Frist dürfte bereits verlängert worden sein.\n9. Er durfte gestern früher gehen. Er dürfte inzwischen zu Hause sein.\n10. Wenn ich früher gehen dürfte, könnte ich den Zug noch erreichen."
+    },
+    "task": {
+      "ja": "推量の dürfte(n) で独訳する。①それはたぶん問題ないだろう。②書類はおそらく明日届くだろう。③彼はもうメッセージを読んだのだろう。④書類はおそらく昨日届いたのだろう。③は haben、④は sein を使った完了不定詞にする。",
+      "de": "Formuliere vier Vermutungen mit dürfte oder dürften über ① eine Angelegenheit, die wohl kein Problem ist, ② die Ankunft der Unterlagen morgen, ③ eine vermutlich schon gelesene Nachricht und ④ die vermutlich gestern eingegangenen Unterlagen. Verwende in ③ einen Perfektinfinitiv mit haben und in ④ einen mit sein."
+    }
   }
 ]
