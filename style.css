@@ -1450,3 +1450,59 @@ a {
   }
 
 }
+
+.detail-word-audio {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.detail-speak-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 4px 8px;
+  color: var(--text);
+  background: var(--panel-2);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.detail-speak-button:focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 2px;
+}
+
+.example-audio-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 4px 8px;
+}
+
+.example-audio-row + .example-audio-row {
+  margin-top: 4px;
+}
+
+.example-audio-row > .detail-speech-status {
+  grid-column: 1 / -1;
+}
+
+.detail-speech-status {
+  color: var(--text-soft);
+  font-size: 0.85rem;
+}
+
+.detail-speech-status:empty {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}

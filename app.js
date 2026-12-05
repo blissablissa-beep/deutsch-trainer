@@ -56,6 +56,12 @@ const CONFIG = {
 const UI_TEXT = {
 
   ja: {
+    speakLabel: "「%s」を読み上げる",
+    speechPreparing: "読み上げ準備中…",
+    speechUnsupported: "このブラウザは読み上げに対応していません。",
+    speechVoiceUnavailable: "ドイツ語の音声を利用できません。",
+    speechFailed: "読み上げを開始または完了できませんでした。",
+
     todayTitle:
       "今日の5語",
 
@@ -218,6 +224,12 @@ const UI_TEXT = {
 
 
   de: {
+    speakLabel: "„%s“ vorlesen",
+    speechPreparing: "Sprachausgabe wird vorbereitet…",
+    speechUnsupported: "Dieser Browser unterstützt keine Sprachausgabe.",
+    speechVoiceUnavailable: "Keine deutsche Stimme verfügbar.",
+    speechFailed: "Die Sprachausgabe konnte nicht gestartet oder beendet werden.",
+
     todayTitle:
       "Heutige 5 Wörter",
 
@@ -2820,6 +2832,8 @@ function openCard(cardId) {
 function closeDetail({
   updateHistory = true
 } = {}) {
+  stopDetailSpeech();
+
   state.selectedCard =
     null;
 
@@ -2865,6 +2879,8 @@ function closeDetail({
 ========================================================= */
 
 function renderDetail(card) {
+  stopDetailSpeech();
+
   dom.detailWord.textContent =
     card.word ||
     "";
@@ -2931,11 +2947,147 @@ function renderDetail(card) {
     card.example
   );
 
+  renderDetailSpeech();
+
   renderLocalizedSection(
     dom.taskSection,
     dom.detailTask,
     card.task
   );
+}
+
+
+/* =========================================================
+   German Audio
+========================================================= */
+
+let activeDetailSpeech = null;
+
+function renderDetailSpeech() {
+  const wordControls = document.getElementById("detailWordAudio");
+  wordControls.replaceChildren();
+
+  const word = dom.detailWord.textContent.trim();
+  if (word) {
+    const variants = word === "dürfte(n)" ? ["dürfte", "dürften"] : [word];
+    const status = createSpeechStatus();
+    for (const variant of variants) {
+      wordControls.append(createSpeakButton(variant, status, variants.length > 1));
+    }
+    wordControls.append(status);
+  }
+
+  const germanExamples = dom.detailExample.querySelector(".detail-german");
+  if (!germanExamples?.textContent.trim()) return;
+
+  const examples = germanExamples.textContent.trim().split(/\r?\n(?=\s*\d+[.)]\s+)/);
+  germanExamples.replaceChildren();
+
+  for (const example of examples) {
+    const sentence = example.trim();
+    const spoken = sentence.replace(/^\d+[.)]\s+/, "");
+    const row = document.createElement("div");
+    row.className = "example-audio-row";
+
+    const content = document.createElement("span");
+    content.lang = "de";
+    content.textContent = sentence;
+
+    const status = createSpeechStatus();
+    row.append(content, createSpeakButton(spoken, status), status);
+    germanExamples.append(row);
+  }
+}
+
+function createSpeechStatus() {
+  const status = document.createElement("span");
+  status.className = "detail-speech-status";
+  status.setAttribute("role", "status");
+  return status;
+}
+
+function createSpeakButton(spoken, status, showWord = false) {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "detail-speak-button";
+  const label = text("speakLabel").replace("%s", () => spoken);
+  button.setAttribute("aria-label", label);
+  button.title = label;
+
+  const icon = document.createElement("span");
+  icon.setAttribute("aria-hidden", "true");
+  icon.textContent = "🔊";
+  button.append(icon);
+  if (showWord) {
+    const word = document.createElement("span");
+    word.lang = "de";
+    word.textContent = spoken;
+    button.append(word);
+  }
+
+  button.addEventListener("click", () => speakGerman(spoken, status));
+  return button;
+}
+
+function stopDetailSpeech() {
+  if (!activeDetailSpeech) return;
+  activeDetailSpeech.finish();
+  window.speechSynthesis.cancel();
+}
+
+function speakGerman(spoken, status) {
+  const synth = window.speechSynthesis;
+  const Utterance = window.SpeechSynthesisUtterance;
+  if (!synth || typeof Utterance !== "function") {
+    status.textContent = text("speechUnsupported");
+    return;
+  }
+
+  stopDetailSpeech();
+  const utterance = new Utterance(spoken);
+  const voices = synth.getVoices();
+  const voice = voices.find((item) => item.lang.toLowerCase() === "de-de")
+    || voices.find((item) => /^de(?:-|$)/i.test(item.lang));
+  utterance.lang = voice?.lang || "de-DE";
+  utterance.rate = 0.9;
+  if (voice) utterance.voice = voice;
+
+  const request = {
+    utterance,
+    finish(message = "") {
+      if (activeDetailSpeech !== request) return;
+      clearTimeout(startTimer);
+      status.textContent = message;
+      activeDetailSpeech = null;
+    }
+  };
+
+  const startTimer = setTimeout(() => {
+    request.finish(text("speechFailed"));
+    synth.cancel();
+  }, 5000);
+  activeDetailSpeech = request;
+  status.textContent = text("speechPreparing");
+
+  utterance.onstart = () => {
+    if (activeDetailSpeech !== request) return;
+    clearTimeout(startTimer);
+    status.textContent = "";
+  };
+  utterance.onend = () => request.finish();
+  utterance.onerror = ({ error }) => {
+    request.finish(text(
+      error === "language-unavailable" || error === "voice-unavailable"
+        ? "speechVoiceUnavailable"
+        : "speechFailed"
+    ));
+  };
+
+  try {
+    synth.speak(utterance);
+  } catch {
+    request.finish(text("speechFailed"));
+  }
 }
 
 
