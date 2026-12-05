@@ -1875,5 +1875,143 @@
       "ja": "独訳する。①アップデート後、アプリはまた問題なく動いている。②中古時計は動作に問題がないが、傷が少しある。③商品は申し分ない状態で届いた。④書類は形式上問題がない。③は in ＋与格を使う。",
       "de": "Formuliere vier Sätze über ① eine funktionierende App nach einem Update, ② eine technisch einwandfreie gebrauchte Uhr mit Kratzern, ③ den Zustand gelieferter Ware, ④ formal korrekte Unterlagen. Verwende in ③ in mit Dativ."
     }
+  },
+  {
+    "id": "reibungslos",
+    "sid": "2026-00394",
+    "word": "reibungslos",
+    "tags": [
+      "adj",
+      "process",
+      "work",
+      "coordination",
+      "physics"
+    ],
+    "level": "B2",
+    "freq": "often",
+    "grammar": {
+      "pos": "adj",
+      "attributive": true,
+      "predicative": true,
+      "adverbial": true,
+      "register": "Standardsprachlich, häufig bei Abläufen und Zusammenarbeit.",
+      "patterns": [
+        "reibungslos verlaufen / ablaufen / klappen",
+        "reibungslos funktionieren",
+        "einen reibungslosen Ablauf sicherstellen",
+        "für einen reibungslosen Übergang sorgen",
+        "nicht ganz reibungslos verlaufen"
+      ],
+      "declension_examples": [
+        "ein reibungsloser Ablauf",
+        "eine reibungslose Übergabe",
+        "für einen reibungslosen Übergang",
+        "bei reibungsloser Zusammenarbeit"
+      ],
+      "usage_note": "Vor dem Substantiv steht die passende Adjektivendung: 'ein reibungsloser Ablauf'. Beim Verb bleibt die Form unverändert: 'Die Übergabe verlief reibungslos'. Gängige Abstufungen sind 'weitgehend reibungslos' und 'nicht ganz reibungslos'.",
+      "word_family": [
+        "reiben",
+        "die Reibung",
+        "reibungslos",
+        "reibungsfrei",
+        "die Reibungslosigkeit"
+      ]
+    },
+    "pronunciation": {
+      "ipa": "/ˈʁaɪ̯bʊŋsloːs/"
+    },
+    "meaning": {
+      "ja": "①（作業・手続き・連携などが）滞りなく進む、円滑な、スムーズに。②【物理・技術】摩擦がない、摩擦なしに。",
+      "de": "① Ohne nennenswerte Störungen, Hindernisse oder Konflikte ablaufend. ② Wörtlich, etwa in einem physikalischen Modell: ohne Reibung."
+    },
+    "nuance": {
+      "ja": "引き継ぎ、乗り継ぎ、データ移行など、複数の段階や関係者が関わる物事が、途中でつかえずに進むことに焦点がある。reibungslos funktionieren も自然で、連携や仕組み全体が滞りなく機能するという見方をしやすい。einwandfrei funktionieren は、機器などの動作に問題がないという評価。たとえばデータ転送は reibungslos verlaufen、新しいスマホは einwandfrei funktionieren と言える。problemlos は進行にも使え、Der Koffer passt problemlos ins Auto. のように、単に支障なくできることも幅広く表す。nahtlos は段階や担当者の切り替わりに切れ目が感じられないこと、störungsfrei は通信や運転などで障害や中断がないことに重点がある。「円滑に」は進み方の評価なので、schnell（速く）とは別の情報。物理で摩擦ゼロを明示するなら reibungsfrei や ohne Reibung も使える。",
+      "de": "Reibungslos beschreibt einen Ablauf, bei dem die beteiligten Schritte, Systeme oder Personen ohne nennenswerte Hindernisse zusammenspielen. 'Reibungslos funktionieren' passt besonders gut, wenn das Zusammenspiel oder der Ablauf im Vordergrund steht. 'Einwandfrei funktionieren' bewertet die Funktion etwa eines Geräts als ohne Beanstandung. Eine Datenübertragung kann reibungslos verlaufen, und das neue Handy kann einwandfrei funktionieren. Problemlos ist breiter und passt auch in 'Der Koffer passt problemlos ins Auto'. Nahtlos betont einen Übergang ohne erkennbare Lücke oder Unterbrechung. Störungsfrei hebt das Ausbleiben von Störungen etwa bei einer Übertragung oder im Betrieb hervor. Reibungslos beschreibt die Art des Ablaufs, schnell das Tempo. Physikalisch lassen sich auch reibungsfrei und ohne Reibung verwenden."
+    },
+    "minimal": {
+      "ja": "reibungslos＝滞りなく進む／einwandfrei＝機能や品質に問題がない／problemlos＝支障なくできる／nahtlos＝切れ目なくつながる／störungsfrei＝障害や中断がない／holprig＝進行がぎくしゃくする。",
+      "de": "Reibungslos = ohne nennenswerte Hindernisse im Ablauf. Einwandfrei = ohne Beanstandung. Problemlos = ohne Schwierigkeiten machbar oder ablaufend. Nahtlos = ohne erkennbare Lücke anschließend. Störungsfrei = ohne Störungen. Holprig = mit spürbaren Schwierigkeiten oder Stockungen."
+    },
+    "etymology": {
+      "ja": "Reibung（摩擦、比喩では軋轢）＋連結音 s ＋ -los（～のない）。「摩擦がない」という字義から、連携や進行が円滑であることも表す。",
+      "de": "Gebildet aus Reibung, dem Fugen-s und dem Suffix -los. Reibung kann wörtlich oder bildlich verstanden werden."
+    },
+    "collocations": [
+      {
+        "de": "reibungslos verlaufen",
+        "ja": "滞りなく進む"
+      },
+      {
+        "de": "reibungslos ablaufen",
+        "ja": "円滑に進行する"
+      },
+      {
+        "de": "reibungslos klappen",
+        "ja": "スムーズにいく"
+      },
+      {
+        "de": "reibungslos funktionieren",
+        "ja": "滞りなく機能する"
+      },
+      {
+        "de": "reibungslos zusammenarbeiten",
+        "ja": "円滑に連携する"
+      },
+      {
+        "de": "ein reibungsloser Ablauf",
+        "ja": "円滑な進行"
+      },
+      {
+        "de": "eine reibungslose Übergabe",
+        "ja": "円滑な引き継ぎ"
+      },
+      {
+        "de": "für einen reibungslosen Übergang sorgen",
+        "ja": "スムーズに移行できるようにする"
+      },
+      {
+        "de": "die reibungslose Abwicklung einer Bestellung",
+        "ja": "注文の円滑な処理"
+      },
+      {
+        "de": "weitgehend reibungslos verlaufen",
+        "ja": "おおむね滞りなく進む"
+      },
+      {
+        "de": "nicht ganz reibungslos verlaufen",
+        "ja": "多少の支障が出る"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "smooth",
+        "smoothly",
+        "without a hitch",
+        "frictionless"
+      ],
+      "it": [
+        "senza intoppi",
+        "in modo fluido",
+        "senza attrito"
+      ],
+      "fr": [
+        "sans accroc",
+        "sans heurt",
+        "sans frottement"
+      ],
+      "es": [
+        "sin contratiempos",
+        "sin problemas",
+        "sin rozamiento"
+      ]
+    },
+    "example": {
+      "ja": "1. 後任への引き継ぎは滞りなく進んだ。\n2. チューリヒでの乗り継ぎはスムーズにいった。\n3. 準備が行き届いていたおかげで、催しは滞りなく進んだ。\n4. 申し込み手続きが滞りなく進むようにします。\n5. 両チームはここ数カ月、円滑に連携している。\n6. データ転送はスムーズに終わり、新しいスマホも問題なく動いている。\n7. 切り替えはすべてが順調だったわけではない。一部のアカウントは手作業で再設定する必要があった。\n8. この理想化モデルでは、粒子は摩擦なしに動くことができる。",
+      "de": "1. Die Übergabe an meine Nachfolgerin verlief reibungslos.\n2. Der Umstieg in Zürich hat reibungslos geklappt.\n3. Dank der guten Vorbereitung lief die Veranstaltung reibungslos ab.\n4. Wir sorgen für einen reibungslosen Ablauf der Anmeldung.\n5. Die beiden Teams arbeiten seit Monaten reibungslos zusammen.\n6. Die Datenübertragung verlief reibungslos, und das neue Handy funktioniert einwandfrei.\n7. Die Umstellung verlief nicht ganz reibungslos. Einige Konten mussten wir manuell neu einrichten.\n8. Die Teilchen könnten sich in diesem idealisierten Modell reibungslos bewegen."
+    },
+    "task": {
+      "ja": "独訳する。①後任への引き継ぎは滞りなく進んだ。②申し込み手続きが円滑に進むようにします。③データ転送はスムーズに終わり、新しいスマホは問題なく動いている。④切り替えはおおむね順調だった。②は名詞を修飾する形、③は reibungslos と einwandfrei の両方を使う。",
+      "de": "Formuliere vier Sätze über ① eine Übergabe an eine Nachfolgerin, ② Maßnahmen für einen guten Ablauf der Anmeldung, ③ eine Datenübertragung und ein funktionierendes Handy, ④ eine weitgehend störungsfreie Umstellung. Verwende in ② die attributive Form, in ③ reibungslos für die Übertragung und einwandfrei für das Handy."
+    }
   }
 ]
