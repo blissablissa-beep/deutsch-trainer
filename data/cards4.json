@@ -2158,5 +2158,161 @@
       "ja": "独訳する。①その提案に異議のある人はいますか。②私の方からは異議ありません。このまま草案を送れます。③追加の測定データで、その反論の根拠を崩した。④費用面では懸念があるが、計画そのものに異議はない。④では Bedenken と Einwand を使い分ける。",
       "de": "Formuliere vier Sätze über ① mögliche Einwände gegen einen Vorschlag, ② Zustimmung im Sinne von 'keine Einwände' zum Versand eines Entwurfs, ③ die Entkräftung eines Einwands durch weitere Messdaten, ④ Kostenvorbehalte ohne grundsätzlichen Einwand gegen ein Vorhaben. Verwende in ④ Bedenken und Einwand."
     }
+  },
+  {
+    "id": "bedenken-noun",
+    "sid": "2026-00396",
+    "word": "Bedenken",
+    "tags": [
+      "noun",
+      "concern",
+      "discussion",
+      "business",
+      "decision"
+    ],
+    "level": "B2",
+    "freq": "often",
+    "grammar": {
+      "pos": "noun",
+      "gender": "n",
+      "article": "das",
+      "genitive": "des Bedenkens",
+      "plural": "die Bedenken",
+      "declension": {
+        "singular": {
+          "nominative": "das Bedenken",
+          "accusative": "das Bedenken",
+          "dative": "dem Bedenken",
+          "genitive": "des Bedenkens"
+        },
+        "plural": {
+          "nominative": "die Bedenken",
+          "accusative": "die Bedenken",
+          "dative": "den Bedenken",
+          "genitive": "der Bedenken"
+        }
+      },
+      "patterns": [
+        "Bedenken gegen etwas (Akk.) haben",
+        "Bedenken wegen der Kosten haben",
+        "Bedenken hinsichtlich der Umsetzung äußern",
+        "Bedenken haben, dass …",
+        "Bedenken haben, etwas zu tun",
+        "jemandem (Dat.) die Bedenken nehmen"
+      ],
+      "register": "Standardsprachlich. Bedenken tragen und nach kurzem Bedenken wirken gehoben.",
+      "usage_note": "In der Bedeutung Zweifel oder Vorbehalte meist im Plural: 'Ich habe keine Bedenken'. Der Singular in der Bedeutung Überlegung hat keinen Plural. Das Substantiv wird großgeschrieben: 'Bedenken äußern'. Das Verb bleibt klein: 'die Folgen bedenken'.",
+      "word_family": [
+        "bedenken",
+        "das Bedenken",
+        "bedenklich",
+        "unbedenklich",
+        "bedenkenlos",
+        "die Bedenkzeit"
+      ]
+    },
+    "pronunciation": {
+      "ipa": "/bəˈdɛŋkən/"
+    },
+    "meaning": {
+      "ja": "①【ふつう複数】懸念、気がかり、ためらい、留保。何かに同意したり実行したりする前に、問題やリスクがありそうだと感じること。②【単数・改まった語】考えること、考慮。",
+      "de": "① Meist im Plural: Zweifel oder Vorbehalte, die zur Zurückhaltung bei einer Entscheidung oder Handlung führen können. ② Im Singular und gehoben: Nachdenken oder Abwägen."
+    },
+    "nuance": {
+      "ja": "Bedenken は、安全性・費用・実現可能性などに引っかかりがあって、すぐには同意・実行しにくいときに使う。Einwand は提案や主張に対して示す指摘・異議で、その懸念を具体的な論点として述べるときにも使える。Sorgen は身近な人の健康など、感情としての心配にも広く使う。Zweifel は主張が本当か、計画が実現するかといった確かさへの疑いに焦点を置く。keine Bedenken haben は「懸念はない」「支障ないと思う」。keine Bedenken haben, etwas zu tun は行動へのためらいがないことも表す。bedenkenlos には「安心して」のほか、文脈によって「よく考えずに」「良心のとがめもなく」という批判的な響きが出る。",
+      "de": "Bedenken passen zu offenen Fragen der Sicherheit, der Kosten oder der Machbarkeit, die eine Zustimmung oder Handlung hemmen können. Ein Einwand richtet sich als konkreter Punkt gegen einen Vorschlag oder eine Aussage. Ein Einwand kann ein Bedenken präzisieren. Sorgen bezeichnen auch persönliche Besorgnis, etwa um die Gesundheit eines Angehörigen. Zweifel beziehen sich häufig auf die Verlässlichkeit einer Aussage oder darauf, ob ein Vorhaben gelingt. 'Keine Bedenken haben' drückt aus, dass man keinen Anlass zum Zögern sieht. Mit einem zu-Infinitiv kann die Wendung auch das Fehlen von Hemmungen ausdrücken. Bedenkenlos kann je nach Kontext unbesorgt oder im negativen Sinn unbedacht beziehungsweise ohne Skrupel bedeuten."
+    },
+    "minimal": {
+      "ja": "Bedenken＝判断・同意・実行をためらわせる懸念／Einwand＝提案や主張に対する異議・反論／Sorge＝心配／Zweifel＝真偽や可能性に対する疑い／Vorbehalt＝無条件の同意をためらわせる留保／Skrupel＝良心上のためらい。",
+      "de": "Bedenken = Zweifel oder Vorbehalte vor einer Entscheidung. Einwand = vorgebrachter Punkt gegen eine Aussage oder einen Vorschlag. Sorge = Besorgnis. Zweifel = Unsicherheit über die Richtigkeit oder Möglichkeit von etwas. Vorbehalt = Einschränkung einer Zustimmung. Skrupel = Gewissensbedenken."
+    },
+    "etymology": {
+      "ja": "動詞 bedenken（よく考える、考慮する）の名詞化で、中性名詞。考えを巡らせることを表す単数用法と、判断をためらわせる理由を表す用法がある。",
+      "de": "Substantivierter Infinitiv zu bedenken, daher das Neutrum. Neben dem Nachdenken bezeichnet das Wort auch die Vorbehalte, die sich bei einer Abwägung ergeben können."
+    },
+    "collocations": [
+      {
+        "de": "Bedenken haben",
+        "ja": "懸念がある"
+      },
+      {
+        "de": "keine Bedenken haben",
+        "ja": "懸念がない、差し支えないと思う"
+      },
+      {
+        "de": "Bedenken gegen einen Vorschlag haben",
+        "ja": "ある提案に懸念がある"
+      },
+      {
+        "de": "Bedenken wegen der Kosten",
+        "ja": "費用面の懸念"
+      },
+      {
+        "de": "Bedenken hinsichtlich der Umsetzung",
+        "ja": "実施・運用面の懸念"
+      },
+      {
+        "de": "erhebliche Bedenken äußern",
+        "ja": "重大な懸念を示す"
+      },
+      {
+        "de": "rechtliche Bedenken anmelden",
+        "ja": "法的な懸念を表明する"
+      },
+      {
+        "de": "Bedenken ernst nehmen",
+        "ja": "懸念を重く受け止める"
+      },
+      {
+        "de": "Bedenken ausräumen",
+        "ja": "懸念を解消する"
+      },
+      {
+        "de": "jemandem die Bedenken nehmen",
+        "ja": "人の不安・懸念を取り除く"
+      },
+      {
+        "de": "Bedenken haben, etwas zu tun",
+        "ja": "〜することにためらいがある"
+      },
+      {
+        "de": "Bedenken tragen",
+        "ja": "懸念がある、気が進まない（改まった語）"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "concerns",
+        "reservations",
+        "misgivings",
+        "scruples (moral)"
+      ],
+      "it": [
+        "preoccupazioni",
+        "riserve",
+        "perplessità",
+        "scrupoli"
+      ],
+      "fr": [
+        "préoccupations",
+        "réserves",
+        "réticences",
+        "scrupules"
+      ],
+      "es": [
+        "preocupaciones",
+        "reservas",
+        "reparos",
+        "escrúpulos"
+      ]
+    },
+    "example": {
+      "ja": "1. 期限に余裕がなさすぎるのではないかと懸念しています。\n2. ご提案した進め方について、何か懸念はありますか。\n3. このまま草案を送っても差し支えないと思います。\n4. データ保護責任者は、データの保存について懸念を示した。\n5. 追加の確認で、私たちの懸念は解消された。\n6. 彼女が懸念していたのは費用だ。具体的な異議は、同じ作業が二重に請求されたという点だった。\n7. 彼はその決定を公然と批判することにためらいがなかった。\n8. 少し考えた後、彼女は同意した。\n9. そのような切り替えでは、後でかかる費用も考慮すべきだ。",
+      "de": "1. Ich habe Bedenken, dass die Frist zu knapp ist.\n2. Haben Sie Bedenken gegen den vorgeschlagenen Ablauf?\n3. Ich hätte keine Bedenken, den Entwurf so zu verschicken.\n4. Die Datenschutzbeauftragte äußerte Bedenken hinsichtlich der Speicherung der Daten.\n5. Die zusätzliche Prüfung konnte unsere Bedenken ausräumen.\n6. Ihre Bedenken betrafen die Kosten. Ihr konkreter Einwand war, dass dieselbe Leistung zweimal berechnet worden war.\n7. Er hatte keine Bedenken, die Entscheidung offen zu kritisieren.\n8. Nach kurzem Bedenken stimmte sie zu.\n9. Bei einem solchen Wechsel sollte man auch die Folgekosten bedenken."
+    },
+    "task": {
+      "ja": "独訳する。①期限に余裕がなさすぎるのではないかと懸念しています。②このまま草案を送っても差し支えないと思います。③追加の確認で私たちの懸念は解消された。④費用面には懸念があるが、提案そのものに異議はない。①では dass、②では zu 不定詞、④では Bedenken と Einwand を使う。",
+      "de": "Formuliere vier Sätze über ① eine möglicherweise zu knappe Frist, ② einen Entwurf, den man ohne Vorbehalte verschicken kann, ③ eine zusätzliche Prüfung, die Vorbehalte beseitigt, ④ Vorbehalte wegen der Kosten ohne grundsätzlichen Einwand gegen den Vorschlag. Verwende in ① einen dass-Satz, in ② einen zu-Infinitiv und in ④ Bedenken und Einwand."
+    }
   }
 ]
