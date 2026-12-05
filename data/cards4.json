@@ -2452,5 +2452,230 @@
       "ja": "独訳する。①彼女は窓辺の一人掛け椅子に腰を下ろした。②彼女は窓辺の一人掛け椅子に座っていた。③食卓用の椅子があと二脚必要だ。④野党は大臣が地位にしがみついていると批判した。①②で in の後の格を変え、③はオーストリアの用法で表現する。",
       "de": "Formuliere vier Sätze über ① das Hinsetzen in einen Sessel am Fenster, ② das Sitzen im Sessel am Fenster, ③ zwei fehlende Sitzmöbel am Esstisch mit Sessel im österreichischen Sinn, ④ Kritik an einem Minister, der an seinem Amt festhält. Achte in ① und ② auf den Kasus nach in."
     }
+  },
+  {
+    "id": "aufnehmen",
+    "sid": "2026-00398",
+    "word": "aufnehmen",
+    "tags": [
+      "verb",
+      "strong_verb",
+      "separable_verb",
+      "communication",
+      "recording",
+      "absorption",
+      "business"
+    ],
+    "level": "B1",
+    "freq": "often",
+    "grammar": {
+      "pos": "verb",
+      "verb_type": "stark, unregelmäßig",
+      "auxiliary": "haben",
+      "separable": true,
+      "transitive": true,
+      "reflexive": false,
+      "case": "Meist Akkusativ. Bei Kontakt und Wettstreit steht der Partner mit mit + Dativ.",
+      "patterns": [
+        "etwas oder jemanden (Akk.) aufnehmen",
+        "jemanden in einen Verein (Akk.) aufnehmen",
+        "etwas in die Tagesordnung (Akk.) aufnehmen",
+        "jemanden bei sich aufnehmen",
+        "mit jemandem (Dat.) Kontakt aufnehmen",
+        "etwas mit Zurückhaltung aufnehmen",
+        "es mit jemandem (Dat.) aufnehmen"
+      ],
+      "register": "standardsprachlich; in Österreich auch im Sinne von jemanden einstellen",
+      "related_noun": "die Aufnahme (Plural: die Aufnahmen)",
+      "word_family": [
+        "nehmen",
+        "aufnehmen",
+        "die Aufnahme",
+        "das Aufnahmegerät",
+        "aufnahmefähig",
+        "die Wiederaufnahme"
+      ],
+      "conjugation": {
+        "present": {
+          "ich": "nehme auf",
+          "du": "nimmst auf",
+          "er_sie_es": "nimmt auf",
+          "wir": "nehmen auf",
+          "ihr": "nehmt auf",
+          "sie_Sie": "nehmen auf"
+        },
+        "preterite": {
+          "ich": "nahm auf",
+          "du": "nahmst auf",
+          "er_sie_es": "nahm auf",
+          "wir": "nahmen auf",
+          "ihr": "nahmt auf",
+          "sie_Sie": "nahmen auf"
+        },
+        "perfect": {
+          "ich": "habe aufgenommen",
+          "du": "hast aufgenommen",
+          "er_sie_es": "hat aufgenommen",
+          "wir": "haben aufgenommen",
+          "ihr": "habt aufgenommen",
+          "sie_Sie": "haben aufgenommen"
+        },
+        "participle1": "aufnehmend",
+        "participle2": "aufgenommen",
+        "imperative": {
+          "du": "nimm auf",
+          "ihr": "nehmt auf",
+          "Sie": "nehmen Sie auf"
+        },
+        "infinitive_with_zu": "aufzunehmen",
+        "subjunctive1": {
+          "ich": "nehme auf",
+          "du": "nehmest auf",
+          "er_sie_es": "nehme auf",
+          "wir": "nehmen auf",
+          "ihr": "nehmet auf",
+          "sie_Sie": "nehmen auf"
+        },
+        "subjunctive2": {
+          "ich": "nähme auf",
+          "du": "nähmest auf",
+          "er_sie_es": "nähme auf",
+          "wir": "nähmen auf",
+          "ihr": "nähmet auf",
+          "sie_Sie": "nähmen auf"
+        },
+        "passive": {
+          "personal_passive": true,
+          "examples": [
+            "Das Gespräch wurde aufgenommen.",
+            "Sie wurde in den Verein aufgenommen."
+          ]
+        }
+      },
+      "usage_note": "Im Hauptsatz trennt sich auf: 'Sie nimmt das Gespräch auf.' Im Nebensatz steht die Form zusammen: '…, weil sie das Gespräch aufnimmt.' Der zu-Infinitiv lautet aufzunehmen. 'Es mit jemandem aufnehmen' ist eine feste Wendung."
+    },
+    "pronunciation": {
+      "ipa": "/ˈaʊ̯fneːmən/"
+    },
+    "meaning": {
+      "ja": "① 拾い上げる、手や腕に取る。② 録音・録画・撮影する、氏名や注文などを記録する。③ 人を迎え入れる、入院・入会を受け付ける、施設が人を収容する。④ リストや議題に項目を加える。⑤ 水分・栄養などを吸収・摂取する、情報や印象を取り込む。⑥ 仕事や交渉を始める、人と連絡を取る。⑦ 融資を受ける、資金を借り入れる。⑧ 提案や知らせなどをある態度で受け止める。⑨【es mit jemandem aufnehmen】人と張り合う、渡り合う。",
+      "de": "① Etwas von unten heraufnehmen oder auf den Arm nehmen. ② Ton oder Bilder aufzeichnen oder Angaben schriftlich festhalten. ③ Jemandem Unterkunft, Zugang oder Mitgliedschaft gewähren, auch Platz bieten. ④ Etwas in eine Liste oder ein Programm einbeziehen. ⑤ Stoffe absorbieren oder Eindrücke und Informationen geistig verarbeiten. ⑥ Eine Tätigkeit oder Verhandlungen beginnen oder Kontakt herstellen. ⑦ Sich Geld leihen, etwa durch einen Kredit. ⑧ In bestimmter Weise auf etwas reagieren. ⑨ In der Wendung 'es mit jemandem aufnehmen': sich mit jemandem messen."
+    },
+    "nuance": {
+      "ja": "意味は目的語で決まりやすい。ein Gespräch aufnehmen は録音する、Personalien aufnehmen は氏名などを記録する、Kontakt aufnehmen は連絡を取る。Gespräche aufnehmen が「協議を始める」になる場合もあり、mit der Gegenseite Gespräche aufnehmen のように相手や場面が判断材料になる。aufzeichnen は記録する意味を明確にし、filmen は動画の撮影に絞る。受け入れでは in den Verein aufnehmen が組織に入れること、bei sich aufnehmen が自分の家などに迎えること。物理的な吸収のほか、Informationen aufnehmen では頭に入れることも表す。positiv aufnehmen は好意的に受け止めるという反応。ein Thema aufnehmen は文脈によって話題を取り上げることで、wieder aufnehmen は中断した作業や議論を再開すること。なお、オーストリアでは人を雇う意味にも使われる。",
+      "de": "Das Objekt hilft bei der Deutung. 'Ein Gespräch aufnehmen' meint oft eine Tonaufnahme, 'Personalien aufnehmen' deren Erfassung und 'Kontakt aufnehmen' das Herstellen einer Verbindung. 'Gespräche mit der Gegenseite aufnehmen' kann bedeuten, mit Gesprächen zu beginnen. Aufzeichnen macht die Bedeutung des Festhaltens deutlich, filmen bezeichnet eine Videoaufnahme. 'In den Verein aufnehmen' bezieht sich auf die Mitgliedschaft, 'bei sich aufnehmen' auf die Unterbringung. Neben Stoffen kann man auch Informationen aufnehmen. 'Etwas positiv aufnehmen' beschreibt eine zustimmende Reaktion. Ein Thema kann man aufnehmen und weiterführen. Mit wieder aufnehmen kann man die Fortsetzung nach einer Unterbrechung ausdrücken. In Österreich wird aufnehmen auch für das Einstellen von Personal gebraucht."
+    },
+    "minimal": {
+      "ja": "aufnehmen＝文脈に応じて録音・受け入れ・吸収・開始など／aufzeichnen＝音声・映像・データを記録する／erfassen＝情報などを記録・把握する／aufheben＝物を拾い上げる（ほかに解除する、取っておく）／unterbringen＝泊まる場所などを確保する／aufgreifen＝話題・提案を取り上げる／wieder aufnehmen＝中断後に再開する。",
+      "de": "Aufzeichnen = Ton, Bilder oder Daten festhalten. Erfassen = Angaben registrieren oder etwas gedanklich begreifen. Aufheben = unter anderem etwas vom Boden hochnehmen. Unterbringen = für jemanden einen Platz oder eine Unterkunft finden. Aufgreifen = ein Thema oder eine Anregung übernehmen und weiterverfolgen. Wieder aufnehmen = nach einer Unterbrechung fortsetzen."
+    },
+    "etymology": {
+      "ja": "分離前つづり auf- と強変化動詞 nehmen（取る）から成る。活用は nehmen の母音交替を引き継ぐ。対応する名詞は die Aufnahme（録音・写真、受け入れなど）。",
+      "de": "Gebildet aus der trennbaren Partikel auf und dem starken Verb nehmen. Die Formen folgen dem Stammvokalwechsel von nehmen. Das zugehörige Substantiv Aufnahme hat mehrere Bedeutungen, etwa Tonaufnahme, Foto und Zulassung."
+    },
+    "collocations": [
+      {
+        "de": "eine Sprachnachricht aufnehmen",
+        "ja": "音声メッセージを録音する"
+      },
+      {
+        "de": "ein Video aufnehmen",
+        "ja": "動画を撮影する"
+      },
+      {
+        "de": "die Personalien einer Zeugin aufnehmen",
+        "ja": "女性の目撃者の氏名などを記録する"
+      },
+      {
+        "de": "eine Bestellung aufnehmen",
+        "ja": "注文を取る"
+      },
+      {
+        "de": "jemanden stationär aufnehmen",
+        "ja": "人を入院患者として受け入れる"
+      },
+      {
+        "de": "jemanden in den Verein aufnehmen",
+        "ja": "人を会員として迎える"
+      },
+      {
+        "de": "einen Punkt in die Tagesordnung aufnehmen",
+        "ja": "議題に項目を加える"
+      },
+      {
+        "de": "Wasser aufnehmen",
+        "ja": "水を吸収する"
+      },
+      {
+        "de": "neue Informationen aufnehmen",
+        "ja": "新しい情報を頭に入れる"
+      },
+      {
+        "de": "mit einer Kanzlei Kontakt aufnehmen",
+        "ja": "事務所に連絡を取る"
+      },
+      {
+        "de": "Verhandlungen wieder aufnehmen",
+        "ja": "交渉を再開する"
+      },
+      {
+        "de": "die Arbeit aufnehmen",
+        "ja": "仕事・作業を始める"
+      },
+      {
+        "de": "einen Kredit aufnehmen",
+        "ja": "融資を受ける"
+      },
+      {
+        "de": "eine Nachricht positiv aufnehmen",
+        "ja": "知らせを好意的に受け止める"
+      },
+      {
+        "de": "es mit den Besten aufnehmen können",
+        "ja": "一流の人たちと渡り合える"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "to pick up",
+        "to record",
+        "to admit",
+        "to absorb",
+        "to take up",
+        "to take out a loan"
+      ],
+      "it": [
+        "raccogliere",
+        "registrare",
+        "accogliere",
+        "assorbire",
+        "avviare",
+        "contrarre un prestito"
+      ],
+      "fr": [
+        "ramasser",
+        "enregistrer",
+        "accueillir",
+        "absorber",
+        "entamer",
+        "contracter un prêt"
+      ],
+      "es": [
+        "recoger",
+        "grabar",
+        "admitir",
+        "absorber",
+        "entablar",
+        "pedir un préstamo"
+      ]
+    },
+    "example": {
+      "ja": "1. 彼女は床から鍵を拾い上げた。\n2. この会話を録音してもいいですか。\n3. カメラが一部始終を撮影していた。\n4. 警察は女性の目撃者の氏名などを記録した。\n5. 診察の後、彼は入院することになった。\n6. 議題に新しい項目を加えた。\n7. 雨の後、土は多くの水分を吸収する。\n8. あれだけ話をした後では、新しい情報はもうほとんど頭に入らなかった。\n9. 来週、ドイツの事務所に連絡を取ります。\n10. 中断を挟んで、双方は交渉を再開した。\n11. 改装のために、彼らは融資を受けた。\n12. 聴衆はその提案を慎重に受け止めた。\n13. そのホールは最大800人を収容できる。\n14. この種目では、彼女は一流の選手たちと互角に渡り合える。",
+      "de": "1. Sie nahm den Schlüssel vom Boden auf.\n2. Darf ich das Gespräch aufnehmen?\n3. Die Kamera hat den gesamten Vorgang aufgenommen.\n4. Die Polizei nahm die Personalien der Zeugin auf.\n5. Nach der Untersuchung wurde er stationär aufgenommen.\n6. Wir haben einen neuen Punkt in die Tagesordnung aufgenommen.\n7. Die Erde nimmt nach dem Regen viel Wasser auf.\n8. Nach so vielen Gesprächen konnte ich kaum noch neue Informationen aufnehmen.\n9. Wir nehmen nächste Woche Kontakt mit der deutschen Kanzlei auf.\n10. Nach einer Pause nahmen beide Seiten die Verhandlungen wieder auf.\n11. Für den Umbau haben sie einen Kredit aufgenommen.\n12. Das Publikum nahm den Vorschlag mit Zurückhaltung auf.\n13. Die Halle kann bis zu 800 Personen aufnehmen.\n14. In dieser Disziplin kann sie es mit den Besten aufnehmen."
+    },
+    "task": {
+      "ja": "aufnehmen を使って独訳する。①この会話を録音してもいいですか。②警察は目撃者の氏名などを記録した。③議題に新しい項目を加えた。④来週、ドイツの事務所に連絡を取ります。⑤双方は交渉を再開した。⑥彼女は一流の選手たちと渡り合える。⑥では es と mit ＋与格を使う。",
+      "de": "Formuliere sechs Sätze mit aufnehmen: ① Bitte um Erlaubnis für eine Tonaufnahme, ② Erfassung der Personalien eines Zeugen, ③ Ergänzung der Tagesordnung, ④ Kontakt zu einer deutschen Kanzlei in der nächsten Woche, ⑤ Fortsetzung von Verhandlungen, ⑥ eine Sportlerin, die sich mit den Besten messen kann. Verwende in ⑥ es und mit + Dativ."
+    }
   }
 ]
