@@ -1743,5 +1743,137 @@
       "ja": "独訳する。①気象当局は明日の雪を予報している。②モデルは需要の増加を予測した。③市場がどう反応するかは予測しにくい。④主催者はイベント開催を発表したが、来場者数は予測できない。④は ankündigen と vorhersagen を使う。",
       "de": "Formuliere vier Sätze: ① Schnee für morgen laut Wetterdienst, ② erwarteter Nachfrageanstieg laut einem Modell, ③ schwer vorhersagbare Marktreaktion, ④ eine angekündigte Veranstaltung mit schwer vorhersagbarer Besucherzahl. Verwende in ④ ankündigen und vorhersagen."
     }
+  },
+  {
+    "id": "einwandfrei",
+    "sid": "2026-00393",
+    "word": "einwandfrei",
+    "tags": [
+      "adj",
+      "quality",
+      "technology",
+      "condition",
+      "everyday"
+    ],
+    "level": "B2",
+    "freq": "often",
+    "grammar": {
+      "pos": "adj",
+      "attributive": true,
+      "predicative": true,
+      "adverbial": true,
+      "register": "Standardsprachlich; als alleinstehende Zustimmung auch umgangssprachlich.",
+      "patterns": [
+        "in einwandfreiem Zustand sein",
+        "einwandfrei funktionieren",
+        "technisch / formal / sprachlich einwandfrei sein",
+        "etwas einwandfrei ausführen"
+      ],
+      "declension_examples": [
+        "ein einwandfreier Zustand",
+        "eine einwandfreie Übersetzung",
+        "ein einwandfreies Gerät",
+        "in einwandfreiem Zustand"
+      ],
+      "usage_note": "Vor einem Substantiv wird einwandfrei flektiert. In 'Das Gerät ist einwandfrei' und 'Das Gerät funktioniert einwandfrei' bleibt es unverändert. In der üblichen Bedeutung sind Steigerungsformen wenig gebräuchlich.",
+      "word_family": [
+        "der Einwand",
+        "einwenden",
+        "einwandfrei",
+        "die Einwandfreiheit"
+      ]
+    },
+    "pronunciation": {
+      "ipa": "/ˈaɪ̯nvantfʁaɪ̯/"
+    },
+    "meaning": {
+      "ja": "① 状態や仕上がりに欠陥・落ち度がない、申し分ない。② 機器の動作や作業が問題なく、きちんと行われる。③【口語・単独で】ばっちり、いいね。",
+      "de": "① Ohne erkennbare Mängel oder Beanstandungen. ② Bei Abläufen und Funktionen: ordnungsgemäß und ohne Störungen. ③ Umgangssprachlich als selbstständige Reaktion: sehr gut, das passt."
+    },
+    "nuance": {
+      "ja": "文脈で問題にしている基準を満たしているという評価。technisch einwandfrei と言えば機能や技術面が対象で、中古品の外観に傷があっても使える。formal einwandfrei は書類の形式が整っていることを示す。fehlerfrei は誤りがないことに重点があり、たとえば入力データや計算に使いやすい。reibungslos は手続きや進行が滞らないことを表す。makellos は目につく欠点や傷が一つもないという、外観や仕上がりにもよく使う語。unbedenklich は安全性などの観点で懸念がないこと。文脈に応じて、einwandfrei は「問題なし」「正常に」「申し分ない」と訳し分けられる。",
+      "de": "Einwandfrei bewertet etwas nach dem jeweils relevanten Maßstab. Bei 'technisch einwandfrei' geht es um die Funktion oder technische Beschaffenheit. Gebrauchsspuren können trotzdem vorhanden sein. 'Formal einwandfrei' bezieht sich auf die Einhaltung formaler Anforderungen. Fehlerfrei betont das Fehlen von Fehlern, etwa in einer Berechnung. Reibungslos bezeichnet einen Ablauf ohne Störungen oder Verzögerungen. Makellos hebt das Fehlen sichtbarer oder sonstiger Makel hervor. Unbedenklich drückt aus, dass etwa aus Sicht der Sicherheit keine Bedenken bestehen."
+    },
+    "minimal": {
+      "ja": "einwandfrei＝基準に照らして問題がない／fehlerfrei＝誤りがない／mängelfrei＝欠陥がない／reibungslos＝滞りなく進む／makellos＝傷や欠点がない／unbedenklich＝懸念がない。反対表現は mangelhaft（不備がある）や fehlerhaft（誤りがある）。",
+      "de": "einwandfrei = ohne Beanstandung nach dem jeweiligen Maßstab. Fehlerfrei = ohne Fehler. Mängelfrei = ohne Mängel. Reibungslos = ohne Hindernisse im Ablauf. Makellos = ohne Makel. Unbedenklich = ohne Anlass zu Bedenken. Als Gegenausdrücke kommen je nach Kontext mangelhaft oder fehlerhaft infrage."
+    },
+    "etymology": {
+      "ja": "Einwand（異議、反論）と -frei（～がない）の複合語。「異議を唱える理由がない」から「問題がない、申し分ない」という意味になる。",
+      "de": "Zusammengesetzt aus Einwand und -frei. Die Bildung verweist darauf, dass etwas keinen Anlass zu einem Einwand oder einer Beanstandung bietet."
+    },
+    "collocations": [
+      {
+        "de": "in einwandfreiem Zustand sein",
+        "ja": "状態に問題がない"
+      },
+      {
+        "de": "in einwandfreiem Zustand ankommen",
+        "ja": "傷みのない状態で届く"
+      },
+      {
+        "de": "einwandfrei funktionieren",
+        "ja": "正常に動作する"
+      },
+      {
+        "de": "einwandfrei laufen",
+        "ja": "問題なく動く"
+      },
+      {
+        "de": "technisch einwandfrei",
+        "ja": "技術面・動作に問題がない"
+      },
+      {
+        "de": "formal einwandfrei",
+        "ja": "形式上問題がない"
+      },
+      {
+        "de": "sprachlich einwandfrei",
+        "ja": "言葉遣いに問題がない"
+      },
+      {
+        "de": "etwas handwerklich einwandfrei ausführen",
+        "ja": "技術的に申し分なく仕上げる"
+      },
+      {
+        "de": "einwandfreie Ware",
+        "ja": "不備のない商品"
+      },
+      {
+        "de": "einwandfreie Qualität",
+        "ja": "申し分のない品質"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "in perfect working order",
+        "faultless",
+        "flawless",
+        "properly (function)"
+      ],
+      "it": [
+        "impeccabile",
+        "in perfette condizioni",
+        "funzionare perfettamente"
+      ],
+      "fr": [
+        "irréprochable",
+        "en parfait état",
+        "fonctionner parfaitement"
+      ],
+      "es": [
+        "impecable",
+        "en perfecto estado",
+        "funcionar perfectamente"
+      ]
+    },
+    "example": {
+      "ja": "1. アップデート後、アプリはまた問題なく動いている。\n2. その中古時計は動作に問題はないが、傷が少しある。\n3. 機器の状態は申し分ない。\n4. 商品は予定どおり、傷みのない状態で届いた。\n5. 訳文に言葉遣いの問題はないが、その専門用語を一般的な表現で訳しすぎている。\n6. その仕事は技術的に申し分ない仕上がりだった。\n7. 書類は形式上問題がない。\n8. 「今晩ファイルを送るね」「ばっちり、ありがとう！」",
+      "de": "1. Seit dem Update funktioniert die App wieder einwandfrei.\n2. Die gebrauchte Uhr ist technisch einwandfrei, hat aber ein paar Kratzer.\n3. Das Gerät ist in einwandfreiem Zustand.\n4. Die Ware kam pünktlich und in einwandfreiem Zustand an.\n5. Die Übersetzung ist sprachlich einwandfrei, gibt den Fachbegriff aber zu allgemein wieder.\n6. Die Arbeit wurde handwerklich einwandfrei ausgeführt.\n7. Die Unterlagen sind formal einwandfrei.\n8. „Ich schicke dir die Datei heute Abend.“ – „Einwandfrei, danke!“"
+    },
+    "task": {
+      "ja": "独訳する。①アップデート後、アプリはまた問題なく動いている。②中古時計は動作に問題がないが、傷が少しある。③商品は申し分ない状態で届いた。④書類は形式上問題がない。③は in ＋与格を使う。",
+      "de": "Formuliere vier Sätze über ① eine funktionierende App nach einem Update, ② eine technisch einwandfreie gebrauchte Uhr mit Kratzern, ③ den Zustand gelieferter Ware, ④ formal korrekte Unterlagen. Verwende in ③ in mit Dativ."
+    }
   }
 ]
