@@ -2013,5 +2013,150 @@
       "ja": "独訳する。①後任への引き継ぎは滞りなく進んだ。②申し込み手続きが円滑に進むようにします。③データ転送はスムーズに終わり、新しいスマホは問題なく動いている。④切り替えはおおむね順調だった。②は名詞を修飾する形、③は reibungslos と einwandfrei の両方を使う。",
       "de": "Formuliere vier Sätze über ① eine Übergabe an eine Nachfolgerin, ② Maßnahmen für einen guten Ablauf der Anmeldung, ③ eine Datenübertragung und ein funktionierendes Handy, ④ eine weitgehend störungsfreie Umstellung. Verwende in ② die attributive Form, in ③ reibungslos für die Übertragung und einwandfrei für das Handy."
     }
+  },
+  {
+    "id": "einwand",
+    "sid": "2026-00395",
+    "word": "Einwand",
+    "tags": [
+      "noun",
+      "argumentation",
+      "discussion",
+      "business",
+      "law"
+    ],
+    "level": "B2",
+    "freq": "often",
+    "grammar": {
+      "pos": "noun",
+      "gender": "m",
+      "article": "der",
+      "plural": "die Einwände",
+      "genitive": "des Einwands / des Einwandes",
+      "declension": {
+        "singular": {
+          "nominative": "der Einwand",
+          "accusative": "den Einwand",
+          "dative": "dem Einwand",
+          "genitive": "des Einwands / des Einwandes"
+        },
+        "plural": {
+          "nominative": "die Einwände",
+          "accusative": "die Einwände",
+          "dative": "den Einwänden",
+          "genitive": "der Einwände"
+        }
+      },
+      "patterns": [
+        "einen Einwand gegen etwas (Akk.) haben",
+        "einen Einwand erheben / vorbringen",
+        "den Einwand erheben, dass …",
+        "auf einen Einwand (Akk.) eingehen",
+        "einem Einwand (Dat.) begegnen",
+        "keine Einwände haben"
+      ],
+      "usage_note": "Gegen steht mit Akkusativ. Im Plural steht der Umlaut: Einwände. Der Dativ Plural lautet den Einwänden. Das trennbare Verb einwenden lautet im Präteritum etwa wandte ein oder wendete ein und im Partizip II eingewandt oder eingewendet.",
+      "word_family": [
+        "der Einwand",
+        "einwenden",
+        "die Einwendung",
+        "einwandfrei"
+      ]
+    },
+    "pronunciation": {
+      "ipa": "/ˈaɪ̯nvant/"
+    },
+    "meaning": {
+      "ja": "異議、反論、異論。提案・主張・判断などに対して示す反対意見や、その根拠となる指摘。",
+      "de": "Ein Argument oder Vorbehalt, den man gegen einen Vorschlag, eine Behauptung oder eine Entscheidung vorbringt."
+    },
+    "nuance": {
+      "ja": "反対の理由や問題点を一つの論点として示す語。Ich habe einen Einwand. は提案全体の拒否を意味するとは限らず、一部への異議や修正を求める指摘にも使える。Bedenken は費用や安全性への懸念など、ためらいの理由に焦点を置く。Gegenargument は相手の主張に対抗する論拠。Widerspruch は反対を表明する行為や、内容同士の矛盾にも使う。手続によっては Widerspruch や Einspruch が正式名称になるので、手続名を指す場面では文書で使われている名称に合わせる。Keine Einwände. は「異議なし」で、積極的に賛成するなら Ich bin dafür. と言える。形容詞 einwandfrei は「異議を唱える理由がない」という組み立てで、機器や書類などにも使う。",
+      "de": "Ein Einwand richtet sich gegen einen Vorschlag, eine Behauptung oder einen Teil davon und bringt einen Punkt zur Sprache, der dagegenspricht. Wer einen Einwand hat, kann den Grundgedanken dennoch unterstützen. Bedenken betonen Zweifel oder Vorbehalte, etwa wegen der Kosten. Ein Gegenargument ist ein Argument gegen eine Position. Widerspruch kann den erklärten Widerspruch gegen eine Aussage oder einen Widerspruch zwischen Aussagen bezeichnen. Widerspruch und Einspruch können in bestimmten Verfahren feste Bezeichnungen sein. 'Keine Einwände' signalisiert, dass man nichts dagegen vorzubringen hat. 'Ich bin dafür' drückt aktive Zustimmung aus. Einwandfrei ist aus Einwand und -frei gebildet und kann etwa die Funktion eines Geräts oder den Zustand einer Sache bewerten."
+    },
+    "minimal": {
+      "ja": "Einwand＝提案・主張への異議や指摘／Bedenken＝懸念・ためらい／Gegenargument＝反対の論拠／Widerspruch＝反対の表明、矛盾、制度上の異議申立て／Einspruch＝異議の表明、特定の手続での異議申立て／Einwendung＝異議・反論を表す、特に書面や実務で見かける語。",
+      "de": "Einwand = vorgebrachter Punkt gegen einen Vorschlag oder eine Aussage. Bedenken = Zweifel oder Vorbehalte. Gegenargument = Argument gegen eine Position. Widerspruch = Widersprechen, Unvereinbarkeit von Aussagen oder verfahrensbezogene Bezeichnung. Einspruch = erhobener Protest oder verfahrensbezogene Bezeichnung. Einwendung = vorgebrachter Einwand, häufig auch in schriftlichen oder förmlichen Zusammenhängen."
+    },
+    "etymology": {
+      "ja": "分離動詞 einwenden（異議を唱える、反論する）に対応する名詞。同じ語族の einwandfrei は Einwand に「〜のない」を表す -frei が付いた形。",
+      "de": "Einwand ist das zum trennbaren Verb einwenden gehörende Substantiv. Das Adjektiv einwandfrei verbindet Einwand mit dem Bestandteil -frei."
+    },
+    "collocations": [
+      {
+        "de": "einen Einwand gegen den Vorschlag haben",
+        "ja": "提案に異議がある"
+      },
+      {
+        "de": "keine Einwände haben",
+        "ja": "異議がない"
+      },
+      {
+        "de": "keine Einwände erheben",
+        "ja": "異議を唱えない"
+      },
+      {
+        "de": "einen Einwand vorbringen",
+        "ja": "異議を述べる"
+      },
+      {
+        "de": "den Einwand erheben, dass …",
+        "ja": "〜だと異議を唱える"
+      },
+      {
+        "de": "ein berechtigter Einwand",
+        "ja": "もっともな異議"
+      },
+      {
+        "de": "ein grundsätzlicher Einwand",
+        "ja": "根本的な異議"
+      },
+      {
+        "de": "auf einen Einwand eingehen",
+        "ja": "異議を取り上げて応答する"
+      },
+      {
+        "de": "einen Einwand entkräften",
+        "ja": "異議の根拠を崩す"
+      },
+      {
+        "de": "einen Einwand zurückweisen",
+        "ja": "異議を退ける"
+      },
+      {
+        "de": "einem Einwand zuvorkommen",
+        "ja": "異議が出る前に先回りして対応する"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "objection",
+        "reservation",
+        "counterargument"
+      ],
+      "it": [
+        "obiezione",
+        "riserva",
+        "controargomentazione"
+      ],
+      "fr": [
+        "objection",
+        "réserve",
+        "contre-argument"
+      ],
+      "es": [
+        "objeción",
+        "reparo",
+        "contraargumento"
+      ]
+    },
+    "example": {
+      "ja": "1. その提案に異議のある人はいますか。\n2. 私の方からは異議ありません。このまま草案を送れます。\n3. 一点異議があります。その期限は小規模事業者には短すぎます。\n4. 彼女は、請求書に同じ作業が二重計上されていると指摘して異議を述べた。\n5. 査読者は採用された手法に異議を唱えた。\n6. 追加の測定データによって、その反論は説得力を失った。\n7. 報告書は近隣住民が示した異議を取り上げている。\n8. 費用面では懸念がありますが、計画そのものに異議はありません。\n9. 相手方は、その構成要件は明細書に開示されていないと反論した。",
+      "de": "1. Hat jemand Einwände gegen den Vorschlag?\n2. Von meiner Seite gibt es keine Einwände. Wir können den Entwurf so verschicken.\n3. Ich habe einen Einwand: Die Frist ist für kleine Betriebe zu kurz.\n4. Sie erhob den Einwand, dass in der Rechnung dieselbe Leistung zweimal aufgeführt sei.\n5. Die Gutachterin erhob einen Einwand gegen die gewählte Methode.\n6. Die zusätzlichen Messdaten entkräfteten den Einwand.\n7. Der Bericht geht auf die Einwände der Anwohner ein.\n8. Ich habe Bedenken wegen der Kosten, aber keinen grundsätzlichen Einwand gegen das Vorhaben.\n9. Die Gegenseite wandte ein, dass die Beschreibung das Merkmal nicht offenbare."
+    },
+    "task": {
+      "ja": "独訳する。①その提案に異議のある人はいますか。②私の方からは異議ありません。このまま草案を送れます。③追加の測定データで、その反論の根拠を崩した。④費用面では懸念があるが、計画そのものに異議はない。④では Bedenken と Einwand を使い分ける。",
+      "de": "Formuliere vier Sätze über ① mögliche Einwände gegen einen Vorschlag, ② Zustimmung im Sinne von 'keine Einwände' zum Versand eines Entwurfs, ③ die Entkräftung eines Einwands durch weitere Messdaten, ④ Kostenvorbehalte ohne grundsätzlichen Einwand gegen ein Vorhaben. Verwende in ④ Bedenken und Einwand."
+    }
   }
 ]
