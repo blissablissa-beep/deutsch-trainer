@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ja" data-theme="dark" class="appendix-page">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Appendix | Deutsch Trainer</title>
+  <script>
+    try {
+      const settings = document.documentElement;
+      if (localStorage.getItem("deutsch_trainer_theme_v3") === "light") {
+        settings.dataset.theme = "light";
+      }
+      if (localStorage.getItem("deutsch_trainer_ui_language_v3") === "de") {
+        settings.lang = "de";
+      }
+    } catch {
+      // The default language and theme also work without local storage.
+    }
+  </script>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-top">
+      <h1 class="app-title">Appendix</h1>
+      <a class="small-button appendix-link" href="./"><span lang="ja">辞書に戻る</span><span lang="de">Zurück zum Wörterbuch</span></a>
+    </div>
+  </header>
+  <main class="app-main appendix-main">
+      <nav class="panel appendix-nav" aria-labelledby="appendix-contents">
+        <h2 id="appendix-contents"><span lang="ja">目次</span><span lang="de">Inhalt</span></h2>
+        <ul>
+          <li><a href="#articles"><span lang="ja">定冠詞・不定冠詞</span><span lang="de">Bestimmter und unbestimmter Artikel</span></a></li>
+          <li><a href="#nouns"><span lang="ja">名詞の格変化</span><span lang="de">Deklination der Nomen</span></a></li>
+          <li><a href="#possessive-articles"><span lang="ja">名詞の前の所有冠詞</span><span lang="de">Possessivartikel vor einem Nomen</span></a></li>
+          <li><a href="#possessive-pronouns"><span lang="ja">名詞の代わりに使う所有代名詞</span><span lang="de">Selbstständige Possessivpronomen</span></a></li>
+          <li><a href="#adjectives"><span lang="ja">形容詞の語尾</span><span lang="de">Adjektivendungen</span></a></li>
+        </ul>
+      </nav>
+      <section id="articles" class="panel appendix-section">
+        <h2 id="articles-title"><span lang="ja">定冠詞・不定冠詞</span><span lang="de">Bestimmter und unbestimmter Artikel</span></h2>
+        <h3 id="definite"><span lang="ja">定冠詞</span><span lang="de">Bestimmter Artikel</span></h3>
+        <div class="appendix-table-wrap" role="group" aria-labelledby="definite" tabindex="0">
+          <table>
+            <thead><tr><th scope="col"><span lang="ja">格</span><span lang="de">Kasus</span></th><th scope="col"><span lang="ja">男性</span><span lang="de">Maskulin</span></th><th scope="col"><span lang="ja">女性</span><span lang="de">Feminin</span></th><th scope="col"><span lang="ja">中性</span><span lang="de">Neutrum</span></th><th scope="col"><span lang="ja">複数</span><span lang="de">Plural</span></th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span lang="de">Nominativ</span></th><td lang="de">der</td><td lang="de">die</td><td lang="de">das</td><td lang="de">die</td></tr>
+              <tr><th scope="row"><span lang="de">Akkusativ</span></th><td lang="de">den</td><td lang="de">die</td><td lang="de">das</td><td lang="de">die</td></tr>
+              <tr><th scope="row"><span lang="de">Dativ</span></th><td lang="de">dem</td><td lang="de">der</td><td lang="de">dem</td><td lang="de">den</td></tr>
+              <tr><th scope="row"><span lang="de">Genitiv</span></th><td lang="de">des</td><td lang="de">der</td><td lang="de">des</td><td lang="de">der</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3 id="indefinite"><span lang="ja">不定冠詞</span><span lang="de">Unbestimmter Artikel</span></h3>
+        <div class="appendix-table-wrap" role="group" aria-labelledby="indefinite" tabindex="0">
+          <table>
+            <thead><tr><th scope="col"><span lang="ja">格</span><span lang="de">Kasus</span></th><th scope="col"><span lang="ja">男性</span><span lang="de">Maskulin</span></th><th scope="col"><span lang="ja">女性</span><span lang="de">Feminin</span></th><th scope="col"><span lang="ja">中性</span><span lang="de">Neutrum</span></th><th scope="col"><span lang="ja">複数</span><span lang="de">Plural</span></th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span lang="de">Nominativ</span></th><td lang="de">ein</td><td lang="de">eine</td><td lang="de">ein</td><td lang="de">—</td></tr>
+              <tr><th scope="row"><span lang="de">Akkusativ</span></th><td lang="de">einen</td><td lang="de">eine</td><td lang="de">ein</td><td lang="de">—</td></tr>
+              <tr><th scope="row"><span lang="de">Dativ</span></th><td lang="de">einem</td><td lang="de">einer</td><td lang="de">einem</td><td lang="de">—</td></tr>
+              <tr><th scope="row"><span lang="de">Genitiv</span></th><td lang="de">eines</td><td lang="de">einer</td><td lang="de">eines</td><td lang="de">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="appendix-note"><span lang="ja">複数の不定冠詞は「—」。たとえば <i lang="de">ein Buch</i>（一冊の本）に対し、複数なら <i lang="de">Bücher</i>（本）と表せる。</span><span lang="de">Der unbestimmte Artikel hat keine Pluralformen: <i>ein Buch</i>, im Plural <i>Bücher</i>.</span></p>
+      </section>
+      <section id="nouns" class="panel appendix-section">
+        <h2 id="nouns-title"><span lang="ja">名詞の格変化</span><span lang="de">Deklination der Nomen</span></h2>
+        <div class="appendix-table-wrap" role="group" aria-labelledby="nouns-title" tabindex="0">
+          <table>
+            <thead><tr><th scope="col"><span lang="ja">格</span><span lang="de">Kasus</span></th><th scope="col"><span lang="ja">男性</span><span lang="de">Maskulin</span></th><th scope="col"><span lang="ja">女性</span><span lang="de">Feminin</span></th><th scope="col"><span lang="ja">中性</span><span lang="de">Neutrum</span></th><th scope="col"><span lang="ja">複数</span><span lang="de">Plural</span></th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span lang="de">Nominativ</span></th><td lang="de">der Tag</td><td lang="de">die Frau</td><td lang="de">das Kind</td><td lang="de">die Kinder</td></tr>
+              <tr><th scope="row"><span lang="de">Akkusativ</span></th><td lang="de">den Tag</td><td lang="de">die Frau</td><td lang="de">das Kind</td><td lang="de">die Kinder</td></tr>
+              <tr><th scope="row"><span lang="de">Dativ</span></th><td lang="de">dem Tag</td><td lang="de">der Frau</td><td lang="de">dem Kind</td><td lang="de">den Kindern</td></tr>
+              <tr><th scope="row"><span lang="de">Genitiv</span></th><td lang="de">des Tages</td><td lang="de">der Frau</td><td lang="de">des Kindes</td><td lang="de">der Kinder</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="appendix-note"><span lang="ja">男性・中性の単数属格では、名詞に <b>-s / -es</b> が付くことが多い。複数与格では、複数形が <b>-n</b> や <b>-s</b> で終わらなければ原則 <b>-n</b> を加える。<i lang="de">mit Kindern / mit Frauen / mit Autos</i>。</span><span lang="de">Im Genitiv Singular erhalten maskuline und neutrale Nomen häufig <b>-s / -es</b>. Im Dativ Plural kommt in der Regel <b>-n</b> hinzu, wenn der Plural nicht bereits auf <b>-n</b> oder <b>-s</b> endet: <i>mit Kindern / mit Frauen / mit Autos</i>.</span></p>
+        <p class="appendix-note"><span lang="ja">男性名詞の弱変化では、単数主格以外に <b>-n / -en</b> が付く。<i lang="de">der Student → den / dem / des Studenten</i>。</span><span lang="de">Bei der schwachen Deklination steht im Singular außerhalb des Nominativs <b>-n / -en</b>: <i>der Student → den / dem / des Studenten</i>.</span></p>
+      </section>
+      <section id="possessive-articles" class="panel appendix-section">
+        <h2 id="possessive-articles-title"><span lang="ja">名詞の前の所有冠詞</span><span lang="de">Possessivartikel vor einem Nomen</span></h2>
+        <p class="appendix-note"><span lang="ja">持ち主に応じて語幹を選び、後ろの名詞の性・数と、文中での格に合わせて語尾を選ぶ。<i lang="de">sein Hund / seine Katze</i> はどちらも「彼の」。</span><span lang="de">Der Besitzer bestimmt den Stamm. Genus und Numerus des folgenden Nomens sowie der Kasus bestimmen die Endung: <i>sein Hund / seine Katze</i>.</span></p>
+        <h3 id="owners"><span lang="ja">持ち主と語幹</span><span lang="de">Person und Stamm</span></h3>
+        <div class="appendix-table-wrap" role="group" aria-labelledby="owners" tabindex="0">
+          <table>
+            <thead><tr><th scope="col"><span lang="ja">持ち主</span><span lang="de">Person</span></th><th scope="col"><span lang="ja">語幹</span><span lang="de">Stamm</span></th><th scope="col"><span lang="ja">例</span><span lang="de">Beispiel</span></th></tr></thead>
+            <tbody>
+              <tr><th scope="row">ich</th><td lang="de">mein-</td><td lang="de">mein Buch</td></tr>
+              <tr><th scope="row">du</th><td lang="de">dein-</td><td lang="de">dein Buch</td></tr>
+              <tr><th scope="row">er / es</th><td lang="de">sein-</td><td lang="de">sein Buch</td></tr>
+              <tr><th scope="row">sie (Sg.)</th><td lang="de">ihr-</td><td lang="de">ihr Buch</td></tr>
+              <tr><th scope="row">wir</th><td lang="de">unser-</td><td lang="de">unser Buch</td></tr>
+              <tr><th scope="row">ihr</th><td lang="de">euer-</td><td lang="de">euer Buch</td></tr>
+              <tr><th scope="row">sie (Pl.)</th><td lang="de">ihr-</td><td lang="de">ihr Buch</td></tr>
+              <tr><th scope="row">Sie</th><td lang="de">Ihr-</td><td lang="de">Ihr Buch</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3 id="mein"><span lang="ja">格変化の例</span><span lang="de">Deklination am Beispiel von</span> <i lang="de">mein-</i></h3>
+        <div class="appendix-table-wrap" role="group" aria-labelledby="mein" tabindex="0">
+          <table>
+            <thead><tr><th scope="col"><span lang="ja">格</span><span lang="de">Kasus</span></th><th scope="col"><span lang="ja">男性</span><span lang="de">Maskulin</span></th><th scope="col"><span lang="ja">女性</span><span lang="de">Feminin</span></th><th scope="col"><span lang="ja">中性</span><span lang="de">Neutrum</span></th><th scope="col"><span lang="ja">複数</span><span lang="de">Plural</span></th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span lang="de">Nominativ</span></th><td lang="de">mein</td><td lang="de">meine</td><td lang="de">mein</td><td lang="de">meine</td></tr>
+              <tr><th scope="row"><span lang="de">Akkusativ</span></th><td lang="de">meinen</td><td lang="de">meine</td><td lang="de">mein</td><td lang="de">meine</td></tr>
+              <tr><th scope="row"><span lang="de">Dativ</span></th><td lang="de">meinem</td><td lang="de">meiner</td><td lang="de">meinem</td><td lang="de">meinen</td></tr>
+              <tr><th scope="row"><span lang="de">Genitiv</span></th><td lang="de">meines</td><td lang="de">meiner</td><td lang="de">meines</td><td lang="de">meiner</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="appendix-note"><span lang="ja"><i lang="de">euer</i> に語尾が付くと <i lang="de">eure, euren, eurem</i> のように、ふつう語幹の二つ目の <b>e</b> が落ちる。敬称の <i lang="de">Ihr</i> は大文字。</span><span lang="de">Mit Endung fällt das zweite <b>e</b> von <i>euer</i> gewöhnlich weg: <i>eure, euren, eurem</i>. Die Höflichkeitsform <i>Ihr</i> wird großgeschrieben.</span></p>
+      </section>
+      <section id="possessive-pronouns" class="panel appendix-section">
+        <h2 id="possessive-pronouns-title"><span lang="ja">名詞の代わりに使う所有代名詞</span><span lang="de">Selbstständige Possessivpronomen</span></h2>
+        <p class="appendix-note"><span lang="ja">名詞を繰り返さず、それ自体で「私のもの」などを表す。<i lang="de">Ist das dein Hund? – Ja, das ist meiner.</i>（それは君の犬？―うん、私のだよ。）</span><span lang="de">Das Pronomen ersetzt eine Nominalgruppe: <i>Ist das dein Hund? – Ja, das ist meiner.</i></span></p>
+        <h3 id="meiner"><span lang="ja">よく使う3つの格（mein-）</span><span lang="de">Drei häufige Kasus mit mein-</span></h3>
+        <div class="appendix-table-wrap" role="group" aria-labelledby="meiner" tabindex="0">
+          <table>
+            <thead><tr><th scope="col"><span lang="ja">格</span><span lang="de">Kasus</span></th><th scope="col"><span lang="ja">男性</span><span lang="de">Maskulin</span></th><th scope="col"><span lang="ja">女性</span><span lang="de">Feminin</span></th><th scope="col"><span lang="ja">中性</span><span lang="de">Neutrum</span></th><th scope="col"><span lang="ja">複数</span><span lang="de">Plural</span></th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span lang="de">Nominativ</span></th><td lang="de">meiner</td><td lang="de">meine</td><td lang="de">meins / meines</td><td lang="de">meine</td></tr>
+              <tr><th scope="row"><span lang="de">Akkusativ</span></th><td lang="de">meinen</td><td lang="de">meine</td><td lang="de">meins / meines</td><td lang="de">meine</td></tr>
+              <tr><th scope="row"><span lang="de">Dativ</span></th><td lang="de">meinem</td><td lang="de">meiner</td><td lang="de">meinem</td><td lang="de">meinen</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="appendix-note"><span lang="ja"><i lang="de">mein Buch</i>（私の本）の <i lang="de">mein</i> は名詞の前。<i lang="de">Das ist meins.</i>（それは私のだ）の <i lang="de">meins</i> は名詞の代わりに使う。</span><span lang="de">In <i>mein Buch</i> steht <i>mein</i> vor einem Nomen. In <i>Das ist meins</i> steht <i>meins</i> für die ganze Nominalgruppe.</span></p>
+      </section>
+      <section id="adjectives" class="panel appendix-section">
+        <h2 id="adjectives-title"><span lang="ja">形容詞の語尾</span><span lang="de">Adjektivendungen</span></h2>
+        <p class="appendix-note"><span lang="ja">定冠詞、不定冠詞、冠詞なしで、名詞の前に置く形容詞の語尾が変わる。<i lang="de">der gute Wein / ein guter Wein / guter Wein</i>。</span><span lang="de">Vor einem Nomen hängt die Adjektivendung vom Artikel ab: <i>der gute Wein / ein guter Wein / guter Wein</i>.</span></p>
+        <h3 id="adj-definite"><span lang="ja">定冠詞の後</span><span lang="de">Nach bestimmtem Artikel</span></h3>
+        <div class="appendix-table-wrap" role="group" aria-labelledby="adj-definite" tabindex="0">
+          <table>
+            <thead><tr><th scope="col"><span lang="ja">格</span><span lang="de">Kasus</span></th><th scope="col"><span lang="ja">男性</span><span lang="de">Maskulin</span></th><th scope="col"><span lang="ja">女性</span><span lang="de">Feminin</span></th><th scope="col"><span lang="ja">中性</span><span lang="de">Neutrum</span></th><th scope="col"><span lang="ja">複数</span><span lang="de">Plural</span></th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span lang="de">Nominativ</span></th><td lang="de">-e</td><td lang="de">-e</td><td lang="de">-e</td><td lang="de">-en</td></tr>
+              <tr><th scope="row"><span lang="de">Akkusativ</span></th><td lang="de">-en</td><td lang="de">-e</td><td lang="de">-e</td><td lang="de">-en</td></tr>
+              <tr><th scope="row"><span lang="de">Dativ</span></th><td lang="de">-en</td><td lang="de">-en</td><td lang="de">-en</td><td lang="de">-en</td></tr>
+              <tr><th scope="row"><span lang="de">Genitiv</span></th><td lang="de">-en</td><td lang="de">-en</td><td lang="de">-en</td><td lang="de">-en</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3 id="adj-mixed"><span lang="ja">不定冠詞・所有冠詞・kein の後</span><span lang="de">Nach unbestimmtem Artikel, Possessivartikel oder kein</span></h3>
+        <div class="appendix-table-wrap" role="group" aria-labelledby="adj-mixed" tabindex="0">
+          <table>
+            <thead><tr><th scope="col"><span lang="ja">格</span><span lang="de">Kasus</span></th><th scope="col"><span lang="ja">男性</span><span lang="de">Maskulin</span></th><th scope="col"><span lang="ja">女性</span><span lang="de">Feminin</span></th><th scope="col"><span lang="ja">中性</span><span lang="de">Neutrum</span></th><th scope="col"><span lang="ja">複数</span><span lang="de">Plural</span></th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span lang="de">Nominativ</span></th><td lang="de">-er</td><td lang="de">-e</td><td lang="de">-es</td><td lang="de">-en</td></tr>
+              <tr><th scope="row"><span lang="de">Akkusativ</span></th><td lang="de">-en</td><td lang="de">-e</td><td lang="de">-es</td><td lang="de">-en</td></tr>
+              <tr><th scope="row"><span lang="de">Dativ</span></th><td lang="de">-en</td><td lang="de">-en</td><td lang="de">-en</td><td lang="de">-en</td></tr>
+              <tr><th scope="row"><span lang="de">Genitiv</span></th><td lang="de">-en</td><td lang="de">-en</td><td lang="de">-en</td><td lang="de">-en</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="appendix-note"><span lang="ja">複数欄は <i lang="de">meine guten Bücher / keine guten Bücher</i> のような所有冠詞・<i lang="de">kein</i> の場合。</span><span lang="de">Die Pluralspalte gilt für Possessivartikel und <i>kein</i>, etwa <i>meine guten Bücher / keine guten Bücher</i>.</span></p>
+        <h3 id="adj-strong"><span lang="ja">冠詞がない場合</span><span lang="de">Ohne Artikel</span></h3>
+        <div class="appendix-table-wrap" role="group" aria-labelledby="adj-strong" tabindex="0">
+          <table>
+            <thead><tr><th scope="col"><span lang="ja">格</span><span lang="de">Kasus</span></th><th scope="col"><span lang="ja">男性</span><span lang="de">Maskulin</span></th><th scope="col"><span lang="ja">女性</span><span lang="de">Feminin</span></th><th scope="col"><span lang="ja">中性</span><span lang="de">Neutrum</span></th><th scope="col"><span lang="ja">複数</span><span lang="de">Plural</span></th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span lang="de">Nominativ</span></th><td lang="de">-er</td><td lang="de">-e</td><td lang="de">-es</td><td lang="de">-e</td></tr>
+              <tr><th scope="row"><span lang="de">Akkusativ</span></th><td lang="de">-en</td><td lang="de">-e</td><td lang="de">-es</td><td lang="de">-e</td></tr>
+              <tr><th scope="row"><span lang="de">Dativ</span></th><td lang="de">-em</td><td lang="de">-er</td><td lang="de">-em</td><td lang="de">-en</td></tr>
+              <tr><th scope="row"><span lang="de">Genitiv</span></th><td lang="de">-en</td><td lang="de">-er</td><td lang="de">-en</td><td lang="de">-er</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+  </main>
+</body>
+</html>
