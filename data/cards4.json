@@ -2980,5 +2980,135 @@
       "ja": "独訳する。①ここに座ってもいいですか。②少しお尋ねしてもよろしいですか。③ここに駐車してはいけません。④書類は今日提出する必要はありませんが、今日提出しても構いません。⑤私たちは付き添いがいる場合に限り資料室に入れた。②は dürfte、⑤は完了形を使う。",
       "de": "Formuliere fünf Sätze: ① Frage nach einem Sitzplatz, ② höfliche Bitte um Erlaubnis für eine Frage, ③ Parkverbot, ④ keine Pflicht zur Abgabe heute, aber die Erlaubnis dazu, ⑤ Zugang zum Archiv nur in Begleitung. Verwende in ② dürfte und in ⑤ das Perfekt."
     }
+  },
+  {
+    "id": "zifferblatt",
+    "sid": "2026-00401",
+    "word": "Zifferblatt",
+    "tags": [
+      "noun",
+      "watches",
+      "time",
+      "everyday"
+    ],
+    "level": "B2",
+    "freq": "sometimes",
+    "grammar": {
+      "pos": "noun",
+      "gender": "n",
+      "article": "das",
+      "plural": "die Zifferblätter",
+      "genitive": "des Zifferblatts / des Zifferblattes",
+      "declension": {
+        "singular": {
+          "nominative": "das Zifferblatt",
+          "accusative": "das Zifferblatt",
+          "dative": "dem Zifferblatt",
+          "genitive": "des Zifferblatts / des Zifferblattes"
+        },
+        "plural": {
+          "nominative": "die Zifferblätter",
+          "accusative": "die Zifferblätter",
+          "dative": "den Zifferblättern",
+          "genitive": "der Zifferblätter"
+        }
+      },
+      "patterns": [
+        "auf dem Zifferblatt (Dat.)",
+        "am Rand des Zifferblatts (Gen.)",
+        "eine Uhr mit schwarzem Zifferblatt (Dat.)"
+      ],
+      "usage_note": "Das Grundwort Blatt bestimmt das Genus und den Plural: das Zifferblatt, die Zifferblätter. Der Dativ Plural lautet den Zifferblättern. Ziffernblatt ist ebenfalls gebräuchlich.",
+      "word_family": [
+        "die Ziffer",
+        "das Blatt",
+        "das Zifferblatt",
+        "das Ziffernblatt"
+      ]
+    },
+    "pronunciation": {
+      "ipa": "/ˈt͡sɪfɐˌblat/"
+    },
+    "meaning": {
+      "ja": "① 腕時計・掛け時計などの文字盤。数字や目盛りなどを配して時刻を読み取る面。② スマートウォッチなどで、文字盤に相当する時刻表示のデザイン。",
+      "de": "① Ablesefläche einer Analoguhr mit Ziffern oder anderen Stundenmarkierungen. ② Bei einer Smartwatch auch das digital dargestellte Zifferblatt, dessen Gestaltung man wechseln kann."
+    },
+    "nuance": {
+      "ja": "Zifferblatt は時計の表示面を指す。数字がなく、線や点だけで時刻を示す面も Zifferblatt と呼べる。Zeiger は針、Uhrglas は文字盤を保護する風防、Gehäuse はケース、Uhrwerk は内部のムーブメント。表示一般には Anzeige、電子機器の画面自体には Display を使いやすい。機械式のジャンピングアワーなら、文字盤の窓に表示された時の数字が切り替わる様子を説明できる。",
+      "de": "Zifferblatt bezeichnet die gestaltete Ablesefläche der Uhr. Auch ein Blatt mit Strichen oder Punkten anstelle von Ziffern heißt so. Zeiger zeigen die Zeit an, das Uhrglas schützt das Zifferblatt, das Gehäuse umschließt die Uhrenteile und das Uhrwerk treibt die Anzeige an. Anzeige ist allgemeiner, und Display bezeichnet bei einem elektronischen Gerät den Bildschirm. Bei einer mechanischen Uhr mit springender Stunde kann die Stundenzahl in einem Fenster im Zifferblatt erscheinen."
+    },
+    "minimal": {
+      "ja": "Zifferblatt＝文字盤／Zeiger＝針／Uhrglas＝風防／Gehäuse＝ケース／Uhrwerk＝ムーブメント／Datumsfenster＝日付窓／Anzeige＝表示一般。",
+      "de": "Zifferblatt = Ablesefläche der Uhr. Zeiger = bewegliches Anzeigeelement. Uhrglas = transparente Abdeckung über dem Zifferblatt. Gehäuse = äußere Hülle. Uhrwerk = Mechanismus der Uhr. Datumsfenster = Öffnung für die Datumsanzeige. Anzeige = allgemeiner Ausdruck für die Darstellung von Informationen."
+    },
+    "etymology": {
+      "ja": "Ziffer（数字）＋ Blatt（葉、薄い板・面）の複合語。性と複数形は後ろの Blatt に従う。",
+      "de": "Zusammengesetzt aus Ziffer und Blatt. Das Grundwort Blatt bestimmt das Neutrum und die Pluralbildung."
+    },
+    "collocations": [
+      {
+        "de": "ein schwarzes Zifferblatt",
+        "ja": "黒い文字盤"
+      },
+      {
+        "de": "ein gut ablesbares Zifferblatt",
+        "ja": "視認性のよい文字盤"
+      },
+      {
+        "de": "ein schlichtes Zifferblatt",
+        "ja": "すっきりした文字盤"
+      },
+      {
+        "de": "ein Zifferblatt mit römischen Ziffern",
+        "ja": "ローマ数字の文字盤"
+      },
+      {
+        "de": "ein Zifferblatt ohne Zahlen",
+        "ja": "数字のない文字盤"
+      },
+      {
+        "de": "Stundenmarkierungen auf dem Zifferblatt",
+        "ja": "文字盤上の時の目盛り"
+      },
+      {
+        "de": "ein Datumsfenster bei drei Uhr",
+        "ja": "3時位置の日付窓"
+      },
+      {
+        "de": "ein originales Zifferblatt",
+        "ja": "オリジナルの文字盤"
+      },
+      {
+        "de": "das Zifferblatt austauschen",
+        "ja": "文字盤を交換する"
+      },
+      {
+        "de": "das digitale Zifferblatt wechseln",
+        "ja": "デジタル文字盤を切り替える"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "dial",
+        "watch face (also digital)"
+      ],
+      "it": [
+        "quadrante"
+      ],
+      "fr": [
+        "cadran"
+      ],
+      "es": [
+        "esfera (de un reloj)"
+      ]
+    },
+    "example": {
+      "ja": "1. その時計にはローマ数字を配した黒い文字盤が付いている。\n2. 文字盤に数字はなく、時刻の目盛りは線で示されている。\n3. 数字が四つしかなくても、文字盤は読み取りやすい。\n4. 傷は時計の風防にある。その下の文字盤は無傷だ。\n5. 日付窓は3時の位置にある。\n6. この時計では文字盤の窓の時表示が切り替わる。\n7. 時計職人は文字盤が当初のままのオリジナル品かどうかを確認した。\n8. スマートウォッチではデジタル文字盤のデザインを切り替えられる。",
+      "de": "1. Die Uhr hat ein schwarzes Zifferblatt mit römischen Ziffern.\n2. Auf dem Zifferblatt stehen keine Zahlen. Die Stunden sind durch Striche markiert.\n3. Das Zifferblatt ist gut ablesbar, auch wenn es nur vier Ziffern hat.\n4. Der Kratzer sitzt im Uhrglas. Das Zifferblatt darunter ist unbeschädigt.\n5. Das Datumsfenster sitzt bei drei Uhr.\n6. Bei dieser Uhr springt die Stundenzahl im Fenster auf dem Zifferblatt weiter.\n7. Der Uhrmacher prüfte, ob das Zifferblatt noch original war.\n8. Auf der Smartwatch kann man das digitale Zifferblatt wechseln."
+    },
+    "task": {
+      "ja": "独訳する。①その時計には数字のない黒い文字盤が付いている。②傷は風防にあり、文字盤は無傷だ。③日付窓は文字盤の3時の位置にある。④スマートウォッチのデジタル文字盤を切り替えた。",
+      "de": "Formuliere vier Sätze über ① eine Uhr mit schwarzem Zifferblatt ohne Zahlen, ② einen Kratzer im Uhrglas bei unbeschädigtem Zifferblatt, ③ ein Datumsfenster bei drei Uhr und ④ den Wechsel des digitalen Zifferblatts einer Smartwatch."
+    }
   }
 ]
