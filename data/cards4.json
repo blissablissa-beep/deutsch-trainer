@@ -3110,5 +3110,277 @@
       "ja": "独訳する。①その時計には数字のない黒い文字盤が付いている。②傷は風防にあり、文字盤は無傷だ。③日付窓は文字盤の3時の位置にある。④スマートウォッチのデジタル文字盤を切り替えた。",
       "de": "Formuliere vier Sätze über ① eine Uhr mit schwarzem Zifferblatt ohne Zahlen, ② einen Kratzer im Uhrglas bei unbeschädigtem Zifferblatt, ③ ein Datumsfenster bei drei Uhr und ④ den Wechsel des digitalen Zifferblatts einer Smartwatch."
     }
+  },
+  {
+    "id": "uhrwerk",
+    "sid": "2026-00402",
+    "word": "Uhrwerk",
+    "tags": [
+      "noun",
+      "watches",
+      "mechanics",
+      "time"
+    ],
+    "level": "B2",
+    "freq": "sometimes",
+    "grammar": {
+      "pos": "noun",
+      "gender": "n",
+      "article": "das",
+      "plural": "die Uhrwerke",
+      "genitive": "des Uhrwerks / des Uhrwerkes",
+      "declension": {
+        "singular": {
+          "nominative": "das Uhrwerk",
+          "accusative": "das Uhrwerk",
+          "dative": "dem Uhrwerk",
+          "genitive": "des Uhrwerks / des Uhrwerkes"
+        },
+        "plural": {
+          "nominative": "die Uhrwerke",
+          "accusative": "die Uhrwerke",
+          "dative": "den Uhrwerken",
+          "genitive": "der Uhrwerke"
+        }
+      },
+      "patterns": [
+        "eine Uhr mit einem mechanischen Uhrwerk (Dat.)",
+        "das Uhrwerk einer Armbanduhr (Gen.)",
+        "wie ein Uhrwerk laufen"
+      ],
+      "usage_note": "In der Uhrmacherei ist auch die Kurzform Werk geläufig: 'Die Uhr hat ein mechanisches Werk.'",
+      "word_family": [
+        "die Uhr",
+        "das Werk",
+        "das Uhrwerk",
+        "das Quarzwerk",
+        "das Automatikwerk"
+      ]
+    },
+    "pronunciation": {
+      "ipa": "/ˈuːɐ̯vɛʁk/"
+    },
+    "meaning": {
+      "ja": "① 時計の内部で時を刻み、表示を駆動する機構。腕時計では「ムーブメント」。②【wie ein Uhrwerk】時計仕掛けのように正確に、滞りなく。",
+      "de": "① Mechanismus im Inneren einer Uhr, der die Zeitmessung und die Anzeige ermöglicht. ② In 'wie ein Uhrwerk': äußerst präzise und ohne Stockungen."
+    },
+    "nuance": {
+      "ja": "Uhrwerk は機械式にもクォーツ式にも使える。mechanisches Uhrwerk mit Handaufzug は手巻きの機械式ムーブメント、Automatikwerk は自動巻きムーブメント、Quarzwerk はクォーツムーブメント。時計の話では Werk と短く言うこともある。Kaliber はムーブメントの型式を指し、同じ Kaliber を複数の時計モデルが搭載することもある。腕時計を巻くときは die Uhr aufziehen が自然。装置や手順が正確に進むことは wie ein Uhrwerk laufen と言える。",
+      "de": "Uhrwerk ist ein Oberbegriff für mechanische Werke und Quarzwerke. Ein mechanisches Werk mit Handaufzug wird von Hand aufgezogen, ein Automatikwerk zieht sich durch Bewegung beim Tragen selbst auf. In der Uhrmacherei ist Werk eine geläufige Kurzform. Kaliber bezeichnet den Typ eines Uhrwerks, der in mehreren Uhrenmodellen verbaut sein kann. Im Alltag sagt man meist 'die Uhr aufziehen'. Mit 'wie ein Uhrwerk laufen' lässt sich auch der präzise Ablauf einer Maschine oder eines Vorgangs beschreiben."
+    },
+    "minimal": {
+      "ja": "Uhrwerk＝時計の内部機構／Kaliber＝ムーブメントの型式／Zifferblatt＝文字盤／Zeiger＝針／Gehäuse＝ケース／Krone＝リューズ。",
+      "de": "Uhrwerk = Mechanismus der Uhr. Kaliber = Typ eines Uhrwerks. Zifferblatt = Ablesefläche. Zeiger = bewegliches Element der Anzeige. Gehäuse = äußere Hülle. Krone = Bedienelement, etwa zum Stellen oder Aufziehen."
+    },
+    "etymology": {
+      "ja": "Uhr（時計）＋ Werk（ここでは「機構」）。後ろの Werk に従い中性名詞。",
+      "de": "Zusammengesetzt aus Uhr und Werk im technischen Sinn. Das Grundwort Werk bestimmt das Neutrum."
+    },
+    "collocations": [
+      {
+        "de": "ein mechanisches Uhrwerk",
+        "ja": "機械式ムーブメント"
+      },
+      {
+        "de": "ein Uhrwerk mit Handaufzug",
+        "ja": "手巻きムーブメント"
+      },
+      {
+        "de": "ein Quarzwerk",
+        "ja": "クォーツムーブメント"
+      },
+      {
+        "de": "das Uhrwerk regulieren",
+        "ja": "ムーブメントの歩度を調整する"
+      },
+      {
+        "de": "das Uhrwerk warten",
+        "ja": "ムーブメントを整備する"
+      },
+      {
+        "de": "das Uhrwerk austauschen",
+        "ja": "ムーブメントを交換する"
+      },
+      {
+        "de": "ein Uhrwerk im Gehäuse verbauen",
+        "ja": "ケースにムーブメントを組み込む"
+      },
+      {
+        "de": "das Uhrwerk treibt die Zeiger an",
+        "ja": "ムーブメントが針を駆動する"
+      },
+      {
+        "de": "wie ein Uhrwerk laufen",
+        "ja": "時計仕掛けのように正確に動く"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "watch movement",
+        "clock movement",
+        "clockwork"
+      ],
+      "it": [
+        "movimento (dell'orologio)",
+        "meccanismo dell'orologio"
+      ],
+      "fr": [
+        "mouvement (d'horlogerie)",
+        "mécanisme d'horloge"
+      ],
+      "es": [
+        "movimiento (de un reloj)",
+        "mecanismo de relojería"
+      ]
+    },
+    "example": {
+      "ja": "1. その時計には手巻きの機械式ムーブメントが入っている。\n2. 裏スケのガラス越しにムーブメントが見える。\n3. 時計職人はムーブメントを洗浄し、歩度を調整し直した。\n4. 文字盤はオリジナルのままだが、ムーブメントは交換されている。\n5. この時計ではクォーツムーブメントが針を動かしている。\n6. どちらのモデルにも同じキャリバーが搭載されている。\n7. 日程がぎりぎりだったにもかかわらず、引き継ぎは滞りなく進んだ。",
+      "de": "1. Die Uhr hat ein mechanisches Uhrwerk mit Handaufzug.\n2. Durch den Glasboden kann man das Uhrwerk sehen.\n3. Der Uhrmacher hat das Uhrwerk gereinigt und neu reguliert.\n4. Das Zifferblatt ist noch original, aber das Uhrwerk wurde ausgetauscht.\n5. Bei dieser Uhr treibt ein Quarzwerk die Zeiger an.\n6. In beiden Modellen ist dasselbe Kaliber verbaut.\n7. Trotz des knappen Zeitplans lief die Übergabe wie ein Uhrwerk."
+    },
+    "task": {
+      "ja": "独訳する。①その腕時計は手巻きの機械式ムーブメントを搭載している。②ガラスの裏蓋越しにムーブメントが見える。③文字盤はオリジナルだが、ムーブメントは交換された。④引き継ぎは時計仕掛けのように正確に進んだ。",
+      "de": "Formuliere vier Sätze über ① eine mechanische Armbanduhr mit Handaufzug, ② ein durch den Glasboden sichtbares Uhrwerk, ③ ein originales Zifferblatt mit ausgetauschtem Uhrwerk und ④ eine Übergabe, die wie ein Uhrwerk lief."
+    }
+  },
+  {
+    "id": "zeiger",
+    "sid": "2026-00403",
+    "word": "Zeiger",
+    "tags": [
+      "noun",
+      "watches",
+      "time",
+      "measurement",
+      "computing"
+    ],
+    "level": "B1",
+    "freq": "often",
+    "grammar": {
+      "pos": "noun",
+      "gender": "m",
+      "article": "der",
+      "plural": "die Zeiger",
+      "genitive": "des Zeigers",
+      "declension": {
+        "singular": {
+          "nominative": "der Zeiger",
+          "accusative": "den Zeiger",
+          "dative": "dem Zeiger",
+          "genitive": "des Zeigers"
+        },
+        "plural": {
+          "nominative": "die Zeiger",
+          "accusative": "die Zeiger",
+          "dative": "den Zeigern",
+          "genitive": "der Zeiger"
+        }
+      },
+      "patterns": [
+        "der Zeiger steht auf zwölf",
+        "den Zeiger auf null stellen",
+        "der Zeiger schlägt aus",
+        "im Uhrzeigersinn drehen"
+      ],
+      "usage_note": "Singular 'der Zeiger', Plural 'die Zeiger', Dativ Plural 'den Zeigern'. Bei 'auf zwölf' bleibt die Zahl unverändert.",
+      "word_family": [
+        "zeigen",
+        "der Zeiger",
+        "der Uhrzeiger",
+        "der Stundenzeiger",
+        "der Minutenzeiger",
+        "der Sekundenzeiger",
+        "der Mauszeiger"
+      ]
+    },
+    "pronunciation": {
+      "ipa": "/ˈt͡saɪ̯ɡɐ/"
+    },
+    "meaning": {
+      "ja": "① 時計の針、計器の指針。② パソコン画面上のポインター。マウスで動かすものは Mauszeiger。",
+      "de": "① Bewegliches Anzeigeelement einer Uhr oder eines Messgeräts. ② Bewegliches Symbol auf dem Bildschirm, etwa der mit der Maus gesteuerte Zeiger."
+    },
+    "nuance": {
+      "ja": "時計では Zeiger が文字盤上を動く針。時針は Stundenzeiger、分針は Minutenzeiger、秒針は Sekundenzeiger。ふだんの時計の読み方では der kleine Zeiger（短針）と der große Zeiger（長針）もよく使う。Zifferblatt は針の下の文字盤、Uhrwerk は針を動かす機構。圧力計などの針が大きく振れるときは ausschlagen、ある値を指しているときは auf einem Wert stehen が使える。画面の Mauszeiger はマウスで動かすポインター。Cursor は文字入力位置を示す印にも使われる。",
+      "de": "Bei einer Uhr unterscheidet man Stunden-, Minuten- und Sekundenzeiger. Beim Ablesen einer gewöhnlichen Uhr meint der kleine Zeiger den Stundenzeiger und der große den Minutenzeiger. Das Zifferblatt trägt die Markierungen, und das Uhrwerk bewegt die Zeiger. Bei Messgeräten steht der Zeiger auf einem Wert oder schlägt bei einer Änderung aus. Der Mauszeiger ist das mit der Maus bewegte Symbol. Cursor kann auch die Einfügemarke bei der Texteingabe bezeichnen."
+    },
+    "minimal": {
+      "ja": "Zeiger＝針・指針・ポインター／Zifferblatt＝文字盤／Skala＝計器の目盛り／Mauszeiger＝マウスポインター／Cursor＝カーソル、文字入力位置の印にも使う。",
+      "de": "Zeiger = bewegliches Anzeigeelement oder Bildschirmzeiger. Zifferblatt = Ablesefläche einer Uhr. Skala = Folge von Markierungen für Messwerte. Mauszeiger = mit der Maus bewegtes Bildschirmsymbol. Cursor = unter anderem die Einfügemarke."
+    },
+    "etymology": {
+      "ja": "zeigen（示す）＋ -er。古くは「人差し指」の意味もあった。",
+      "de": "Zu zeigen mit dem Suffix -er. Ältere Formen bezeichneten unter anderem den Zeigefinger."
+    },
+    "collocations": [
+      {
+        "de": "der kleine Zeiger",
+        "ja": "短針"
+      },
+      {
+        "de": "der große Zeiger",
+        "ja": "長針"
+      },
+      {
+        "de": "die Zeiger der Uhr stellen",
+        "ja": "時計の針を合わせる"
+      },
+      {
+        "de": "der Zeiger steht auf zwölf",
+        "ja": "針は12を指している"
+      },
+      {
+        "de": "der Sekundenzeiger bleibt stehen",
+        "ja": "秒針が止まる"
+      },
+      {
+        "de": "leuchtende Zeiger",
+        "ja": "暗所で光る針"
+      },
+      {
+        "de": "der Zeiger schlägt aus",
+        "ja": "指針が振れる"
+      },
+      {
+        "de": "den Zeiger auf null stellen",
+        "ja": "指針をゼロに合わせる"
+      },
+      {
+        "de": "den Mauszeiger über die Schaltfläche bewegen",
+        "ja": "マウスポインターをボタンの上に移動する"
+      },
+      {
+        "de": "gegen den Uhrzeigersinn drehen",
+        "ja": "反時計回りに回す"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "hand (of a clock or watch)",
+        "needle (gauge)",
+        "pointer"
+      ],
+      "it": [
+        "lancetta",
+        "ago (strumento)",
+        "puntatore"
+      ],
+      "fr": [
+        "aiguille",
+        "pointeur"
+      ],
+      "es": [
+        "aguja",
+        "manecilla",
+        "puntero"
+      ]
+    },
+    "example": {
+      "ja": "1. 短針は3を、長針は12を指している。\n2. 秒針が突然止まった。\n3. 明るい色の針は暗い文字盤の上でよく見える。\n4. 夏時間に合わせて、彼は針を1時間進めた。\n5. 圧力が上がると、圧力計の針が振れた。\n6. マウスポインターをアイコンに重ねると、ヒントが表示される。\n7. つまみを反時計回りに回して。",
+      "de": "1. Der kleine Zeiger steht auf drei, der große auf zwölf.\n2. Der Sekundenzeiger blieb plötzlich stehen.\n3. Die hellen Zeiger heben sich gut vom dunklen Zifferblatt ab.\n4. Für die Sommerzeit stellte er die Zeiger eine Stunde vor.\n5. Als der Druck stieg, schlug der Zeiger des Manometers aus.\n6. Bewege den Mauszeiger über das Symbol, dann erscheint ein Hinweis.\n7. Dreh den Knopf gegen den Uhrzeigersinn."
+    },
+    "task": {
+      "ja": "独訳する。①短針は3を、長針は12を指している。②明るい色の針は暗い文字盤の上でよく見える。③圧力計の針が振れた。④ポインターをアイコンに重ねて。",
+      "de": "Formuliere vier Sätze über ① den kleinen Zeiger auf drei und den großen auf zwölf, ② helle Zeiger auf dunklem Zifferblatt, ③ den Ausschlag eines Manometers und ④ das Bewegen des Mauszeigers über ein Symbol."
+    }
   }
 ]
