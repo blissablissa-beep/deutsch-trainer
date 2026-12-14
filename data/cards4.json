@@ -3382,5 +3382,129 @@
       "ja": "独訳する。①短針は3を、長針は12を指している。②明るい色の針は暗い文字盤の上でよく見える。③圧力計の針が振れた。④ポインターをアイコンに重ねて。",
       "de": "Formuliere vier Sätze über ① den kleinen Zeiger auf drei und den großen auf zwölf, ② helle Zeiger auf dunklem Zifferblatt, ③ den Ausschlag eines Manometers und ④ das Bewegen des Mauszeigers über ein Symbol."
     }
+  },
+  {
+    "id": "uhrglas",
+    "sid": "2026-00404",
+    "word": "Uhrglas",
+    "tags": [
+      "noun",
+      "watches",
+      "materials",
+      "laboratory"
+    ],
+    "level": "B2",
+    "freq": "sometimes",
+    "grammar": {
+      "pos": "noun",
+      "gender": "n",
+      "article": "das",
+      "plural": "die Uhrgläser",
+      "genitive": "des Uhrglases",
+      "declension": {
+        "singular": {
+          "nominative": "das Uhrglas",
+          "accusative": "das Uhrglas",
+          "dative": "dem Uhrglas",
+          "genitive": "des Uhrglases"
+        },
+        "plural": {
+          "nominative": "die Uhrgläser",
+          "accusative": "die Uhrgläser",
+          "dative": "den Uhrgläsern",
+          "genitive": "der Uhrgläser"
+        }
+      },
+      "patterns": [
+        "ein Kratzer im Uhrglas (Dat.)",
+        "das Uhrglas einer Armbanduhr (Gen.)",
+        "ein Uhrglas aus Saphirglas",
+        "durch das Uhrglas (Akk.)"
+      ],
+      "usage_note": "Das Grundwort Glas bestimmt das Neutrum und den Umlaut im Plural: das Uhrglas, die Uhrgläser. Im Uhrengeschäft ist auch die Kurzform Glas üblich."
+    },
+    "pronunciation": {
+      "ipa": "/ˈuːɐ̯ɡlaːs/"
+    },
+    "meaning": {
+      "ja": "① 時計の風防。文字盤や針を保護する、時計の表側の透明な部品。②【実験器具】時計皿。浅く湾曲した丸いガラス皿。",
+      "de": "① Transparente Abdeckung an der Vorderseite einer Uhr, die Zifferblatt und Zeiger schützt. ② Im Labor eine runde, flach gewölbte Glasschale, etwa zum Abdecken eines Becherglases."
+    },
+    "nuance": {
+      "ja": "時計の部品名としての Uhrglas は、素材がアクリルでも使える。素材を指定するときは Saphirglas（サファイア風防）、Mineralglas（ミネラルガラス）、Acrylglas（アクリル風防）など。gewölbt は風防の湾曲を、entspiegelt は反射防止加工を表す。表側の Uhrglas 越しには文字盤や針が見え、裏側の Glasboden 越しにはムーブメントが見える。実験室の Uhrglas は形が時計の風防に似た皿で、ビーカーを覆うなどの用途がある。",
+      "de": "Als Bauteilbezeichnung gilt Uhrglas auch für eine Abdeckung aus Kunststoff. Saphirglas, Mineralglas und Acrylglas benennen das Material. Gewölbt beschreibt die Form, entspiegelt die Behandlung zur Minderung von Reflexionen. Durch das vordere Uhrglas sind Zifferblatt und Zeiger sichtbar. Bei einem Glasboden kann man das Uhrwerk von hinten sehen. Das Uhrglas im Labor ähnelt einem gewölbten Uhrglas und dient zum Beispiel als Abdeckung für ein Becherglas."
+    },
+    "minimal": {
+      "ja": "Uhrglas＝風防、実験用の時計皿／Zifferblatt＝文字盤／Zeiger＝針／Glasboden＝ガラスの裏蓋／Uhrwerk＝ムーブメント。",
+      "de": "Uhrglas = transparente Abdeckung der Uhr oder flache Glasschale im Labor. Zifferblatt = Ablesefläche der Uhr. Zeiger = beweglicher Teil der Anzeige. Glasboden = transparenter Gehäuseboden. Uhrwerk = Mechanismus der Uhr."
+    },
+    "etymology": {
+      "ja": "Uhr（時計）＋ Glas（ガラス、ガラス板）。性と複数形は後ろの Glas に従う。実験器具の名称は、湾曲した風防に似た形に由来する。",
+      "de": "Zusammengesetzt aus Uhr und Glas. Glas bestimmt Genus und Plural. Das Laborgerät ist nach seiner Ähnlichkeit mit dem gewölbten Schutzglas einer Uhr benannt."
+    },
+    "collocations": [
+      {
+        "de": "ein gewölbtes Uhrglas",
+        "ja": "湾曲した風防"
+      },
+      {
+        "de": "ein zerkratztes Uhrglas",
+        "ja": "傷のついた風防"
+      },
+      {
+        "de": "ein entspiegeltes Saphirglas",
+        "ja": "反射防止加工を施したサファイア風防"
+      },
+      {
+        "de": "ein Kratzer im Uhrglas",
+        "ja": "風防の傷"
+      },
+      {
+        "de": "das Uhrglas austauschen",
+        "ja": "風防を交換する"
+      },
+      {
+        "de": "das Acrylglas polieren",
+        "ja": "アクリル風防を磨く"
+      },
+      {
+        "de": "durch das Uhrglas auf das Zifferblatt schauen",
+        "ja": "風防越しに文字盤を見る"
+      },
+      {
+        "de": "eine Armbanduhr mit Saphirglas",
+        "ja": "サファイア風防付きの腕時計"
+      },
+      {
+        "de": "ein Becherglas mit einem Uhrglas abdecken",
+        "ja": "ビーカーを時計皿で覆う"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "watch crystal",
+        "watch glass (laboratory)"
+      ],
+      "it": [
+        "vetro dell’orologio",
+        "vetrino da orologio (laboratorio)"
+      ],
+      "fr": [
+        "verre de montre",
+        "verre de montre (laboratoire)"
+      ],
+      "es": [
+        "cristal del reloj",
+        "vidrio de reloj (laboratorio)"
+      ]
+    },
+    "example": {
+      "ja": "1. 丸みを帯びた風防が、その時計らしい横顔を作っている。\n2. 傷があるのは風防だ。その下の文字盤は無傷だ。\n3. 文字盤を傷つけずに風防を交換できますか。\n4. オーバーホールの際に、傷のついたアクリル風防を磨いた。\n5. サファイア風防の内側には反射防止加工が施されている。\n6. 裏蓋のガラス越しにムーブメントが見え、表の風防越しに針と文字盤が見える。\n7. 彼女はビーカーに時計皿をかぶせた。",
+      "de": "1. Das gewölbte Uhrglas gibt der Uhr ihr typisches Profil.\n2. Der Kratzer ist im Uhrglas. Das Zifferblatt darunter ist unbeschädigt.\n3. Kann man das Uhrglas austauschen, ohne das Zifferblatt zu beschädigen?\n4. Bei der Revision wurde das zerkratzte Acrylglas poliert.\n5. Das Saphirglas ist auf der Innenseite entspiegelt.\n6. Durch den Glasboden sieht man das Uhrwerk, durch das Uhrglas die Zeiger und das Zifferblatt.\n7. Sie deckte das Becherglas mit einem Uhrglas ab."
+    },
+    "task": {
+      "ja": "独訳する。①その腕時計には湾曲したサファイア風防が付いている。②風防に傷があるが、文字盤は無傷だ。③ガラスの裏蓋越しにムーブメントが見える。④彼女はビーカーに時計皿をかぶせた。",
+      "de": "Formuliere vier Sätze über ① eine Armbanduhr mit gewölbtem Saphirglas, ② einen Kratzer im Uhrglas bei unbeschädigtem Zifferblatt, ③ ein durch den Glasboden sichtbares Uhrwerk und ④ ein mit einem Uhrglas abgedecktes Becherglas."
+    }
   }
 ]
