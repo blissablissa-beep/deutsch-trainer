@@ -3808,5 +3808,257 @@
       "ja": "独訳する。①彼らは神に収穫の初物をささげた。②仕事のために健康を犠牲にしたくはない。③彼女はチェスでポーンを一つ犠牲にした。④彼女は詐欺の被害に遭った。④には名詞 Opfer を使う。",
       "de": "Formuliere vier Sätze über ① die ersten Früchte als Gabe für eine Gottheit, ② Gesundheit und Beruf, ③ ein Bauernopfer im Schach und ④ eine Frau, die durch Betrug geschädigt wurde. Verwende in ④ das Substantiv Opfer."
     }
+  },
+  {
+    "id": "sakko",
+    "sid": "2026-00407",
+    "word": "Sakko",
+    "tags": [
+      "noun",
+      "clothing",
+      "shopping"
+    ],
+    "level": "B1",
+    "freq": "sometimes",
+    "grammar": {
+      "pos": "noun",
+      "gender": "n",
+      "article": "das",
+      "plural": "die Sakkos",
+      "genitive": "des Sakkos",
+      "declension": {
+        "singular": {
+          "nominative": "das Sakko",
+          "accusative": "das Sakko",
+          "dative": "dem Sakko",
+          "genitive": "des Sakkos"
+        },
+        "plural": {
+          "nominative": "die Sakkos",
+          "accusative": "die Sakkos",
+          "dative": "den Sakkos",
+          "genitive": "der Sakkos"
+        }
+      },
+      "patterns": [
+        "ein Sakko anprobieren",
+        "ein Sakko zu einer Jeans tragen",
+        "ein Anzug mit Sakko und Hose"
+      ],
+      "usage_note": "Meist das Sakko, auch der Sakko. Bei maskulinem Gebrauch heißt es im Akkusativ den Sakko. In Österreich ist das Sakko üblich, mit Betonung auf der zweiten Silbe."
+    },
+    "pronunciation": {
+      "ipa": "/ˈzako/ (auch österreichisch /zaˈkoː/)"
+    },
+    "meaning": {
+      "ja": "テーラードジャケット。スーツの上着や、別のズボンと合わせる仕立てのよいジャケットを指す。",
+      "de": "Jackett mit klassischem Schnitt, das zu einem Anzug gehören oder mit einer anderen Hose kombiniert werden kann."
+    },
+    "nuance": {
+      "ja": "Sakko は襟やラペルのある仕立てのジャケットを指し、ジーンズに合わせる単品にも使える。スーツの上着であることをはっきり伝えたいなら Anzugjacke や Anzugsakko。Anzug は上着と揃いのズボンを含むスーツ一式。Jackett は Sakko に近い語で、Blazer は単品で合わせるテーラードジャケットにもよく使われる。雨具や防寒着の上着には Jacke を使う。",
+      "de": "Ein Sakko ist typischerweise eine Jacke mit Revers und klassischem Schnitt. Es kann auch einzeln zu einer Jeans getragen werden. Anzugjacke und Anzugsakko machen die Zugehörigkeit zu einem Anzug deutlich. Anzug bezeichnet das Ensemble mit passender Hose. Jackett ist weitgehend bedeutungsgleich, Blazer bezeichnet oft eine einzeln kombinierte Jacke. Jacke ist der weitere Begriff und umfasst etwa Regen- oder Winterjacken."
+    },
+    "minimal": {
+      "ja": "Sakko＝テーラードジャケット／Jackett＝仕立てのジャケット／Anzugjacke＝スーツの上着／Anzug＝スーツ一式／Jacke＝上着一般。",
+      "de": "Sakko = klassisch geschnittene Jacke. Jackett = ähnliches Kleidungsstück. Anzugjacke = Jacke eines Anzugs. Anzug = zusammengehörige Kombination aus Jacke und Hose, gegebenenfalls mit Weste. Jacke = allgemeinerer Begriff für Oberbekleidung."
+    },
+    "etymology": {
+      "ja": "かつてジャケットの意味でも使われた Sack をもとに、イタリア語風に作られた語。",
+      "de": "Italienisierende Bildung zu Sack, das früher auch ein Jackett bezeichnen konnte."
+    },
+    "collocations": [
+      {
+        "de": "ein dunkelblaues Sakko",
+        "ja": "紺色のテーラードジャケット"
+      },
+      {
+        "de": "ein Sakko in Größe 50",
+        "ja": "サイズ50のジャケット"
+      },
+      {
+        "de": "ein gut sitzendes Sakko",
+        "ja": "体に合ったジャケット"
+      },
+      {
+        "de": "ein Sakko anprobieren",
+        "ja": "ジャケットを試着する"
+      },
+      {
+        "de": "ein Sakko ändern lassen",
+        "ja": "ジャケットをお直しに出す"
+      },
+      {
+        "de": "die Ärmel des Sakkos kürzen lassen",
+        "ja": "ジャケットの袖を詰めてもらう"
+      },
+      {
+        "de": "ein Sakko zu einer Jeans tragen",
+        "ja": "ジーンズにジャケットを合わせる"
+      },
+      {
+        "de": "ein Sakko mit passender Hose",
+        "ja": "揃いのズボンが付いたジャケット"
+      },
+      {
+        "de": "das Sakko zuknöpfen",
+        "ja": "ジャケットのボタンを留める"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "suit jacket",
+        "sports jacket",
+        "blazer (depending on style)"
+      ],
+      "it": [
+        "giacca",
+        "giacca da abito"
+      ],
+      "fr": [
+        "veste",
+        "veste de costume"
+      ],
+      "es": [
+        "americana",
+        "chaqueta de traje"
+      ]
+    },
+    "example": {
+      "ja": "1. このジャケットのサイズ50はありますか。\n2. ジャケットは肩が合っているけど、袖が少し長い。\n3. 揃いのズボンと一緒にジャケットを試着してもいいですか。\n4. 式には紺のジャケットとグレーのズボンを着ていった。\n5. その紺のジャケットはジーンズにもよく合う。\n6. ジャケットの袖を詰めてもらった。",
+      "de": "1. Haben Sie dieses Sakko in Größe 50?\n2. Das Sakko sitzt an den Schultern gut, aber die Ärmel sind etwas zu lang.\n3. Kann ich das Sakko zusammen mit der passenden Hose anprobieren?\n4. Zu der Feier trug er ein dunkelblaues Sakko und eine graue Hose.\n5. Das dunkelblaue Sakko lässt sich auch gut zu Jeans tragen.\n6. Ich habe die Ärmel des Sakkos kürzen lassen."
+    },
+    "task": {
+      "ja": "独訳する。①このジャケットのサイズ50はありますか。②肩は合っていますが、袖が少し長いです。③揃いのズボンと一緒に試着したいです。",
+      "de": "Formuliere drei Sätze im Bekleidungsgeschäft: Frage nach Größe 50, beurteile Schultern und Ärmellänge und bitte um eine Anprobe mit der passenden Hose."
+    }
+  },
+  {
+    "id": "jacke",
+    "sid": "2026-00408",
+    "word": "Jacke",
+    "tags": [
+      "noun",
+      "clothing",
+      "everyday",
+      "shopping",
+      "idiom"
+    ],
+    "level": "A2",
+    "freq": "often",
+    "grammar": {
+      "pos": "noun",
+      "gender": "f",
+      "article": "die",
+      "plural": "die Jacken",
+      "genitive": "der Jacke",
+      "declension": {
+        "singular": {
+          "nominative": "die Jacke",
+          "accusative": "die Jacke",
+          "dative": "der Jacke",
+          "genitive": "der Jacke"
+        },
+        "plural": {
+          "nominative": "die Jacken",
+          "accusative": "die Jacken",
+          "dative": "den Jacken",
+          "genitive": "der Jacken"
+        }
+      },
+      "patterns": [
+        "sich (Dat.) eine Jacke (Akk.) anziehen",
+        "eine Jacke anhaben / anbehalten",
+        "etwas in der Jackentasche haben",
+        "die Jacke über einen Stuhl hängen"
+      ],
+      "usage_note": "Anziehen bezeichnet das Anlegen, anhaben das Tragen und anbehalten das Weitertragen."
+    },
+    "pronunciation": {
+      "ipa": "/ˈjakə/"
+    },
+    "meaning": {
+      "ja": "① 上着、ジャケット、ジャンパー。ふつう前を開け閉めできる腰丈前後の衣服。②【口語・Jacke wie Hose sein】どちらでも同じだ、どっちでもいい。",
+      "de": "① Oberbekleidung, die den Oberkörper bedeckt und sich meist vorne öffnen lässt. ② Umgangssprachlich in 'Jacke wie Hose sein': gleichgültig sein oder keinen Unterschied machen."
+    },
+    "nuance": {
+      "ja": "Jacke は上着の広い呼び方。Regenjacke（レインジャケット）、Winterjacke（冬用ジャケット）、Strickjacke（カーディガン）のように種類を指定できる。Sakko はテーラードジャケットを指す。Mantel は一般に Jacke より丈が長い。試着なら anprobieren、着る動作なら anziehen、着ている状態なら anhaben。Jacke wie Hose は二つの選択肢について「どっちでも同じ」とくだけて言うときの表現。",
+      "de": "Jacke ist ein Oberbegriff, etwa für Regenjacken, Winterjacken und Strickjacken. Sakko bezeichnet einen klassischen Jackett-Schnitt. Ein Mantel reicht üblicherweise weiter nach unten. Anprobieren bezeichnet das Prüfen der Passform, anziehen das Anlegen und anhaben den Zustand des Tragens. 'Jacke wie Hose' drückt umgangssprachlich aus, dass es zwischen zwei Möglichkeiten keinen relevanten Unterschied gibt."
+    },
+    "minimal": {
+      "ja": "Jacke＝上着一般／Sakko＝テーラードジャケット／Mantel＝丈の長いコート／Strickjacke＝前開きのニット、カーディガン／Pullover＝頭からかぶるセーターなど。",
+      "de": "Jacke = meist vorne zu öffnende Oberbekleidung. Sakko = klassisch geschnittenes Jackett. Mantel = längeres Kleidungsstück für draußen. Strickjacke = vorne zu öffnende gestrickte Jacke. Pullover = Kleidungsstück zum Überziehen über den Kopf."
+    },
+    "etymology": {
+      "ja": "後期中高ドイツ語 jacke を経て、古フランス語 jacque（武装用の上着）にさかのぼる。",
+      "de": "Über spätmittelhochdeutsch jacke aus altfranzösisch jacque, einer Bezeichnung für einen Waffenrock."
+    },
+    "collocations": [
+      {
+        "de": "eine leichte Jacke",
+        "ja": "薄手の上着"
+      },
+      {
+        "de": "eine warme Jacke",
+        "ja": "暖かい上着"
+      },
+      {
+        "de": "eine Regenjacke einpacken",
+        "ja": "レインジャケットを荷物に入れる"
+      },
+      {
+        "de": "sich eine Jacke anziehen",
+        "ja": "上着を着る"
+      },
+      {
+        "de": "die Jacke ausziehen",
+        "ja": "上着を脱ぐ"
+      },
+      {
+        "de": "die Jacke anbehalten",
+        "ja": "上着を着たままでいる"
+      },
+      {
+        "de": "eine Jacke anprobieren",
+        "ja": "上着を試着する"
+      },
+      {
+        "de": "die Jacke zumachen",
+        "ja": "上着の前を閉める"
+      },
+      {
+        "de": "in der Jackentasche",
+        "ja": "上着のポケットに"
+      },
+      {
+        "de": "Das ist Jacke wie Hose.",
+        "ja": "どっちでも同じだ。"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "jacket",
+        "either way makes no difference (idiom)"
+      ],
+      "it": [
+        "giacca",
+        "giubbotto"
+      ],
+      "fr": [
+        "veste",
+        "blouson"
+      ],
+      "es": [
+        "chaqueta",
+        "cazadora"
+      ]
+    },
+    "example": {
+      "ja": "1. 上着を着たほうがいいよ。外は寒いから。\n2. ここが暖かくなるまでは上着を着たままにするよ。\n3. 鍵は上着のポケットに入っている。\n4. この上着をワンサイズ大きいもので試着できますか。\n5. 彼はジャケットの上に長いコートを着ていた。\n6. ハイキング用に薄手のレインジャケットを荷物に入れた。\n7. 6時に始めても7時に始めても、私にはどっちでも同じだ。",
+      "de": "1. Zieh dir lieber eine Jacke an. Draußen ist es kalt.\n2. Ich behalte die Jacke an, bis es hier wärmer wird.\n3. Der Schlüssel steckt in meiner Jackentasche.\n4. Kann ich die Jacke eine Nummer größer anprobieren?\n5. Über dem Sakko trug er einen langen Mantel.\n6. Ich habe für die Wanderung eine leichte Regenjacke eingepackt.\n7. Ob wir um sechs oder um sieben anfangen, ist mir Jacke wie Hose."
+    },
+    "task": {
+      "ja": "独訳する。①外は寒いから上着を着たほうがいいよ。②鍵は上着のポケットに入っている。③ワンサイズ大きい上着を試着できますか。④6時に始めても7時に始めてもどっちでもいい。",
+      "de": "Formuliere vier Sätze über eine Jacke bei Kälte, einen Schlüssel in der Jackentasche, eine Anprobe in einer größeren Größe und zwei gleichgültige Anfangszeiten mit Jacke wie Hose."
+    }
   }
 ]
