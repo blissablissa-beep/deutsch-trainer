@@ -4205,5 +4205,137 @@
       "ja": "独訳する。①リューネブルクへの小旅行が旅のハイライトだった。②物語は二人が再会する場面でクライマックスを迎える。③彼女はキャリアの絶頂期に引退した。④需要は12月にピークに達した。",
       "de": "Formuliere vier Sätze über ① einen Ausflug als Höhepunkt einer Reise, ② das Wiedersehen als Höhepunkt einer Handlung, ③ den Rücktritt auf dem Höhepunkt einer Karriere und ④ die höchste Nachfrage im Dezember."
     }
+  },
+  {
+    "id": "reichlich",
+    "sid": "2026-00410",
+    "word": "reichlich",
+    "tags": [
+      "adj",
+      "adverb",
+      "quantity",
+      "intensity",
+      "everyday"
+    ],
+    "level": "B2",
+    "freq": "often",
+    "grammar": {
+      "pos": "adj",
+      "attributive": true,
+      "predicative": true,
+      "adverbial": true,
+      "comparative": "reichlicher",
+      "superlative": "am reichlichsten",
+      "register": "Standardsprachlich bei Mengenangaben. Als Verstärker vor einem Adjektiv umgangssprachlich.",
+      "patterns": [
+        "reichlich Zeit / Platz haben",
+        "reichlich vorhanden sein",
+        "jemanden reichlich mit etwas (Dat.) versorgen",
+        "ein reichliches Trinkgeld geben",
+        "reichlich spät / kurz sein",
+        "nach reichlich einer Stunde"
+      ],
+      "declension_examples": [
+        "ein reichliches Trinkgeld",
+        "reichlicher Niederschlag",
+        "mit reichlichen Vorräten"
+      ],
+      "usage_note": "In Mengenangaben wie 'reichlich Zeit' bleibt reichlich unverändert. Als flektiertes Attribut trägt es eine Endung, etwa in 'ein reichliches Trinkgeld'. In 'reichlich kurze Ärmel' wird kurze flektiert."
+    },
+    "pronunciation": {
+      "ipa": "/ˈraɪ̯çlɪç/"
+    },
+    "meaning": {
+      "ja": "① たっぷりの、十分すぎるほどの。② 数量に添えて「〜余り、〜強」。③【口語】形容詞の程度を強めて「かなり、ずいぶん」。",
+      "de": "① In großer oder mehr als ausreichender Menge. ② Bei einer Mengenangabe: etwas mehr als der genannte Wert. ③ Umgangssprachlich vor einem Adjektiv: ziemlich, sehr."
+    },
+    "nuance": {
+      "ja": "viel Zeit は時間が多いという言い方で、reichlich Zeit には余裕があるという評価も出やすい。genug Zeit は必要な時間が足りていることを表す。reichlich vorhanden は十分以上にあるという言い方。数値と組み合わせる nach reichlich einer Stunde は「1時間余りたって」で、gut eine Stunde も近い。一方、knapp eine Stunde は「1時間弱」。形容詞を修飾する reichlich kurz や reichlich spät は、会話で「ずいぶん短い」「ずいぶん遅い」という評価を表し、話し手が望む程度を超えている響きが出ることもある。",
+      "de": "Viel bezeichnet zunächst eine große Menge. Bei reichlich Zeit klingt oft mit, dass man genügend Spielraum hat. Genug bezeichnet das Erreichen der benötigten Menge. 'Reichlich vorhanden' bedeutet, dass mehr als genug da ist. 'Nach reichlich einer Stunde' meint etwas mehr als eine Stunde. Gut eine Stunde hat eine ähnliche Bedeutung, knapp eine Stunde bedeutet etwas weniger. Als Verstärker in 'reichlich kurz' oder 'reichlich spät' kann reichlich ausdrücken, dass ein Maß aus Sicht des Sprechers ungünstig ist."
+    },
+    "minimal": {
+      "ja": "reichlich＝十分な余裕があるほどたっぷり／viel＝多い／genug＝必要な分は足りている／üppig＝料理や盛り付けなどが豪華・たっぷり／knapp＝ぎりぎり、数値の直前では〜弱／ziemlich＝かなり。",
+      "de": "Reichlich = in großer oder mehr als ausreichender Menge. Viel = in großer Menge. Genug = dem Bedarf entsprechend. Üppig = großzügig bemessen oder in großer Fülle vorhanden, etwa bei einem Buffet. Knapp = gerade ausreichend oder etwas unter einem genannten Wert. Ziemlich = in merklichem Maß."
+    },
+    "etymology": {
+      "ja": "reich に形容詞を作る -lich が付いた語。古高ドイツ語 rīchlīh、中高ドイツ語 rīchelich にさかのぼる。",
+      "de": "Zu reich mit dem Suffix -lich. Ältere Formen sind althochdeutsch rīchlīh und mittelhochdeutsch rīchelich."
+    },
+    "collocations": [
+      {
+        "de": "noch reichlich Zeit haben",
+        "ja": "まだ時間がたっぷりある"
+      },
+      {
+        "de": "reichlich Platz bieten",
+        "ja": "十分なスペースがある"
+      },
+      {
+        "de": "reichlich Soße dazugeben",
+        "ja": "ソースをたっぷり加える"
+      },
+      {
+        "de": "ein reichliches Trinkgeld geben",
+        "ja": "チップを多めに渡す"
+      },
+      {
+        "de": "reichlich vorhanden sein",
+        "ja": "たっぷりある"
+      },
+      {
+        "de": "etwas reichlich mit Gemüse belegen",
+        "ja": "野菜をたっぷりのせる"
+      },
+      {
+        "de": "reichlich Raum für Verbesserungen",
+        "ja": "大いに改善の余地"
+      },
+      {
+        "de": "nach reichlich einer Stunde",
+        "ja": "1時間余りたって"
+      },
+      {
+        "de": "reichlich spät ankommen",
+        "ja": "ずいぶん遅く到着する"
+      },
+      {
+        "de": "reichlich kurz sein",
+        "ja": "ずいぶん短い"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "plenty of",
+        "ample",
+        "just over (a quantity)",
+        "rather (intensifier)"
+      ],
+      "it": [
+        "abbondante",
+        "in abbondanza",
+        "poco più di",
+        "piuttosto"
+      ],
+      "fr": [
+        "abondant",
+        "en abondance",
+        "un peu plus de",
+        "plutôt"
+      ],
+      "es": [
+        "abundante",
+        "de sobra",
+        "algo más de",
+        "bastante"
+      ]
+    },
+    "example": {
+      "ja": "1. 出発までまだ時間はたっぷりある。\n2. ジャガイモにはソースがたっぷり添えられていた。\n3. 彼女は給仕にチップを多めに渡した。\n4. テーブルにはパンとチーズがあり、どちらもたっぷりあった。\n5. 草案にはまだ改善の余地がたっぷりある。\n6. 駅に着いたときには、もうずいぶん遅い時間だった。\n7. ジャケットの身頃は合っているけど、袖はかなり短い。\n8. 1時間余りたって、技術者から折り返し連絡があった。",
+      "de": "1. Bis zur Abfahrt haben wir noch reichlich Zeit.\n2. Zu den Kartoffeln gab es reichlich Soße.\n3. Sie gab dem Kellner ein reichliches Trinkgeld.\n4. Auf dem Tisch standen Brot und Käse, und von beidem war reichlich da.\n5. Im Entwurf gibt es noch reichlich Raum für Verbesserungen.\n6. Als wir am Bahnhof ankamen, war es schon reichlich spät.\n7. Das Sakko sitzt gut, aber die Ärmel sind reichlich kurz.\n8. Nach reichlich einer Stunde meldete sich der Techniker zurück."
+    },
+    "task": {
+      "ja": "独訳する。①出発までまだ時間はたっぷりある。②ポテトにはソースがたっぷり添えられていた。③ジャケットは肩が合っているが、袖はかなり短い。④1時間余りたって、技術者から連絡があった。",
+      "de": "Formuliere vier Sätze mit reichlich über Zeit bis zur Abfahrt, Soße zu Kartoffeln, ein Sakko mit zu kurzen Ärmeln und eine Rückmeldung nach etwas mehr als einer Stunde."
+    }
   }
 ]
