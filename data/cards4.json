@@ -4060,5 +4060,150 @@
       "ja": "独訳する。①外は寒いから上着を着たほうがいいよ。②鍵は上着のポケットに入っている。③ワンサイズ大きい上着を試着できますか。④6時に始めても7時に始めてもどっちでもいい。",
       "de": "Formuliere vier Sätze über eine Jacke bei Kälte, einen Schlüssel in der Jackentasche, eine Anprobe in einer größeren Größe und zwei gleichgültige Anfangszeiten mit Jacke wie Hose."
     }
+  },
+  {
+    "id": "hoehepunkt",
+    "sid": "2026-00409",
+    "word": "Höhepunkt",
+    "tags": [
+      "noun",
+      "events",
+      "narrative",
+      "career",
+      "trends"
+    ],
+    "level": "B2",
+    "freq": "often",
+    "grammar": {
+      "pos": "noun",
+      "gender": "m",
+      "article": "der",
+      "plural": "die Höhepunkte",
+      "genitive": "des Höhepunkts / des Höhepunktes",
+      "declension": {
+        "singular": {
+          "nominative": "der Höhepunkt",
+          "accusative": "den Höhepunkt",
+          "dative": "dem Höhepunkt",
+          "genitive": "des Höhepunkts / des Höhepunktes"
+        },
+        "plural": {
+          "nominative": "die Höhepunkte",
+          "accusative": "die Höhepunkte",
+          "dative": "den Höhepunkten",
+          "genitive": "der Höhepunkte"
+        }
+      },
+      "patterns": [
+        "der Höhepunkt einer Reise (Gen.)",
+        "seinen Höhepunkt (Akk.) erreichen",
+        "auf dem Höhepunkt (Dat.) der Karriere sein",
+        "auf den Höhepunkt (Akk.) zusteuern",
+        "zum Höhepunkt (Dat.) kommen"
+      ],
+      "usage_note": "Das Grundwort Punkt bestimmt das Genus. Der Dativ Plural lautet den Höhepunkten. In 'auf dem Höhepunkt sein' steht der Dativ, in 'auf den Höhepunkt zusteuern' der Akkusativ.",
+      "word_family": [
+        "hoch",
+        "die Höhe",
+        "der Punkt",
+        "der Höhepunkt",
+        "der Tiefpunkt"
+      ]
+    },
+    "pronunciation": {
+      "ipa": "/ˈhøːəˌpʊŋkt/"
+    },
+    "meaning": {
+      "ja": "① 旅や行事などの見どころ、最も印象的な場面。② 物語などの山場、クライマックス。③ 活動・キャリア・数値などのピーク、最盛期。危機などが最も深刻になる時点にも使う。④【性】絶頂、オーガズム。",
+      "de": "① Besonders eindrucksvoller Moment einer Reise oder Veranstaltung. ② Punkt größter Spannung in einer Handlung. ③ Phase oder Zeitpunkt größter Stärke, Intensität oder Ausprägung, auch bei einer Krise. ④ Beim Sex: Orgasmus."
+    },
+    "nuance": {
+      "ja": "旅や公演の Höhepunkt は、何が一番印象に残ったかという評価を含む。物語では緊張が最も高まる場面を指し、結末より前に来ることもある。需要や危機に使う場合は、良し悪しにかかわらず程度が最大になる点を表す。具体的な数値が最高水準に達したことを言うなら Höchststand が使いやすく、過去最高と明示するなら Allzeithoch。山の頂上には通常 Gipfel を使い、Gipfel には「首脳会議」という意味もある。zum Höhepunkt kommen は性の文脈で「絶頂に達する」になり、物語では den Höhepunkt erreichen が使いやすい。",
+      "de": "Bei einer Reise oder Veranstaltung bezeichnet Höhepunkt häufig den Moment, den jemand besonders eindrucksvoll findet. In einer Handlung kann der Höhepunkt maximaler Spannung vor dem Schluss liegen. Bei Nachfrage oder Krisen geht es um die größte Ausprägung, unabhängig von ihrer Bewertung. Höchststand eignet sich für einen messbaren Wert, Allzeithoch für den höchsten bislang erreichten Wert. Gipfel bezeichnet typischerweise den obersten Teil eines Berges oder ein politisches Spitzentreffen. Im sexuellen Kontext bedeutet 'zum Höhepunkt kommen', einen Orgasmus zu haben. Bei einer Handlung ist 'den Höhepunkt erreichen' eine geläufige Formulierung."
+    },
+    "minimal": {
+      "ja": "Höhepunkt＝見どころ・山場・ピーク／Highlight＝印象に残る見どころ／Wendepunkt＝流れが変わる転機／Höchststand＝数値の最高水準／Gipfel＝山頂・首脳会議／Tiefpunkt＝最低点・どん底。",
+      "de": "Höhepunkt = besonders eindrucksvoller oder intensiver Punkt. Highlight = herausragender Teil. Wendepunkt = Stelle, an der sich die Entwicklung ändert. Höchststand = höchster Stand einer messbaren Größe im betrachteten Zeitraum. Gipfel = oberster Teil eines Berges oder Spitzentreffen. Tiefpunkt = niedrigster oder schwerster Punkt einer Entwicklung."
+    },
+    "etymology": {
+      "ja": "Höhe（高さ）と Punkt（点）の複合語。「最も高くなる点」のイメージを、物語の緊張や出来事の印象などにも広げて使う。",
+      "de": "Zusammensetzung aus Höhe und Punkt. Die räumliche Vorstellung von Höhe wird auch auf Intensität, Bedeutung oder Wirkung übertragen."
+    },
+    "collocations": [
+      {
+        "de": "der Höhepunkt der Reise",
+        "ja": "旅のハイライト"
+      },
+      {
+        "de": "ein musikalischer Höhepunkt",
+        "ja": "音楽面での見どころ"
+      },
+      {
+        "de": "der dramatische Höhepunkt der Handlung",
+        "ja": "物語の劇的なクライマックス"
+      },
+      {
+        "de": "den Höhepunkt erreichen",
+        "ja": "山場・ピークを迎える"
+      },
+      {
+        "de": "auf den Höhepunkt zusteuern",
+        "ja": "クライマックスへ向かう"
+      },
+      {
+        "de": "auf dem Höhepunkt seiner Karriere",
+        "ja": "キャリアの絶頂期に"
+      },
+      {
+        "de": "auf dem Höhepunkt der Krise",
+        "ja": "危機が最も深刻なときに"
+      },
+      {
+        "de": "die Nachfrage erreicht ihren Höhepunkt",
+        "ja": "需要がピークに達する"
+      },
+      {
+        "de": "als Höhepunkt gelten",
+        "ja": "見どころと見なされる"
+      },
+      {
+        "de": "zum Höhepunkt kommen",
+        "ja": "絶頂に達する"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "highlight",
+        "climax",
+        "peak",
+        "orgasm"
+      ],
+      "it": [
+        "momento culminante",
+        "apice",
+        "picco",
+        "orgasmo"
+      ],
+      "fr": [
+        "temps fort",
+        "point culminant",
+        "pic",
+        "orgasme"
+      ],
+      "es": [
+        "momento culminante",
+        "punto álgido",
+        "pico",
+        "orgasmo"
+      ]
+    },
+    "example": {
+      "ja": "1. 旅のハイライトはリューネブルクへの小旅行だった。\n2. ぼくにとって、そのコンサートのハイライトは最後の曲だった。\n3. 二人の登場人物が再会するところで、物語はクライマックスを迎える。\n4. 彼女はキャリアの絶頂期にプロスポーツから引退した。\n5. 需要は12月にピークに達し、1月には再び減少した。\n6. 危機が最も深刻だった時期には、いくつかの拠点が一時閉鎖を余儀なくされた。\n7. 映画はゆっくりと劇的なクライマックスへ向かっていく。\n8. 二人は性行為で何を心地よく感じ、どうすれば絶頂に達するかを率直に話し合った。",
+      "de": "1. Der Höhepunkt unserer Reise war der Ausflug nach Lüneburg.\n2. Für mich war das letzte Stück der Höhepunkt des Konzerts.\n3. Die Handlung erreicht ihren Höhepunkt, als die beiden Figuren einander wiederbegegnen.\n4. Auf dem Höhepunkt ihrer Karriere zog sie sich aus dem Profisport zurück.\n5. Die Nachfrage erreichte im Dezember ihren Höhepunkt und ging im Januar wieder zurück.\n6. Auf dem Höhepunkt der Krise mussten mehrere Standorte vorübergehend schließen.\n7. Der Film steuert langsam auf seinen dramatischen Höhepunkt zu.\n8. Sie sprachen offen darüber, was ihnen beim Sex gefällt und wie sie zum Höhepunkt kommen."
+    },
+    "task": {
+      "ja": "独訳する。①リューネブルクへの小旅行が旅のハイライトだった。②物語は二人が再会する場面でクライマックスを迎える。③彼女はキャリアの絶頂期に引退した。④需要は12月にピークに達した。",
+      "de": "Formuliere vier Sätze über ① einen Ausflug als Höhepunkt einer Reise, ② das Wiedersehen als Höhepunkt einer Handlung, ③ den Rücktritt auf dem Höhepunkt einer Karriere und ④ die höchste Nachfrage im Dezember."
+    }
   }
 ]
