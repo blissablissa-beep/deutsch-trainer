@@ -3506,5 +3506,307 @@
       "ja": "独訳する。①その腕時計には湾曲したサファイア風防が付いている。②風防に傷があるが、文字盤は無傷だ。③ガラスの裏蓋越しにムーブメントが見える。④彼女はビーカーに時計皿をかぶせた。",
       "de": "Formuliere vier Sätze über ① eine Armbanduhr mit gewölbtem Saphirglas, ② einen Kratzer im Uhrglas bei unbeschädigtem Zifferblatt, ③ ein durch den Glasboden sichtbares Uhrwerk und ④ ein mit einem Uhrglas abgedecktes Becherglas."
     }
+  },
+  {
+    "id": "oper",
+    "sid": "2026-00405",
+    "word": "Oper",
+    "tags": [
+      "noun",
+      "music",
+      "theatre"
+    ],
+    "level": "B1",
+    "freq": "often",
+    "grammar": {
+      "pos": "noun",
+      "gender": "f",
+      "article": "die",
+      "plural": "die Opern",
+      "genitive": "der Oper",
+      "declension": {
+        "singular": {
+          "nominative": "die Oper",
+          "accusative": "die Oper",
+          "dative": "der Oper",
+          "genitive": "der Oper"
+        },
+        "plural": {
+          "nominative": "die Opern",
+          "accusative": "die Opern",
+          "dative": "den Opern",
+          "genitive": "der Opern"
+        }
+      },
+      "patterns": [
+        "eine Oper von Mozart",
+        "in die Oper (Akk.) gehen",
+        "in der Oper (Dat.) arbeiten"
+      ],
+      "usage_note": "Als Gattungsbezeichnung steht Oper im Singular. Einzelne Werke lassen sich zählen: eine Oper, zwei Opern. In die Oper bezeichnet ein Ziel, in der Oper einen Ort."
+    },
+    "pronunciation": {
+      "ipa": "/ˈoːpɐ/"
+    },
+    "meaning": {
+      "ja": "① オペラ、歌劇。音楽劇のジャンル、または個々の作品。② オペラ劇場、歌劇場。文脈によっては運営組織も指す。",
+      "de": "① Musikalische Bühnengattung mit Gesang und Instrumentalmusik oder ein einzelnes Werk dieser Gattung. ② Opernhaus oder die zugehörige Institution."
+    },
+    "nuance": {
+      "ja": "eine Oper komponieren の Oper は作品、die italienische Oper はジャンル。in die Oper gehen はふつう公演を観に行くこと。Opernhaus は建物や劇場を明示し、Opernaufführung は一回の公演を指す。Operette は一般に軽快な音楽劇で、台詞を含むことが多い。Oper と Opfer はつづりが似ており、発音では Oper の長い o と Opfer の短い o ＋ pf が聞き分けの手がかり。",
+      "de": "In 'eine Oper komponieren' ist ein Werk gemeint. 'Die italienische Oper' kann die Gattung in ihrer italienischen Ausprägung bezeichnen. 'In die Oper gehen' meint gewöhnlich einen Aufführungsbesuch. Opernhaus hebt den Spielort hervor und Opernaufführung die einzelne Darbietung. Eine Operette ist meist leichter angelegt und enthält oft gesprochene Dialoge. Oper und Opfer unterscheiden sich im Klang durch das lange o gegenüber dem kurzen o und dem folgenden pf."
+    },
+    "minimal": {
+      "ja": "Oper＝オペラ・歌劇場／Opernaufführung＝オペラの公演／Opernhaus＝歌劇場／Operette＝オペレッタ／Opfer＝犠牲者・いけにえ。",
+      "de": "Oper = Bühnenwerk, Gattung oder Institution. Opernaufführung = einzelne Darbietung. Opernhaus = Spielstätte. Operette = eigene Gattung des Musiktheaters. Opfer = geschädigte Person oder Opfergabe."
+    },
+    "etymology": {
+      "ja": "イタリア語 opera（作品、歌劇）から。イタリア語の語はラテン語 opera（仕事、労作）にさかのぼる。",
+      "de": "Aus italienisch opera, das auf lateinisch opera im Sinn von Arbeit oder Werk zurückgeht."
+    },
+    "collocations": [
+      {
+        "de": "in die Oper gehen",
+        "ja": "オペラを観に行く"
+      },
+      {
+        "de": "eine Oper komponieren",
+        "ja": "オペラを作曲する"
+      },
+      {
+        "de": "eine Oper aufführen",
+        "ja": "オペラを上演する"
+      },
+      {
+        "de": "eine Oper inszenieren",
+        "ja": "オペラを演出する"
+      },
+      {
+        "de": "eine Oper uraufführen",
+        "ja": "オペラを初演する"
+      },
+      {
+        "de": "eine Oper von Mozart",
+        "ja": "モーツァルトのオペラ"
+      },
+      {
+        "de": "die Ouvertüre zu einer Oper",
+        "ja": "オペラの序曲"
+      },
+      {
+        "de": "Karten für die Oper",
+        "ja": "オペラのチケット"
+      },
+      {
+        "de": "in der Oper arbeiten",
+        "ja": "歌劇場で働く"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "opera",
+        "opera house"
+      ],
+      "it": [
+        "opera",
+        "teatro d’opera"
+      ],
+      "fr": [
+        "opéra",
+        "théâtre lyrique"
+      ],
+      "es": [
+        "ópera",
+        "teatro de ópera"
+      ]
+    },
+    "example": {
+      "ja": "1. 土曜日にオペラを観に行く。\n2. 彼女はもうモーツァルトのオペラを三作品観ている。\n3. その劇場は来シーズン、新作オペラを上演する。\n4. このオペラの序曲はコンサートでも演奏される。\n5. 兄は歌劇場で照明を担当している。\n6. 歌劇場の前で待ち合わせよう。",
+      "de": "1. Am Samstag gehen wir in die Oper.\n2. Sie hat schon drei Opern von Mozart gesehen.\n3. Das Theater führt nächste Saison eine neue Oper auf.\n4. Die Ouvertüre zu dieser Oper wird auch im Konzert gespielt.\n5. Mein Bruder arbeitet in der Oper als Beleuchter.\n6. Wir treffen uns vor der Oper."
+    },
+    "task": {
+      "ja": "独訳する。①土曜日にオペラを観に行く。②彼女はモーツァルトのオペラを三作品観た。③歌劇場の前で待ち合わせよう。",
+      "de": "Formuliere drei Sätze über ① einen Opernbesuch am Samstag, ② drei Opern von Mozart und ③ einen Treffpunkt vor der Oper."
+    }
+  },
+  {
+    "id": "opfern",
+    "sid": "2026-00406",
+    "word": "opfern",
+    "tags": [
+      "verb",
+      "regular_verb",
+      "religion",
+      "sacrifice",
+      "chess"
+    ],
+    "level": "B2",
+    "freq": "sometimes",
+    "grammar": {
+      "pos": "verb",
+      "verb_type": "schwach, regelmäßig",
+      "auxiliary": "haben",
+      "separable": false,
+      "transitive": true,
+      "reflexive": true,
+      "case": "Das Geopferte steht im Akkusativ. Ein Empfänger kann im Dativ stehen. Für bezeichnet mit Akkusativ den Zweck oder die begünstigte Person.",
+      "patterns": [
+        "etwas (Akk.) für jemanden / etwas (Akk.) opfern",
+        "einer Gottheit (Dat.) etwas (Akk.) opfern",
+        "sich für jemanden / etwas (Akk.) opfern"
+      ],
+      "usage_note": "In der ersten Person Singular: ich opfere, auch ich opfre. Das reflexive sich steht im Akkusativ.",
+      "related_noun": "das Opfer",
+      "word_family": [
+        "opfern",
+        "das Opfer",
+        "die Opfergabe",
+        "das Bauernopfer",
+        "sich aufopfern"
+      ],
+      "conjugation": {
+        "present": {
+          "ich": "opfere",
+          "du": "opferst",
+          "er_sie_es": "opfert",
+          "wir": "opfern",
+          "ihr": "opfert",
+          "sie_Sie": "opfern"
+        },
+        "preterite": {
+          "ich": "opferte",
+          "du": "opfertest",
+          "er_sie_es": "opferte",
+          "wir": "opferten",
+          "ihr": "opfertet",
+          "sie_Sie": "opferten"
+        },
+        "perfect": {
+          "ich": "habe geopfert",
+          "du": "hast geopfert",
+          "er_sie_es": "hat geopfert",
+          "wir": "haben geopfert",
+          "ihr": "habt geopfert",
+          "sie_Sie": "haben geopfert"
+        },
+        "participle1": "opfernd",
+        "participle2": "geopfert",
+        "infinitive_with_zu": "zu opfern",
+        "imperative": {
+          "du": "opfere / opfre",
+          "ihr": "opfert",
+          "Sie": "opfern Sie"
+        },
+        "subjunctive1": {
+          "ich": "opfere",
+          "du": "opferest",
+          "er_sie_es": "opfere",
+          "wir": "opfern",
+          "ihr": "opferet",
+          "sie_Sie": "opfern"
+        },
+        "subjunctive2": {
+          "ich": "opferte",
+          "du": "opfertest",
+          "er_sie_es": "opferte",
+          "wir": "opferten",
+          "ihr": "opfertet",
+          "sie_Sie": "opferten"
+        },
+        "passive": {
+          "personal_passive": true,
+          "examples": [
+            "Für die Erweiterung wurde ein Teil des Gartens geopfert."
+          ]
+        }
+      }
+    },
+    "pronunciation": {
+      "ipa": "/ˈɔpfɐn/"
+    },
+    "meaning": {
+      "ja": "① 神などに供物をささげる。② 目的のために時間・快適さ・命などを犠牲にする、差し出す。③【再帰】人や大義のために身をささげる、自分を犠牲にする。④【チェス】形勢上の見返りを狙って駒を犠牲にする。",
+      "de": "① Einer Gottheit eine Gabe darbringen. ② Etwas Wertvolles zugunsten einer Person oder eines Ziels preisgeben. ③ Reflexiv: sich selbst für jemanden oder eine Sache hingeben. ④ Im Schach bewusst Material hergeben, um einen anderweitigen Vorteil zu erlangen."
+    },
+    "nuance": {
+      "ja": "opfern は手放すものの価値や代償を感じさせる。Zeit für etwas opfern は時間を割く負担を強調しやすく、Zeit für etwas aufwenden は時間を費やすことをより中立的に表す。spenden は金銭や物などを寄付することに焦点がある。sich für andere aufopfern は、他人のために自分のことを後回しにして尽くす場合によく使う。das Opfer は「供物」と「被害者」の両方を表す。被害を受ける意味は Opfer eines Betrugs werden のように言う。",
+      "de": "Opfern hebt hervor, was für einen Zweck aufgegeben wird. Zeit aufwenden benennt den Aufwand sachlicher. Spenden rückt die Zuwendung an andere in den Vordergrund. Sich aufopfern bezeichnet häufig einen großen oder länger anhaltenden Einsatz für andere auf Kosten eigener Bedürfnisse. Opfer kann eine dargebrachte Gabe oder eine geschädigte Person bezeichnen. 'Opfer eines Betrugs werden' beschreibt, dass jemand durch Betrug geschädigt wird."
+    },
+    "minimal": {
+      "ja": "opfern＝ささげる・犠牲にする／verzichten auf＝〜なしで済ませる・〜を断念する／spenden＝寄付する／sich aufopfern＝身を削って尽くす／das Opfer＝供物・犠牲者。",
+      "de": "Opfern = etwas Wertvolles hingeben. Auf etwas verzichten = davon absehen oder ohne etwas auskommen. Spenden = etwas freiwillig für einen Zweck geben. Sich aufopfern = sich unter großen persönlichen Entbehrungen einsetzen. Das Opfer = Gabe oder geschädigte Person."
+    },
+    "etymology": {
+      "ja": "古高ドイツ語 opfarōn にさかのぼり、教会ラテン語 operari の供物をささげる用法に由来する。現代語の das Opfer や die Opfergabe と同じ語族。",
+      "de": "Über althochdeutsch opfarōn aus kirchenlateinisch operari im Sinn des Darbringens einer Gabe. Zur heutigen Wortfamilie gehören Opfer und Opfergabe."
+    },
+    "collocations": [
+      {
+        "de": "einer Gottheit etwas opfern",
+        "ja": "神に何かを供える"
+      },
+      {
+        "de": "seine Freizeit für ein Projekt opfern",
+        "ja": "プロジェクトのために自由時間を割く"
+      },
+      {
+        "de": "einen freien Abend opfern",
+        "ja": "自由に使える夜を一晩犠牲にする"
+      },
+      {
+        "de": "für mehr Stauraum Arbeitsfläche opfern",
+        "ja": "収納を増やすために作業面を犠牲にする"
+      },
+      {
+        "de": "sein Leben für andere opfern",
+        "ja": "他人のために命をささげる"
+      },
+      {
+        "de": "sich für andere opfern",
+        "ja": "他人のために身をささげる"
+      },
+      {
+        "de": "im Schach einen Bauern opfern",
+        "ja": "チェスでポーンを犠牲にする"
+      },
+      {
+        "de": "die Dame opfern",
+        "ja": "クイーンを捨て駒にする"
+      },
+      {
+        "de": "etwas der Bequemlichkeit opfern",
+        "ja": "手軽さを優先して何かを犠牲にする"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "to sacrifice",
+        "to offer up",
+        "to sacrifice oneself"
+      ],
+      "it": [
+        "sacrificare",
+        "offrire in sacrificio",
+        "sacrificarsi"
+      ],
+      "fr": [
+        "sacrifier",
+        "offrir en sacrifice",
+        "se sacrifier"
+      ],
+      "es": [
+        "sacrificar",
+        "ofrecer en sacrificio",
+        "sacrificarse"
+      ]
+    },
+    "example": {
+      "ja": "1. その儀式では、収穫の初物を神にささげた。\n2. 草案のために、自由に使える夜を二晩費やした。\n3. 仕事のために健康を犠牲にしたくはない。\n4. 収納を増やすため、キッチンの作業台の一部を犠牲にした。\n5. 彼女は駒の展開を早めるために、ポーンを一つ犠牲にした。\n6. 彼は、ほかの人たちのために自分を犠牲にしなければならないと思っていた。\n7. 彼女は詐欺の被害に遭った。",
+      "de": "1. Bei dem Ritual opferte man der Gottheit die ersten Früchte der Ernte.\n2. Für den Entwurf habe ich zwei freie Abende geopfert.\n3. Ich möchte meine Gesundheit nicht für den Beruf opfern.\n4. Für mehr Stauraum opferten sie einen Teil der Arbeitsfläche in der Küche.\n5. Sie opferte einen Bauern, um ihre Figuren schneller ins Spiel zu bringen.\n6. Er glaubte, er müsse sich für die anderen opfern.\n7. Sie wurde Opfer eines Betrugs."
+    },
+    "task": {
+      "ja": "独訳する。①彼らは神に収穫の初物をささげた。②仕事のために健康を犠牲にしたくはない。③彼女はチェスでポーンを一つ犠牲にした。④彼女は詐欺の被害に遭った。④には名詞 Opfer を使う。",
+      "de": "Formuliere vier Sätze über ① die ersten Früchte als Gabe für eine Gottheit, ② Gesundheit und Beruf, ③ ein Bauernopfer im Schach und ④ eine Frau, die durch Betrug geschädigt wurde. Verwende in ④ das Substantiv Opfer."
+    }
   }
 ]
