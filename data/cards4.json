@@ -4337,5 +4337,125 @@
       "ja": "独訳する。①出発までまだ時間はたっぷりある。②ポテトにはソースがたっぷり添えられていた。③ジャケットは肩が合っているが、袖はかなり短い。④1時間余りたって、技術者から連絡があった。",
       "de": "Formuliere vier Sätze mit reichlich über Zeit bis zur Abfahrt, Soße zu Kartoffeln, ein Sakko mit zu kurzen Ärmeln und eine Rückmeldung nach etwas mehr als einer Stunde."
     }
+  },
+  {
+    "id": "wasserscheide",
+    "sid": "2026-00411",
+    "word": "Wasserscheide",
+    "tags": [
+      "noun",
+      "geography",
+      "hydrology",
+      "figurative",
+      "history"
+    ],
+    "level": "C1",
+    "freq": "sometimes",
+    "grammar": {
+      "pos": "noun",
+      "gender": "f",
+      "article": "die",
+      "plural": "die Wasserscheiden",
+      "genitive": "der Wasserscheide",
+      "declension": {
+        "singular": {
+          "nominative": "die Wasserscheide",
+          "accusative": "die Wasserscheide",
+          "dative": "der Wasserscheide",
+          "genitive": "der Wasserscheide"
+        },
+        "plural": {
+          "nominative": "die Wasserscheiden",
+          "accusative": "die Wasserscheiden",
+          "dative": "den Wasserscheiden",
+          "genitive": "der Wasserscheiden"
+        }
+      },
+      "patterns": [
+        "die Wasserscheide zwischen zwei Einzugsgebieten (Dat.)",
+        "auf der Wasserscheide (Dat.) liegen",
+        "die Wasserscheide (Akk.) überschreiten",
+        "eine Wasserscheide (Akk.) in der Geschichte markieren"
+      ],
+      "register": "Geografischer Fachbegriff. Übertragen vor allem in historischen oder journalistischen Texten."
+    },
+    "pronunciation": {
+      "ipa": "/ˈvasɐʃaɪ̯də/"
+    },
+    "meaning": {
+      "ja": "①【地理】分水界、分水嶺。水が別々の流域へ流れる境界。②【比喩】時代や発展の流れを前後に分ける大きな転機、分岐点。",
+      "de": "① Grenze zwischen Gebieten, aus denen Wasser in unterschiedliche Gewässer abfließt. ② Bildlich: ein bedeutender Einschnitt, der zwei Phasen einer Entwicklung voneinander trennt."
+    },
+    "nuance": {
+      "ja": "Wasserscheide は流域同士の境界で、Einzugsgebiet は水が同じ河川などに集まる範囲。地表の分水界は尾根や峠を通ることが多いので「分水嶺」と訳せる場面もあるが、地形を限定しない用語は「分水界」。比喩の Wendepunkt は流れが変わる転機全般に使いやすく、Wasserscheide はそこで時代や状況が前後にはっきり分かれるという比喩が強い。英語の watershed には流域そのものを指す用法もあるので、その意味では Einzugsgebiet を使う。",
+      "de": "Die Wasserscheide begrenzt Einzugsgebiete. Ein Einzugsgebiet ist die Fläche, von der Wasser einem bestimmten Gewässer zufließt. Oberirdische Wasserscheiden verlaufen oft über Kämme und Sättel. Im übertragenen Gebrauch ist Wendepunkt die allgemeinere Bezeichnung für einen Richtungswechsel. Wasserscheide hebt bildlich hervor, dass sich die Zeit davor und die Zeit danach deutlich unterscheiden. Das englische watershed kann auch das Einzugsgebiet selbst bezeichnen."
+    },
+    "minimal": {
+      "ja": "Wasserscheide＝分水界・時代を分ける転機／Einzugsgebiet＝流域／Gebirgskamm＝山の稜線／Wendepunkt＝流れが変わる転機／Zäsur＝一時代を区切る節目。",
+      "de": "Wasserscheide = Grenze zwischen Einzugsgebieten oder bildlich ein tiefer Einschnitt. Einzugsgebiet = das zu einem Gewässer entwässernde Gebiet. Gebirgskamm = lang gestreckter Höhenzug. Wendepunkt = Punkt eines Richtungswechsels. Zäsur = deutlicher Einschnitt im Verlauf."
+    },
+    "etymology": {
+      "ja": "Wasser（水）と Scheide（境、分かれ目）からなる複合語。Scheide は「分ける」を表す scheiden と同じ語族。",
+      "de": "Zusammengesetzt aus Wasser und Scheide im Sinn einer Trennlinie. Scheide gehört zur Wortfamilie von scheiden."
+    },
+    "collocations": [
+      {
+        "de": "die Wasserscheide zwischen zwei Flusssystemen",
+        "ja": "二つの水系を分ける分水界"
+      },
+      {
+        "de": "eine Wasserscheide überschreiten",
+        "ja": "分水界を越える"
+      },
+      {
+        "de": "entlang der Wasserscheide verlaufen",
+        "ja": "分水界に沿って延びる"
+      },
+      {
+        "de": "auf der Wasserscheide liegen",
+        "ja": "分水界上に位置する"
+      },
+      {
+        "de": "eine oberirdische Wasserscheide",
+        "ja": "地表の分水界"
+      },
+      {
+        "de": "eine Wasserscheide auf der Karte einzeichnen",
+        "ja": "地図に分水界を描き入れる"
+      },
+      {
+        "de": "die Europäische Hauptwasserscheide",
+        "ja": "ヨーロッパの主要な分水界"
+      },
+      {
+        "de": "eine Wasserscheide in der Geschichte markieren",
+        "ja": "歴史の大きな転機となる"
+      }
+    ],
+    "equivalents": {
+      "en": [
+        "drainage divide",
+        "watershed (divide or turning point)"
+      ],
+      "it": [
+        "spartiacque"
+      ],
+      "fr": [
+        "ligne de partage des eaux",
+        "tournant"
+      ],
+      "es": [
+        "divisoria de aguas",
+        "punto de inflexión"
+      ]
+    },
+    "example": {
+      "ja": "1. 登山道はしばらく、二つの谷を分ける分水界に沿って進む。\n2. 分水界の一方では雨水が西へ、もう一方では東へ流れる。\n3. ヨーロッパの主要な分水界は、ライン川とドナウ川の流域などを分けている。\n4. 地図では分水界が破線で示されている。\n5. 国立公園の境界は、ここでは分水界に沿っている。\n6. 印刷術の導入は、知識が広まる歴史における大きな転機となった。\n7. 振り返れば、その改革は大きな転機だった。その後、権限の配分が一から見直された。",
+      "de": "1. Der Wanderweg folgt ein Stück der Wasserscheide zwischen den beiden Tälern.\n2. Auf der einen Seite der Wasserscheide fließt das Regenwasser nach Westen, auf der anderen nach Osten.\n3. Die Europäische Hauptwasserscheide trennt unter anderem die Einzugsgebiete von Rhein und Donau.\n4. Auf der Karte ist die Wasserscheide als gestrichelte Linie eingezeichnet.\n5. Die Grenze des Nationalparks verläuft hier entlang der Wasserscheide.\n6. Die Einführung des Buchdrucks markierte eine Wasserscheide in der Geschichte der Wissensverbreitung.\n7. Rückblickend erwies sich die Reform als Wasserscheide: Danach wurden die Zuständigkeiten völlig neu verteilt."
+    },
+    "task": {
+      "ja": "独訳する。①登山道は分水界に沿って進む。②地図に分水界が破線で示されている。③その改革は、振り返ると大きな転機だった。",
+      "de": "Formuliere drei Sätze mit Wasserscheide: ① ein Wanderweg entlang einer Wasserscheide, ② die gestrichelte Markierung auf einer Karte und ③ eine Reform als historischer Einschnitt."
+    }
   }
 ]
