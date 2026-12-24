@@ -1444,7 +1444,7 @@ function applyTheme() {
     dom.themeColorMeta
       ?.setAttribute(
         "content",
-        "#0b0b0b"
+        "#1d130c"
       );
   } else {
     dom.themeToggle.textContent =
@@ -1456,7 +1456,7 @@ function applyTheme() {
     dom.themeColorMeta
       ?.setAttribute(
         "content",
-        "#f5f5f5"
+        "#f7f2e4"
       );
   }
 }

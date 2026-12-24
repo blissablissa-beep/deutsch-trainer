@@ -25,40 +25,53 @@
 html[data-theme="dark"] {
   color-scheme: dark;
 
-  --bg: #0b0b0b;
-  --bg-soft: #111111;
+  /* 古書風ダーク: 革装丁と金の箔押し (2026-12-24) */
+  --bg: #1d130c;
+  --bg-soft: #241407;
 
-  --panel: #151515;
-  --panel-2: #1b1b1b;
-  --panel-3: #222222;
+  --panel: #2b1c0e;
+  --panel-2: #38240f;
+  --panel-3: #43300f;
 
-  --text: #f2f2f2;
-  --text-soft: #cfcfcf;
-  --text-muted: #8f8f8f;
+  --text: #eadfc4;
+  --text-soft: #d8c9a3;
+  --text-muted: #c9b183;
 
-  --border: #2d2d2d;
-  --border-strong: #3d3d3d;
+  --border: rgba(217, 188, 122, 0.35);
+  --border-strong: rgba(217, 188, 122, 0.65);
 
-  --accent-red: #dd0000;
-  --accent-red-soft: #351414;
+  /* 国旗三色の赤・金 (黒は革地と縁で表現) */
+  --accent-red: #e05252;
+  --accent-red-soft: #3d1a12;
 
-  --accent-gold: #ffce00;
-  --accent-gold-soft: #332b00;
+  --accent-gold: #d9b84a;
+  --accent-gold-soft: #33240a;
 
-  --known-bg: #2a260f;
-  --known-border: #8d7715;
+  --known-bg: #33240a;
+  --known-border: #ab8c52;
 
-  --learning-bg: #321717;
-  --learning-border: #8f3333;
+  --learning-bg: #3d1a12;
+  --learning-border: #e05252;
 
-  --bookmark-bg: #302900;
-  --bookmark-border: #8d7715;
+  --bookmark-bg: #33240a;
+  --bookmark-border: #ab8c52;
 
-  --input-bg: #101010;
+  --input-bg: #241407;
 
-  --header-bg: rgba(11, 11, 11, 0.94);
+  --header-bg: rgba(29, 19, 12, 0.94);
 
-  --toast-bg: #222222;
+  --toast-bg: #2b1c0e;
+
+  --shadow:
+    0 6px 18px rgba(0, 0, 0, 0.5);
+
+  --bg-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.55' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 0.85 0 0 0 0 0.68 0 0 0 0 0.38 0 0 0 0.06 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse 120% 90% at 50% 35%, #33200f 0%, #241407 55%, #150b04 100%);
+  --card-image:
+    linear-gradient(160deg, #38240f 0%, #2b1a09 65%, #201204 100%);
+  --card-border: rgba(217, 188, 122, 0.65);
+  --card-outline: rgba(217, 188, 122, 0.4);
 }
 
 
@@ -69,43 +82,53 @@ html[data-theme="dark"] {
 html[data-theme="light"] {
   color-scheme: light;
 
-  --bg: #f5f5f5;
-  --bg-soft: #ffffff;
+  /* 古書風ライト: 黄ばみ控えめの古書の紙・段階2 (2026-12-24) */
+  --bg: #f7f2e4;
+  --bg-soft: #fdf9ec;
 
-  --panel: #ffffff;
-  --panel-2: #f1f1f1;
-  --panel-3: #e9e9e9;
+  --panel: #fffdf6;
+  --panel-2: #f6eed8;
+  --panel-3: #eee3cb;
 
-  --text: #181818;
-  --text-soft: #444444;
-  --text-muted: #727272;
+  --text: #2b2118;
+  --text-soft: #4a3b2c;
+  --text-muted: #6f6152;
 
-  --border: #dddddd;
-  --border-strong: #c8c8c8;
+  --border: #d8c9a3;
+  --border-strong: #cbb27a;
 
-  --accent-red: #c80000;
-  --accent-red-soft: #fff0f0;
+  /* 国旗三色の赤・金 (黒は文字と縁で表現) */
+  --accent-red: #b5121b;
+  --accent-red-soft: #f6e3d8;
 
-  --accent-gold: #ad8500;
-  --accent-gold-soft: #fff8d8;
+  --accent-gold: #a87f14;
+  --accent-gold-soft: #faf2dd;
 
-  --known-bg: #fff7d0;
-  --known-border: #b4941d;
+  --known-bg: #faf2dd;
+  --known-border: #ab8c52;
 
-  --learning-bg: #fff0f0;
-  --learning-border: #c74b4b;
+  --learning-bg: #f6e3d8;
+  --learning-border: #b5121b;
 
-  --bookmark-bg: #fff8d8;
-  --bookmark-border: #b4941d;
+  --bookmark-bg: #faf2dd;
+  --bookmark-border: #ab8c52;
 
-  --input-bg: #ffffff;
+  --input-bg: #fffdf6;
 
-  --header-bg: rgba(245, 245, 245, 0.94);
+  --header-bg: rgba(248, 242, 226, 0.94);
 
-  --toast-bg: #ffffff;
+  --toast-bg: #fffdf6;
 
   --shadow:
-    0 8px 24px rgba(0, 0, 0, 0.08);
+    0 3px 10px rgba(110, 88, 48, 0.15);
+
+  --bg-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.33 0 0 0 0 0.16 0 0 0 0.038 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse 120% 90% at 50% 40%, #fdfaf1 0%, #f8f2e2 55%, #eee3cb 88%, #e2d0aa 100%);
+  --card-image:
+    linear-gradient(160deg, #ffffff 0%, #fdf9ec 70%, #f6eed8 100%);
+  --card-border: #cbb27a;
+  --card-outline: rgba(171, 140, 82, 0.42);
 }
 
 
@@ -127,7 +150,9 @@ body {
 
   min-height: 100vh;
 
-  background: var(--bg);
+  background-color: var(--bg);
+  background-image: var(--bg-image);
+  background-attachment: fixed;
 
   color: var(--text);
 
@@ -195,7 +220,7 @@ a {
   background: var(--header-bg);
 
   border-bottom:
-    1px solid var(--border);
+    3px double var(--card-border);
 
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
@@ -218,6 +243,12 @@ a {
 
 .app-title {
   margin: 0;
+
+  font-family:
+    Georgia,
+    "Hiragino Mincho ProN",
+    "Yu Mincho",
+    serif;
 
   font-size: 21px;
   font-weight: 700;
@@ -296,10 +327,14 @@ a {
 
   padding: 16px;
 
-  background: var(--panel);
+  background-color: var(--panel);
+  background-image: var(--card-image);
 
   border:
-    1px solid var(--border);
+    1px solid var(--card-border);
+
+  outline: 3px double var(--card-outline);
+  outline-offset: -7px;
 
   border-radius: var(--radius-lg);
 
@@ -339,6 +374,12 @@ a {
 
 .section-title {
   margin: 0;
+
+  font-family:
+    Georgia,
+    "Hiragino Mincho ProN",
+    "Yu Mincho",
+    serif;
 
   font-size: 17px;
   font-weight: 700;
@@ -663,10 +704,14 @@ a {
 .detail-card {
   overflow: hidden;
 
-  background: var(--panel);
+  background-color: var(--panel);
+  background-image: var(--card-image);
 
   border:
-    1px solid var(--border);
+    1px solid var(--card-border);
+
+  outline: 3px double var(--card-outline);
+  outline-offset: -7px;
 
   border-radius: var(--radius-lg);
 
@@ -681,7 +726,7 @@ a {
     18px
     16px;
 
-  background: var(--panel);
+  background: transparent;
 
   border-bottom:
     1px solid var(--border);
@@ -733,6 +778,12 @@ a {
 
 .detail-word {
   margin: 0;
+
+  font-family:
+    Georgia,
+    "Hiragino Mincho ProN",
+    "Yu Mincho",
+    serif;
 
   font-size: 29px;
   line-height: 1.25;
@@ -1428,6 +1479,8 @@ a {
   .detail-card {
     border: 0;
 
+    outline: none;
+
     box-shadow: none;
 
     background: #ffffff;
@@ -1620,6 +1673,11 @@ a {
 
 .quiz-title {
   margin: 0 0 8px;
+  font-family:
+    Georgia,
+    "Hiragino Mincho ProN",
+    "Yu Mincho",
+    serif;
   font-size: 1.4rem;
 }
 
