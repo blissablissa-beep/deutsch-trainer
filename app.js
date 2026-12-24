@@ -16,6 +16,8 @@ const CONFIG = {
 
   todayCount: 5,
 
+  indexPageSize: 120,
+
   storage: {
     bookmarks:
       "deutsch_trainer_bookmarks_v3",
@@ -184,6 +186,9 @@ const UI_TEXT = {
 
     noResults:
       "条件に一致する単語がありません。",
+
+    showMore:
+      "さらに表示",
 
     refreshToday:
       "今日の5語を更新しました",
@@ -407,6 +412,9 @@ const UI_TEXT = {
     noResults:
       "Keine passenden Wörter gefunden.",
 
+    showMore:
+      "Mehr anzeigen",
+
     refreshToday:
       "Die heutigen 5 Wörter wurden aktualisiert.",
 
@@ -510,6 +518,9 @@ const UI_TEXT = {
 const state = {
   cards: [],
   filteredCards: [],
+
+  indexLimit:
+    CONFIG.indexPageSize,
 
   bookmarks:
     new Set(),
@@ -1479,7 +1490,9 @@ function toggleUiLanguage() {
 
   renderTodayWords();
 
-  applyFilters();
+  applyFilters({
+    keepIndexLimit: true
+  });
 
   if (
     state.selectedCard
@@ -2060,7 +2073,16 @@ function renderTodayWords() {
    Filters
 ========================================================= */
 
-function applyFilters() {
+function applyFilters(options) {
+  if (
+    !options ||
+    options.keepIndexLimit !==
+      true
+  ) {
+    state.indexLimit =
+      CONFIG.indexPageSize;
+  }
+
   const search =
     normalizeString(
       dom.searchInput.value
@@ -2596,6 +2618,12 @@ function renderDictionaryList() {
     return;
   }
 
+  const visibleCount =
+    Math.min(
+      state.indexLimit,
+      count
+    );
+
   const fragment =
     document
       .createDocumentFragment();
@@ -2603,9 +2631,13 @@ function renderDictionaryList() {
   for (
     const card
     of state.filteredCards
+      .slice(
+        0,
+        visibleCount
+      )
   ) {
     fragment.appendChild(
-      createHeadlineItem(
+      createCompactItem(
         card
       )
     );
@@ -2615,6 +2647,144 @@ function renderDictionaryList() {
     .appendChild(
       fragment
     );
+
+  if (
+    visibleCount <
+    count
+  ) {
+    const showMoreButton =
+      document.createElement(
+        "button"
+      );
+
+    showMoreButton.type =
+      "button";
+
+    showMoreButton.className =
+      "show-more-button";
+
+    showMoreButton.textContent =
+      `${text(
+        "showMore"
+      )} (${visibleCount} / ${count})`;
+
+    showMoreButton
+      .addEventListener(
+        "click",
+        () => {
+          state.indexLimit +=
+            CONFIG.indexPageSize;
+
+          renderDictionaryList();
+        }
+      );
+
+    dom.dictionaryWordList
+      .appendChild(
+        showMoreButton
+      );
+  }
+}
+
+
+function createCompactItem(card) {
+  const button =
+    document.createElement(
+      "button"
+    );
+
+  button.type =
+    "button";
+
+  button.className =
+    "compact-item";
+
+  button.dataset.cardId =
+    card.id;
+
+
+  const word =
+    document.createElement(
+      "span"
+    );
+
+  word.className =
+    "compact-word";
+
+  word.textContent =
+    card.word;
+
+
+  const meta =
+    document.createElement(
+      "span"
+    );
+
+  meta.className =
+    "compact-meta";
+
+  const indicators =
+    [];
+
+  if (
+    card.level
+  ) {
+    indicators.push(
+      card.level
+    );
+  }
+
+  if (
+    state.bookmarks
+      .has(
+        card.id
+      )
+  ) {
+    indicators.push(
+      "★"
+    );
+  }
+
+  const status =
+    getLearningStatus(
+      card.id
+    );
+
+  if (
+    status ===
+    "known"
+  ) {
+    indicators.push(
+      "✓"
+    );
+  } else if (
+    status ===
+    "learning"
+  ) {
+    indicators.push(
+      "●"
+    );
+  }
+
+  meta.textContent =
+    indicators.join(
+      " "
+    );
+
+  button.append(
+    word,
+    meta
+  );
+
+  button.addEventListener(
+    "click",
+    () =>
+      openCard(
+        card.id
+      )
+  );
+
+  return button;
 }
 
 
@@ -4383,7 +4553,9 @@ function toggleBookmark() {
 
   renderTodayWords();
 
-  applyFilters();
+  applyFilters({
+    keepIndexLimit: true
+  });
 }
 
 
@@ -4472,7 +4644,9 @@ function setLearningStatus(
 
   renderTodayWords();
 
-  applyFilters();
+  applyFilters({
+    keepIndexLimit: true
+  });
 
 
   if (
@@ -5634,7 +5808,7 @@ function quizSetStatus(card, status) {
   }
   saveLearningStatus();
   renderTodayWords();
-  applyFilters();
+  applyFilters({ keepIndexLimit: true });
   if (state.selectedCard && state.selectedCard.id === card.id) {
     updateStatusButtons(card);
   }

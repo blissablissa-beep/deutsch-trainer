@@ -1,6 +1,6 @@
 // sw.js (network-first to avoid stale cache / white screen)
 
-const CACHE_NAME = "dt-trainer-v8";
+const CACHE_NAME = "dt-trainer-v9";
 
 // ここに cards.json を必ず入れる
 const ASSETS = [
