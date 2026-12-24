@@ -17,7 +17,20 @@
 
   <link
     rel="manifest"
-    href="./manifest.webmanifest"
+    href="./manifest.webmanifest?v=6"
+  >
+
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    sizes="192x192"
+    href="./icons/icon-192.svg"
+  >
+
+  <link
+    rel="apple-touch-icon"
+    sizes="180x180"
+    href="./icons/apple-touch-icon.svg"
   >
 
   <link
@@ -54,6 +67,14 @@
 
 
       <div class="header-actions">
+
+        <button
+          id="quizButton"
+          class="small-button quiz-button"
+          type="button"
+        >
+          Quiz
+        </button>
 
         <a class="small-button appendix-link" href="./appendix.html">Appendix</a>
 
@@ -638,6 +659,36 @@
 
     </section>
 
+
+
+    <!-- =======================================================
+         Quiz View
+    ======================================================== -->
+    <section
+      id="quizView"
+      class="view hidden"
+      aria-hidden="true"
+    >
+
+      <div class="detail-toolbar">
+
+        <button
+          id="quizBackButton"
+          class="back-button"
+          type="button"
+        >
+          ← Wörterbuch
+        </button>
+
+      </div>
+
+      <section class="panel quiz-panel">
+
+        <div id="quizBox"></div>
+
+      </section>
+
+    </section>
 
 
     <!-- =======================================================
