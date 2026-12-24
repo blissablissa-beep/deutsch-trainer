@@ -1,6 +1,6 @@
 // sw.js (network-first to avoid stale cache / white screen)
 
-const CACHE_NAME = "dt-trainer-v6";
+const CACHE_NAME = "dt-trainer-v7";
 
 // ここに cards.json を必ず入れる
 const ASSETS = [
@@ -14,9 +14,11 @@ const ASSETS = [
   "./data/cards4.json",
   "./appendix.html",
   "./manifest.webmanifest",
-  "./icons/icon-192.svg",
-  "./icons/icon-512.svg",
-  "./icons/apple-touch-icon.svg",
+  "./manifest.webmanifest?v=7",
+  "./icons/icon-192.png",
+  "./icons/icon-512.png",
+  "./icons/apple-touch-icon.png",
+  "./icons/apple-touch-icon.png?v=2",
   "./sw.js",
 ];
 
